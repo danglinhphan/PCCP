@@ -1,0 +1,2622 @@
+{
+  "lam_anc_selection_ood1": {
+    "selected_lam_anc": 100.0,
+    "grid": {
+      "5.0": {
+        "ood1_mean_cov_a005": 0.5598,
+        "ood1_mean_worst_cbr_a005": 0.0434
+      },
+      "20.0": {
+        "ood1_mean_cov_a005": 0.58,
+        "ood1_mean_worst_cbr_a005": 0.0486
+      },
+      "50.0": {
+        "ood1_mean_cov_a005": 0.5852,
+        "ood1_mean_worst_cbr_a005": 0.0481
+      },
+      "100.0": {
+        "ood1_mean_cov_a005": 0.5875,
+        "ood1_mean_worst_cbr_a005": 0.0495
+      }
+    }
+  },
+  "models": {
+    "qwen3_4b": {
+      "label": "Qwen3-4B",
+      "ood1": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9548,
+              "auroc_ci95": [
+                0.9479,
+                0.9601
+              ],
+              "worst_cbr_mean": 0.076,
+              "worst_cbr_ci95": [
+                0.0,
+                0.253
+              ],
+              "cov_mean": 0.6113,
+              "cov_ci95": [
+                0.3438,
+                0.8998
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9604,
+              "auroc_ci95": [
+                0.9485,
+                0.969
+              ],
+              "worst_cbr_mean": 0.0616,
+              "worst_cbr_ci95": [
+                0.0,
+                0.16
+              ],
+              "cov_mean": 0.5361,
+              "cov_ci95": [
+                0.2372,
+                0.9058
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9552,
+              "auroc_ci95": [
+                0.9471,
+                0.9627
+              ],
+              "worst_cbr_mean": 0.039,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1
+              ],
+              "cov_mean": 0.5103,
+              "cov_ci95": [
+                0.3186,
+                0.7314
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9658,
+              "auroc_ci95": [
+                0.9577,
+                0.9754
+              ],
+              "worst_cbr_mean": 0.033,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1
+              ],
+              "cov_mean": 0.463,
+              "cov_ci95": [
+                0.2437,
+                0.7127
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9601,
+              "auroc_ci95": [
+                0.9465,
+                0.9699
+              ],
+              "worst_cbr_mean": 0.078,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.5985,
+              "cov_ci95": [
+                0.3352,
+                0.8629
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9548,
+              "auroc_ci95": [
+                0.9479,
+                0.9601
+              ],
+              "worst_cbr_mean": 0.076,
+              "worst_cbr_ci95": [
+                0.0,
+                0.253
+              ],
+              "cov_mean": 0.6113,
+              "cov_ci95": [
+                0.3438,
+                0.8998
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9604,
+              "auroc_ci95": [
+                0.9485,
+                0.969
+              ],
+              "worst_cbr_mean": 0.0616,
+              "worst_cbr_ci95": [
+                0.0,
+                0.16
+              ],
+              "cov_mean": 0.5361,
+              "cov_ci95": [
+                0.2372,
+                0.9058
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9552,
+              "auroc_ci95": [
+                0.9471,
+                0.9627
+              ],
+              "worst_cbr_mean": 0.143,
+              "worst_cbr_ci95": [
+                0.05,
+                0.2
+              ],
+              "cov_mean": 0.7622,
+              "cov_ci95": [
+                0.6371,
+                0.8667
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9658,
+              "auroc_ci95": [
+                0.9577,
+                0.9754
+              ],
+              "worst_cbr_mean": 0.15,
+              "worst_cbr_ci95": [
+                0.05,
+                0.2887
+              ],
+              "cov_mean": 0.7332,
+              "cov_ci95": [
+                0.5917,
+                0.8667
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9601,
+              "auroc_ci95": [
+                0.9465,
+                0.9699
+              ],
+              "worst_cbr_mean": 0.078,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.5985,
+              "cov_ci95": [
+                0.3352,
+                0.8629
+              ]
+            }
+          }
+        }
+      },
+      "ood2_clean": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8136,
+              "auroc_ci95": [
+                0.7865,
+                0.8427
+              ],
+              "worst_cbr_mean": 0.0974,
+              "worst_cbr_ci95": [
+                0.015,
+                0.2667
+              ],
+              "cov_mean": 0.2376,
+              "cov_ci95": [
+                0.0444,
+                0.5344
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8218,
+              "auroc_ci95": [
+                0.7838,
+                0.8575
+              ],
+              "worst_cbr_mean": 0.088,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.2,
+              "cov_ci95": [
+                0.0136,
+                0.5061
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8171,
+              "auroc_ci95": [
+                0.7697,
+                0.8565
+              ],
+              "worst_cbr_mean": 0.078,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.1517,
+              "cov_ci95": [
+                0.0167,
+                0.4796
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8354,
+              "auroc_ci95": [
+                0.7822,
+                0.8762
+              ],
+              "worst_cbr_mean": 0.07,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.1233,
+              "cov_ci95": [
+                0.0167,
+                0.3629
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8247,
+              "auroc_ci95": [
+                0.7813,
+                0.8716
+              ],
+              "worst_cbr_mean": 0.136,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.2817,
+              "cov_ci95": [
+                0.0333,
+                0.5462
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8136,
+              "auroc_ci95": [
+                0.7865,
+                0.8427
+              ],
+              "worst_cbr_mean": 0.0974,
+              "worst_cbr_ci95": [
+                0.015,
+                0.2667
+              ],
+              "cov_mean": 0.2376,
+              "cov_ci95": [
+                0.0444,
+                0.5344
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8218,
+              "auroc_ci95": [
+                0.7838,
+                0.8575
+              ],
+              "worst_cbr_mean": 0.088,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.2,
+              "cov_ci95": [
+                0.0136,
+                0.5061
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8171,
+              "auroc_ci95": [
+                0.7697,
+                0.8565
+              ],
+              "worst_cbr_mean": 0.218,
+              "worst_cbr_ci95": [
+                0.1,
+                0.5
+              ],
+              "cov_mean": 0.4153,
+              "cov_ci95": [
+                0.2704,
+                0.5925
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8354,
+              "auroc_ci95": [
+                0.7822,
+                0.8762
+              ],
+              "worst_cbr_mean": 0.198,
+              "worst_cbr_ci95": [
+                0.0225,
+                0.5
+              ],
+              "cov_mean": 0.3607,
+              "cov_ci95": [
+                0.2038,
+                0.5167
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8247,
+              "auroc_ci95": [
+                0.7813,
+                0.8716
+              ],
+              "worst_cbr_mean": 0.136,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.2817,
+              "cov_ci95": [
+                0.0333,
+                0.5462
+              ]
+            }
+          }
+        }
+      }
+    },
+    "qwen3_8b": {
+      "label": "Qwen3-8B",
+      "ood1": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.978,
+              "auroc_ci95": [
+                0.9739,
+                0.984
+              ],
+              "worst_cbr_mean": 0.0584,
+              "worst_cbr_ci95": [
+                0.0,
+                0.222
+              ],
+              "cov_mean": 0.6061,
+              "cov_ci95": [
+                0.1297,
+                0.908
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9737,
+              "auroc_ci95": [
+                0.9678,
+                0.9791
+              ],
+              "worst_cbr_mean": 0.0512,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.5048,
+              "cov_ci95": [
+                0.043,
+                0.854
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9774,
+              "auroc_ci95": [
+                0.9698,
+                0.9855
+              ],
+              "worst_cbr_mean": 0.047,
+              "worst_cbr_ci95": [
+                0.0,
+                0.15
+              ],
+              "cov_mean": 0.5255,
+              "cov_ci95": [
+                0.125,
+                0.885
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9757,
+              "auroc_ci95": [
+                0.9689,
+                0.985
+              ],
+              "worst_cbr_mean": 0.042,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1
+              ],
+              "cov_mean": 0.4362,
+              "cov_ci95": [
+                0.0102,
+                0.8544
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9723,
+              "auroc_ci95": [
+                0.9639,
+                0.9802
+              ],
+              "worst_cbr_mean": 0.104,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.6953,
+              "cov_ci95": [
+                0.0983,
+                0.9731
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.978,
+              "auroc_ci95": [
+                0.9739,
+                0.984
+              ],
+              "worst_cbr_mean": 0.0584,
+              "worst_cbr_ci95": [
+                0.0,
+                0.222
+              ],
+              "cov_mean": 0.6061,
+              "cov_ci95": [
+                0.1297,
+                0.908
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9737,
+              "auroc_ci95": [
+                0.9678,
+                0.9791
+              ],
+              "worst_cbr_mean": 0.0512,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.5048,
+              "cov_ci95": [
+                0.043,
+                0.854
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9774,
+              "auroc_ci95": [
+                0.9698,
+                0.9855
+              ],
+              "worst_cbr_mean": 0.157,
+              "worst_cbr_ci95": [
+                0.05,
+                0.3
+              ],
+              "cov_mean": 0.8267,
+              "cov_ci95": [
+                0.6158,
+                0.9481
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9757,
+              "auroc_ci95": [
+                0.9689,
+                0.985
+              ],
+              "worst_cbr_mean": 0.141,
+              "worst_cbr_ci95": [
+                0.05,
+                0.3
+              ],
+              "cov_mean": 0.7907,
+              "cov_ci95": [
+                0.5852,
+                0.9314
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9723,
+              "auroc_ci95": [
+                0.9639,
+                0.9802
+              ],
+              "worst_cbr_mean": 0.104,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.6953,
+              "cov_ci95": [
+                0.0983,
+                0.9731
+              ]
+            }
+          }
+        }
+      },
+      "ood2_clean": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8494,
+              "auroc_ci95": [
+                0.8277,
+                0.8779
+              ],
+              "worst_cbr_mean": 0.1173,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.3207,
+              "cov_ci95": [
+                0.0111,
+                0.6556
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8537,
+              "auroc_ci95": [
+                0.8298,
+                0.892
+              ],
+              "worst_cbr_mean": 0.0974,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2667
+              ],
+              "cov_mean": 0.2729,
+              "cov_ci95": [
+                0.0,
+                0.6419
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8508,
+              "auroc_ci95": [
+                0.8032,
+                0.8968
+              ],
+              "worst_cbr_mean": 0.084,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.1717,
+              "cov_ci95": [
+                0.0,
+                0.5
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8612,
+              "auroc_ci95": [
+                0.813,
+                0.9175
+              ],
+              "worst_cbr_mean": 0.076,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.1743,
+              "cov_ci95": [
+                0.0,
+                0.5683
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8538,
+              "auroc_ci95": [
+                0.8064,
+                0.9194
+              ],
+              "worst_cbr_mean": 0.128,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.3473,
+              "cov_ci95": [
+                0.0038,
+                0.7
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8494,
+              "auroc_ci95": [
+                0.8277,
+                0.8779
+              ],
+              "worst_cbr_mean": 0.1173,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.3207,
+              "cov_ci95": [
+                0.0111,
+                0.6556
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8537,
+              "auroc_ci95": [
+                0.8298,
+                0.892
+              ],
+              "worst_cbr_mean": 0.0974,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2667
+              ],
+              "cov_mean": 0.2729,
+              "cov_ci95": [
+                0.0,
+                0.6419
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8508,
+              "auroc_ci95": [
+                0.8032,
+                0.8968
+              ],
+              "worst_cbr_mean": 0.206,
+              "worst_cbr_ci95": [
+                0.0225,
+                0.4775
+              ],
+              "cov_mean": 0.4367,
+              "cov_ci95": [
+                0.2871,
+                0.6296
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8612,
+              "auroc_ci95": [
+                0.813,
+                0.9175
+              ],
+              "worst_cbr_mean": 0.168,
+              "worst_cbr_ci95": [
+                0.0225,
+                0.4
+              ],
+              "cov_mean": 0.446,
+              "cov_ci95": [
+                0.2538,
+                0.6962
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8538,
+              "auroc_ci95": [
+                0.8064,
+                0.9194
+              ],
+              "worst_cbr_mean": 0.128,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.3473,
+              "cov_ci95": [
+                0.0038,
+                0.7
+              ]
+            }
+          }
+        }
+      }
+    },
+    "qwen3_14b": {
+      "label": "Qwen3-14B",
+      "ood1": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9989,
+              "auroc_ci95": [
+                0.9986,
+                0.9995
+              ],
+              "worst_cbr_mean": 0.0736,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.9765,
+              "cov_ci95": [
+                0.9112,
+                1.0
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.999,
+              "auroc_ci95": [
+                0.998,
+                0.9995
+              ],
+              "worst_cbr_mean": 0.0664,
+              "worst_cbr_ci95": [
+                0.0,
+                0.271
+              ],
+              "cov_mean": 0.9561,
+              "cov_ci95": [
+                0.8533,
+                1.0
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.999,
+              "auroc_ci95": [
+                0.9983,
+                0.9997
+              ],
+              "worst_cbr_mean": 0.06,
+              "worst_cbr_ci95": [
+                0.0,
+                0.15
+              ],
+              "cov_mean": 0.9688,
+              "cov_ci95": [
+                0.9019,
+                1.0
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9991,
+              "auroc_ci95": [
+                0.9982,
+                0.9997
+              ],
+              "worst_cbr_mean": 0.043,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1
+              ],
+              "cov_mean": 0.9383,
+              "cov_ci95": [
+                0.8352,
+                1.0
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.999,
+              "auroc_ci95": [
+                0.9977,
+                0.9998
+              ],
+              "worst_cbr_mean": 0.076,
+              "worst_cbr_ci95": [
+                0.0,
+                0.25
+              ],
+              "cov_mean": 0.9758,
+              "cov_ci95": [
+                0.9083,
+                1.0
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9989,
+              "auroc_ci95": [
+                0.9986,
+                0.9995
+              ],
+              "worst_cbr_mean": 0.0736,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.9765,
+              "cov_ci95": [
+                0.9112,
+                1.0
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.999,
+              "auroc_ci95": [
+                0.998,
+                0.9995
+              ],
+              "worst_cbr_mean": 0.0664,
+              "worst_cbr_ci95": [
+                0.0,
+                0.271
+              ],
+              "cov_mean": 0.9561,
+              "cov_ci95": [
+                0.8533,
+                1.0
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.999,
+              "auroc_ci95": [
+                0.9983,
+                0.9997
+              ],
+              "worst_cbr_mean": 0.142,
+              "worst_cbr_ci95": [
+                0.05,
+                0.2887
+              ],
+              "cov_mean": 0.9927,
+              "cov_ci95": [
+                0.9686,
+                1.0
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9991,
+              "auroc_ci95": [
+                0.9982,
+                0.9997
+              ],
+              "worst_cbr_mean": 0.126,
+              "worst_cbr_ci95": [
+                0.05,
+                0.2887
+              ],
+              "cov_mean": 0.9862,
+              "cov_ci95": [
+                0.9583,
+                1.0
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.999,
+              "auroc_ci95": [
+                0.9977,
+                0.9998
+              ],
+              "worst_cbr_mean": 0.076,
+              "worst_cbr_ci95": [
+                0.0,
+                0.25
+              ],
+              "cov_mean": 0.9758,
+              "cov_ci95": [
+                0.9083,
+                1.0
+              ]
+            }
+          }
+        }
+      },
+      "ood2_clean": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9248,
+              "auroc_ci95": [
+                0.906,
+                0.939
+              ],
+              "worst_cbr_mean": 0.116,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.4862,
+              "cov_ci95": [
+                0.2778,
+                0.7961
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9331,
+              "auroc_ci95": [
+                0.9049,
+                0.9492
+              ],
+              "worst_cbr_mean": 0.0853,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2667
+              ],
+              "cov_mean": 0.4271,
+              "cov_ci95": [
+                0.1581,
+                0.7258
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9259,
+              "auroc_ci95": [
+                0.8942,
+                0.9597
+              ],
+              "worst_cbr_mean": 0.096,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.4023,
+              "cov_ci95": [
+                0.2204,
+                0.7758
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9416,
+              "auroc_ci95": [
+                0.9136,
+                0.971
+              ],
+              "worst_cbr_mean": 0.08,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.394,
+              "cov_ci95": [
+                0.1,
+                0.7333
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9353,
+              "auroc_ci95": [
+                0.8995,
+                0.9687
+              ],
+              "worst_cbr_mean": 0.122,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4
+              ],
+              "cov_mean": 0.5283,
+              "cov_ci95": [
+                0.2038,
+                0.9554
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9248,
+              "auroc_ci95": [
+                0.906,
+                0.939
+              ],
+              "worst_cbr_mean": 0.116,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.4862,
+              "cov_ci95": [
+                0.2778,
+                0.7961
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9331,
+              "auroc_ci95": [
+                0.9049,
+                0.9492
+              ],
+              "worst_cbr_mean": 0.0853,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2667
+              ],
+              "cov_mean": 0.4271,
+              "cov_ci95": [
+                0.1581,
+                0.7258
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9259,
+              "auroc_ci95": [
+                0.8942,
+                0.9597
+              ],
+              "worst_cbr_mean": 0.174,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4775
+              ],
+              "cov_mean": 0.6173,
+              "cov_ci95": [
+                0.4167,
+                0.9092
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9416,
+              "auroc_ci95": [
+                0.9136,
+                0.971
+              ],
+              "worst_cbr_mean": 0.168,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4775
+              ],
+              "cov_mean": 0.6427,
+              "cov_ci95": [
+                0.4204,
+                0.8925
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9353,
+              "auroc_ci95": [
+                0.8995,
+                0.9687
+              ],
+              "worst_cbr_mean": 0.122,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4
+              ],
+              "cov_mean": 0.5283,
+              "cov_ci95": [
+                0.2038,
+                0.9554
+              ]
+            }
+          }
+        }
+      }
+    },
+    "deepseek_r1_llama8b": {
+      "label": "DeepSeek-R1-Llama-8B",
+      "ood1": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9498,
+              "auroc_ci95": [
+                0.9434,
+                0.9558
+              ],
+              "worst_cbr_mean": 0.1008,
+              "worst_cbr_ci95": [
+                0.0,
+                0.24
+              ],
+              "cov_mean": 0.7207,
+              "cov_ci95": [
+                0.6415,
+                0.8258
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9506,
+              "auroc_ci95": [
+                0.9411,
+                0.9588
+              ],
+              "worst_cbr_mean": 0.0752,
+              "worst_cbr_ci95": [
+                0.0,
+                0.24
+              ],
+              "cov_mean": 0.6392,
+              "cov_ci95": [
+                0.3927,
+                0.7985
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9495,
+              "auroc_ci95": [
+                0.9398,
+                0.9621
+              ],
+              "worst_cbr_mean": 0.078,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2387
+              ],
+              "cov_mean": 0.6818,
+              "cov_ci95": [
+                0.5723,
+                0.7731
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9542,
+              "auroc_ci95": [
+                0.9427,
+                0.967
+              ],
+              "worst_cbr_mean": 0.043,
+              "worst_cbr_ci95": [
+                0.0,
+                0.15
+              ],
+              "cov_mean": 0.5955,
+              "cov_ci95": [
+                0.3667,
+                0.7712
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9493,
+              "auroc_ci95": [
+                0.9345,
+                0.962
+              ],
+              "worst_cbr_mean": 0.1,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.7013,
+              "cov_ci95": [
+                0.4288,
+                0.8667
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9498,
+              "auroc_ci95": [
+                0.9434,
+                0.9558
+              ],
+              "worst_cbr_mean": 0.1008,
+              "worst_cbr_ci95": [
+                0.0,
+                0.24
+              ],
+              "cov_mean": 0.7207,
+              "cov_ci95": [
+                0.6415,
+                0.8258
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9506,
+              "auroc_ci95": [
+                0.9411,
+                0.9588
+              ],
+              "worst_cbr_mean": 0.0752,
+              "worst_cbr_ci95": [
+                0.0,
+                0.24
+              ],
+              "cov_mean": 0.6392,
+              "cov_ci95": [
+                0.3927,
+                0.7985
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9495,
+              "auroc_ci95": [
+                0.9398,
+                0.9621
+              ],
+              "worst_cbr_mean": 0.176,
+              "worst_cbr_ci95": [
+                0.05,
+                0.35
+              ],
+              "cov_mean": 0.775,
+              "cov_ci95": [
+                0.6704,
+                0.8648
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9542,
+              "auroc_ci95": [
+                0.9427,
+                0.967
+              ],
+              "worst_cbr_mean": 0.135,
+              "worst_cbr_ci95": [
+                0.05,
+                0.3887
+              ],
+              "cov_mean": 0.7508,
+              "cov_ci95": [
+                0.5946,
+                0.8648
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9493,
+              "auroc_ci95": [
+                0.9345,
+                0.962
+              ],
+              "worst_cbr_mean": 0.1,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.7013,
+              "cov_ci95": [
+                0.4288,
+                0.8667
+              ]
+            }
+          }
+        }
+      },
+      "ood2_clean": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.803,
+              "auroc_ci95": [
+                0.7872,
+                0.8224
+              ],
+              "worst_cbr_mean": 0.1667,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4667
+              ],
+              "cov_mean": 0.3465,
+              "cov_ci95": [
+                0.0667,
+                0.7456
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8238,
+              "auroc_ci95": [
+                0.8013,
+                0.8602
+              ],
+              "worst_cbr_mean": 0.1293,
+              "worst_cbr_ci95": [
+                0.0,
+                0.385
+              ],
+              "cov_mean": 0.2718,
+              "cov_ci95": [
+                0.0247,
+                0.6947
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8053,
+              "auroc_ci95": [
+                0.7785,
+                0.8325
+              ],
+              "worst_cbr_mean": 0.084,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3775
+              ],
+              "cov_mean": 0.1993,
+              "cov_ci95": [
+                0.0667,
+                0.5333
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8429,
+              "auroc_ci95": [
+                0.808,
+                0.869
+              ],
+              "worst_cbr_mean": 0.068,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.15,
+              "cov_ci95": [
+                0.0038,
+                0.4592
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8274,
+              "auroc_ci95": [
+                0.7868,
+                0.8564
+              ],
+              "worst_cbr_mean": 0.124,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4
+              ],
+              "cov_mean": 0.2617,
+              "cov_ci95": [
+                0.0538,
+                0.5962
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.803,
+              "auroc_ci95": [
+                0.7872,
+                0.8224
+              ],
+              "worst_cbr_mean": 0.1667,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4667
+              ],
+              "cov_mean": 0.3465,
+              "cov_ci95": [
+                0.0667,
+                0.7456
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8238,
+              "auroc_ci95": [
+                0.8013,
+                0.8602
+              ],
+              "worst_cbr_mean": 0.1293,
+              "worst_cbr_ci95": [
+                0.0,
+                0.385
+              ],
+              "cov_mean": 0.2718,
+              "cov_ci95": [
+                0.0247,
+                0.6947
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8053,
+              "auroc_ci95": [
+                0.7785,
+                0.8325
+              ],
+              "worst_cbr_mean": 0.164,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4775
+              ],
+              "cov_mean": 0.3287,
+              "cov_ci95": [
+                0.15,
+                0.6425
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8429,
+              "auroc_ci95": [
+                0.808,
+                0.869
+              ],
+              "worst_cbr_mean": 0.154,
+              "worst_cbr_ci95": [
+                0.0225,
+                0.3
+              ],
+              "cov_mean": 0.3153,
+              "cov_ci95": [
+                0.1242,
+                0.5667
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8274,
+              "auroc_ci95": [
+                0.7868,
+                0.8564
+              ],
+              "worst_cbr_mean": 0.124,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4
+              ],
+              "cov_mean": 0.2617,
+              "cov_ci95": [
+                0.0538,
+                0.5962
+              ]
+            }
+          }
+        }
+      }
+    },
+    "gemma3_4b": {
+      "label": "Gemma-3-4B-IT",
+      "ood1": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9524,
+              "auroc_ci95": [
+                0.9453,
+                0.9606
+              ],
+              "worst_cbr_mean": 0.1016,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.5853,
+              "cov_ci95": [
+                0.1675,
+                0.9037
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9611,
+              "auroc_ci95": [
+                0.95,
+                0.97
+              ],
+              "worst_cbr_mean": 0.088,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.5936,
+              "cov_ci95": [
+                0.215,
+                0.8658
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9528,
+              "auroc_ci95": [
+                0.9412,
+                0.9619
+              ],
+              "worst_cbr_mean": 0.059,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2387
+              ],
+              "cov_mean": 0.446,
+              "cov_ci95": [
+                0.1583,
+                0.8073
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9697,
+              "auroc_ci95": [
+                0.9564,
+                0.9812
+              ],
+              "worst_cbr_mean": 0.053,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1887
+              ],
+              "cov_mean": 0.504,
+              "cov_ci95": [
+                0.1908,
+                0.8
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9615,
+              "auroc_ci95": [
+                0.9459,
+                0.9737
+              ],
+              "worst_cbr_mean": 0.109,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2887
+              ],
+              "cov_mean": 0.6228,
+              "cov_ci95": [
+                0.2511,
+                0.8842
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9524,
+              "auroc_ci95": [
+                0.9453,
+                0.9606
+              ],
+              "worst_cbr_mean": 0.1016,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.5853,
+              "cov_ci95": [
+                0.1675,
+                0.9037
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9611,
+              "auroc_ci95": [
+                0.95,
+                0.97
+              ],
+              "worst_cbr_mean": 0.088,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.5936,
+              "cov_ci95": [
+                0.215,
+                0.8658
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9528,
+              "auroc_ci95": [
+                0.9412,
+                0.9619
+              ],
+              "worst_cbr_mean": 0.17,
+              "worst_cbr_ci95": [
+                0.05,
+                0.3887
+              ],
+              "cov_mean": 0.718,
+              "cov_ci95": [
+                0.6186,
+                0.8842
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9697,
+              "auroc_ci95": [
+                0.9564,
+                0.9812
+              ],
+              "worst_cbr_mean": 0.161,
+              "worst_cbr_ci95": [
+                0.05,
+                0.35
+              ],
+              "cov_mean": 0.7672,
+              "cov_ci95": [
+                0.6602,
+                0.8917
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9615,
+              "auroc_ci95": [
+                0.9459,
+                0.9737
+              ],
+              "worst_cbr_mean": 0.109,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2887
+              ],
+              "cov_mean": 0.6228,
+              "cov_ci95": [
+                0.2511,
+                0.8842
+              ]
+            }
+          }
+        }
+      },
+      "ood2_clean": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7232,
+              "auroc_ci95": [
+                0.7027,
+                0.7446
+              ],
+              "worst_cbr_mean": 0.192,
+              "worst_cbr_ci95": [
+                0.0,
+                0.5333
+              ],
+              "cov_mean": 0.26,
+              "cov_ci95": [
+                0.0581,
+                0.5617
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.7504,
+              "auroc_ci95": [
+                0.7207,
+                0.7805
+              ],
+              "worst_cbr_mean": 0.14,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4367
+              ],
+              "cov_mean": 0.2182,
+              "cov_ci95": [
+                0.0111,
+                0.4986
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7267,
+              "auroc_ci95": [
+                0.6926,
+                0.7627
+              ],
+              "worst_cbr_mean": 0.1,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3775
+              ],
+              "cov_mean": 0.1563,
+              "cov_ci95": [
+                0.0204,
+                0.3962
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.7639,
+              "auroc_ci95": [
+                0.7307,
+                0.8071
+              ],
+              "worst_cbr_mean": 0.086,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.1617,
+              "cov_ci95": [
+                0.0333,
+                0.385
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.7561,
+              "auroc_ci95": [
+                0.7099,
+                0.8054
+              ],
+              "worst_cbr_mean": 0.148,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4775
+              ],
+              "cov_mean": 0.2633,
+              "cov_ci95": [
+                0.0204,
+                0.5425
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7232,
+              "auroc_ci95": [
+                0.7027,
+                0.7446
+              ],
+              "worst_cbr_mean": 0.192,
+              "worst_cbr_ci95": [
+                0.0,
+                0.5333
+              ],
+              "cov_mean": 0.26,
+              "cov_ci95": [
+                0.0581,
+                0.5617
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.7504,
+              "auroc_ci95": [
+                0.7207,
+                0.7805
+              ],
+              "worst_cbr_mean": 0.14,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4367
+              ],
+              "cov_mean": 0.2182,
+              "cov_ci95": [
+                0.0111,
+                0.4986
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7267,
+              "auroc_ci95": [
+                0.6926,
+                0.7627
+              ],
+              "worst_cbr_mean": 0.19,
+              "worst_cbr_ci95": [
+                0.0225,
+                0.4775
+              ],
+              "cov_mean": 0.2767,
+              "cov_ci95": [
+                0.1038,
+                0.5479
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.7639,
+              "auroc_ci95": [
+                0.7307,
+                0.8071
+              ],
+              "worst_cbr_mean": 0.184,
+              "worst_cbr_ci95": [
+                0.0,
+                0.5
+              ],
+              "cov_mean": 0.2813,
+              "cov_ci95": [
+                0.0871,
+                0.5333
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.7561,
+              "auroc_ci95": [
+                0.7099,
+                0.8054
+              ],
+              "worst_cbr_mean": 0.148,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4775
+              ],
+              "cov_mean": 0.2633,
+              "cov_ci95": [
+                0.0204,
+                0.5425
+              ]
+            }
+          }
+        }
+      }
+    },
+    "llama3_2_3b": {
+      "label": "Llama-3.2-3B-Instruct",
+      "ood1": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9037,
+              "auroc_ci95": [
+                0.8957,
+                0.9163
+              ],
+              "worst_cbr_mean": 0.1128,
+              "worst_cbr_ci95": [
+                0.0,
+                0.391
+              ],
+              "cov_mean": 0.5447,
+              "cov_ci95": [
+                0.349,
+                0.8088
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8994,
+              "auroc_ci95": [
+                0.8787,
+                0.9172
+              ],
+              "worst_cbr_mean": 0.0952,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.4711,
+              "cov_ci95": [
+                0.2298,
+                0.7488
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9034,
+              "auroc_ci95": [
+                0.8932,
+                0.9173
+              ],
+              "worst_cbr_mean": 0.069,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1887
+              ],
+              "cov_mean": 0.4507,
+              "cov_ci95": [
+                0.3121,
+                0.6342
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9101,
+              "auroc_ci95": [
+                0.8894,
+                0.9279
+              ],
+              "worst_cbr_mean": 0.052,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2662
+              ],
+              "cov_mean": 0.4007,
+              "cov_ci95": [
+                0.1936,
+                0.6008
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8978,
+              "auroc_ci95": [
+                0.8719,
+                0.9191
+              ],
+              "worst_cbr_mean": 0.113,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3387
+              ],
+              "cov_mean": 0.5333,
+              "cov_ci95": [
+                0.3094,
+                0.7425
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9037,
+              "auroc_ci95": [
+                0.8957,
+                0.9163
+              ],
+              "worst_cbr_mean": 0.1128,
+              "worst_cbr_ci95": [
+                0.0,
+                0.391
+              ],
+              "cov_mean": 0.5447,
+              "cov_ci95": [
+                0.349,
+                0.8088
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8994,
+              "auroc_ci95": [
+                0.8787,
+                0.9172
+              ],
+              "worst_cbr_mean": 0.0952,
+              "worst_cbr_ci95": [
+                0.0,
+                0.28
+              ],
+              "cov_mean": 0.4711,
+              "cov_ci95": [
+                0.2298,
+                0.7488
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9034,
+              "auroc_ci95": [
+                0.8932,
+                0.9173
+              ],
+              "worst_cbr_mean": 0.171,
+              "worst_cbr_ci95": [
+                0.05,
+                0.3887
+              ],
+              "cov_mean": 0.6205,
+              "cov_ci95": [
+                0.5083,
+                0.7833
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9101,
+              "auroc_ci95": [
+                0.8894,
+                0.9279
+              ],
+              "worst_cbr_mean": 0.144,
+              "worst_cbr_ci95": [
+                0.0113,
+                0.35
+              ],
+              "cov_mean": 0.5917,
+              "cov_ci95": [
+                0.4917,
+                0.7194
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8978,
+              "auroc_ci95": [
+                0.8719,
+                0.9191
+              ],
+              "worst_cbr_mean": 0.113,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3387
+              ],
+              "cov_mean": 0.5333,
+              "cov_ci95": [
+                0.3094,
+                0.7425
+              ]
+            }
+          }
+        }
+      },
+      "ood2_clean": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7818,
+              "auroc_ci95": [
+                0.7667,
+                0.7943
+              ],
+              "worst_cbr_mean": 0.156,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4367
+              ],
+              "cov_mean": 0.2891,
+              "cov_ci95": [
+                0.0692,
+                0.5703
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8083,
+              "auroc_ci95": [
+                0.7902,
+                0.8272
+              ],
+              "worst_cbr_mean": 0.1333,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2667
+              ],
+              "cov_mean": 0.2244,
+              "cov_ci95": [
+                0.0358,
+                0.5061
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7816,
+              "auroc_ci95": [
+                0.7529,
+                0.807
+              ],
+              "worst_cbr_mean": 0.124,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.2103,
+              "cov_ci95": [
+                0.0333,
+                0.5054
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8161,
+              "auroc_ci95": [
+                0.7871,
+                0.8421
+              ],
+              "worst_cbr_mean": 0.11,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3
+              ],
+              "cov_mean": 0.1823,
+              "cov_ci95": [
+                0.0,
+                0.4887
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8079,
+              "auroc_ci95": [
+                0.7794,
+                0.8467
+              ],
+              "worst_cbr_mean": 0.164,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3775
+              ],
+              "cov_mean": 0.2813,
+              "cov_ci95": [
+                0.0167,
+                0.585
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7818,
+              "auroc_ci95": [
+                0.7667,
+                0.7943
+              ],
+              "worst_cbr_mean": 0.156,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4367
+              ],
+              "cov_mean": 0.2891,
+              "cov_ci95": [
+                0.0692,
+                0.5703
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8083,
+              "auroc_ci95": [
+                0.7902,
+                0.8272
+              ],
+              "worst_cbr_mean": 0.1333,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2667
+              ],
+              "cov_mean": 0.2244,
+              "cov_ci95": [
+                0.0358,
+                0.5061
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.7816,
+              "auroc_ci95": [
+                0.7529,
+                0.807
+              ],
+              "worst_cbr_mean": 0.24,
+              "worst_cbr_ci95": [
+                0.1,
+                0.4775
+              ],
+              "cov_mean": 0.3927,
+              "cov_ci95": [
+                0.2,
+                0.5962
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8161,
+              "auroc_ci95": [
+                0.7871,
+                0.8421
+              ],
+              "worst_cbr_mean": 0.184,
+              "worst_cbr_ci95": [
+                0.0,
+                0.4
+              ],
+              "cov_mean": 0.3717,
+              "cov_ci95": [
+                0.1833,
+                0.5962
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8079,
+              "auroc_ci95": [
+                0.7794,
+                0.8467
+              ],
+              "worst_cbr_mean": 0.164,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3775
+              ],
+              "cov_mean": 0.2813,
+              "cov_ci95": [
+                0.0167,
+                0.585
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ministral_8b": {
+      "label": "Ministral-8B-Instruct-2410",
+      "ood1": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9726,
+              "auroc_ci95": [
+                0.9682,
+                0.9787
+              ],
+              "worst_cbr_mean": 0.0912,
+              "worst_cbr_ci95": [
+                0.0,
+                0.271
+              ],
+              "cov_mean": 0.8383,
+              "cov_ci95": [
+                0.6978,
+                0.917
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9802,
+              "auroc_ci95": [
+                0.9716,
+                0.9867
+              ],
+              "worst_cbr_mean": 0.0568,
+              "worst_cbr_ci95": [
+                0.0,
+                0.191
+              ],
+              "cov_mean": 0.7145,
+              "cov_ci95": [
+                0.3595,
+                0.9258
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9723,
+              "auroc_ci95": [
+                0.9613,
+                0.9816
+              ],
+              "worst_cbr_mean": 0.06,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.7917,
+              "cov_ci95": [
+                0.6362,
+                0.875
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9832,
+              "auroc_ci95": [
+                0.9726,
+                0.9926
+              ],
+              "worst_cbr_mean": 0.03,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1
+              ],
+              "cov_mean": 0.678,
+              "cov_ci95": [
+                0.4158,
+                0.8675
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9795,
+              "auroc_ci95": [
+                0.9673,
+                0.9888
+              ],
+              "worst_cbr_mean": 0.095,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2387
+              ],
+              "cov_mean": 0.8195,
+              "cov_ci95": [
+                0.5723,
+                0.9648
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9726,
+              "auroc_ci95": [
+                0.9682,
+                0.9787
+              ],
+              "worst_cbr_mean": 0.0912,
+              "worst_cbr_ci95": [
+                0.0,
+                0.271
+              ],
+              "cov_mean": 0.8383,
+              "cov_ci95": [
+                0.6978,
+                0.917
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9802,
+              "auroc_ci95": [
+                0.9716,
+                0.9867
+              ],
+              "worst_cbr_mean": 0.0568,
+              "worst_cbr_ci95": [
+                0.0,
+                0.191
+              ],
+              "cov_mean": 0.7145,
+              "cov_ci95": [
+                0.3595,
+                0.9258
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.9723,
+              "auroc_ci95": [
+                0.9613,
+                0.9816
+              ],
+              "worst_cbr_mean": 0.157,
+              "worst_cbr_ci95": [
+                0.05,
+                0.2887
+              ],
+              "cov_mean": 0.8772,
+              "cov_ci95": [
+                0.8269,
+                0.925
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.9832,
+              "auroc_ci95": [
+                0.9726,
+                0.9926
+              ],
+              "worst_cbr_mean": 0.141,
+              "worst_cbr_ci95": [
+                0.05,
+                0.2887
+              ],
+              "cov_mean": 0.853,
+              "cov_ci95": [
+                0.7583,
+                0.9573
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.9795,
+              "auroc_ci95": [
+                0.9673,
+                0.9888
+              ],
+              "worst_cbr_mean": 0.095,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2387
+              ],
+              "cov_mean": 0.8195,
+              "cov_ci95": [
+                0.5723,
+                0.9648
+              ]
+            }
+          }
+        }
+      },
+      "ood2_clean": {
+        "alpha_005": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8505,
+              "auroc_ci95": [
+                0.8337,
+                0.8766
+              ],
+              "worst_cbr_mean": 0.1093,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.2949,
+              "cov_ci95": [
+                0.1,
+                0.6667
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8814,
+              "auroc_ci95": [
+                0.8496,
+                0.9088
+              ],
+              "worst_cbr_mean": 0.0747,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.2647,
+              "cov_ci95": [
+                0.0494,
+                0.5592
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8528,
+              "auroc_ci95": [
+                0.8215,
+                0.8913
+              ],
+              "worst_cbr_mean": 0.05,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1
+              ],
+              "cov_mean": 0.1733,
+              "cov_ci95": [
+                0.05,
+                0.3554
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.899,
+              "auroc_ci95": [
+                0.8621,
+                0.9383
+              ],
+              "worst_cbr_mean": 0.04,
+              "worst_cbr_ci95": [
+                0.0,
+                0.1
+              ],
+              "cov_mean": 0.196,
+              "cov_ci95": [
+                0.0333,
+                0.3296
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8853,
+              "auroc_ci95": [
+                0.8411,
+                0.9265
+              ],
+              "worst_cbr_mean": 0.08,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.2823,
+              "cov_ci95": [
+                0.1167,
+                0.5887
+              ]
+            }
+          }
+        },
+        "alpha_010": {
+          "k_ent_5": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8505,
+              "auroc_ci95": [
+                0.8337,
+                0.8766
+              ],
+              "worst_cbr_mean": 0.1093,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3183
+              ],
+              "cov_mean": 0.2949,
+              "cov_ci95": [
+                0.1,
+                0.6667
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.8814,
+              "auroc_ci95": [
+                0.8496,
+                0.9088
+              ],
+              "worst_cbr_mean": 0.0747,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.2647,
+              "cov_ci95": [
+                0.0494,
+                0.5592
+              ]
+            }
+          },
+          "k_ent_10": {
+            "frozen_shrinkage": {
+              "auroc_mean": 0.8528,
+              "auroc_ci95": [
+                0.8215,
+                0.8913
+              ],
+              "worst_cbr_mean": 0.184,
+              "worst_cbr_ci95": [
+                0.1,
+                0.4
+              ],
+              "cov_mean": 0.3547,
+              "cov_ci95": [
+                0.1704,
+                0.5758
+              ]
+            },
+            "xfit_adapted_shrinkage": {
+              "auroc_mean": 0.899,
+              "auroc_ci95": [
+                0.8621,
+                0.9383
+              ],
+              "worst_cbr_mean": 0.154,
+              "worst_cbr_ci95": [
+                0.0,
+                0.3775
+              ],
+              "cov_mean": 0.3873,
+              "cov_ci95": [
+                0.1946,
+                0.5796
+              ]
+            },
+            "exact_split_adapted_shrinkage": {
+              "auroc_mean": 0.8853,
+              "auroc_ci95": [
+                0.8411,
+                0.9265
+              ],
+              "worst_cbr_mean": 0.08,
+              "worst_cbr_ci95": [
+                0.0,
+                0.2
+              ],
+              "cov_mean": 0.2823,
+              "cov_ci95": [
+                0.1167,
+                0.5887
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

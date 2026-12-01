@@ -1,0 +1,90 @@
+{
+  "qwen3_8b": [
+    {
+      "n_L_1": 5,
+      "unpooled_worst_cbr": 0.0,
+      "unpooled_cov": 0.0,
+      "shrinkage_worst_cbr": 0.066,
+      "shrinkage_cov": 0.9062
+    },
+    {
+      "n_L_1": 10,
+      "unpooled_worst_cbr": 0.0,
+      "unpooled_cov": 0.0,
+      "shrinkage_worst_cbr": 0.04,
+      "shrinkage_cov": 0.8841
+    },
+    {
+      "n_L_1": 15,
+      "unpooled_worst_cbr": 0.0,
+      "unpooled_cov": 0.0,
+      "shrinkage_worst_cbr": 0.0555,
+      "shrinkage_cov": 0.9307
+    },
+    {
+      "n_L_1": 25,
+      "unpooled_worst_cbr": 0.0975,
+      "unpooled_cov": 0.9467,
+      "shrinkage_worst_cbr": 0.0765,
+      "shrinkage_cov": 0.9413
+    },
+    {
+      "n_L_1": 40,
+      "unpooled_worst_cbr": 0.1045,
+      "unpooled_cov": 0.9672,
+      "shrinkage_worst_cbr": 0.0875,
+      "shrinkage_cov": 0.9598
+    },
+    {
+      "n_L_1": 80,
+      "unpooled_worst_cbr": 0.1,
+      "unpooled_cov": 0.9717,
+      "shrinkage_worst_cbr": 0.1,
+      "shrinkage_cov": 0.97
+    }
+  ],
+  "deepseek_r1_llama8b": [
+    {
+      "n_L_1": 5,
+      "unpooled_worst_cbr": 0.0,
+      "unpooled_cov": 0.0,
+      "shrinkage_worst_cbr": 0.1165,
+      "shrinkage_cov": 0.5987
+    },
+    {
+      "n_L_1": 10,
+      "unpooled_worst_cbr": 0.0,
+      "unpooled_cov": 0.0,
+      "shrinkage_worst_cbr": 0.0645,
+      "shrinkage_cov": 0.4009
+    },
+    {
+      "n_L_1": 15,
+      "unpooled_worst_cbr": 0.0,
+      "unpooled_cov": 0.0,
+      "shrinkage_worst_cbr": 0.1065,
+      "shrinkage_cov": 0.5383
+    },
+    {
+      "n_L_1": 25,
+      "unpooled_worst_cbr": 0.112,
+      "unpooled_cov": 0.5752,
+      "shrinkage_worst_cbr": 0.0935,
+      "shrinkage_cov": 0.5617
+    },
+    {
+      "n_L_1": 40,
+      "unpooled_worst_cbr": 0.1,
+      "unpooled_cov": 0.6168,
+      "shrinkage_worst_cbr": 0.098,
+      "shrinkage_cov": 0.594
+    },
+    {
+      "n_L_1": 80,
+      "unpooled_worst_cbr": 0.11,
+      "unpooled_cov": 0.63,
+      "shrinkage_worst_cbr": 0.11,
+      "shrinkage_cov": 0.6267
+    }
+  ]
+}

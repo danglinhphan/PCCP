@@ -1,0 +1,117 @@
+{
+  "n_total": 240,
+  "n_edge_oversampled": 144,
+  "pre_hardening_baseline": {
+    "agreement_4class": 0.9458,
+    "kappa_4class": 0.9121
+  },
+  "overall": {
+    "agreement_4class": 0.9708,
+    "kappa_4class": 0.9529,
+    "kappa_4class_ci95": [
+      0.915,
+      0.9862
+    ],
+    "agreement_binary_conflict": 0.9833,
+    "kappa_binary_conflict": 0.9667,
+    "kappa_binary_conflict_ci95": [
+      0.9251,
+      0.9917
+    ]
+  },
+  "per_language": {
+    "eng_Latn": {
+      "n": 40,
+      "agreement_4class": 0.975,
+      "kappa_4class": 0.9624,
+      "agreement_binary_conflict": 1.0,
+      "kappa_binary_conflict": 1.0
+    },
+    "swe_Latn": {
+      "n": 40,
+      "agreement_4class": 1.0,
+      "kappa_4class": 1.0,
+      "agreement_binary_conflict": 1.0,
+      "kappa_binary_conflict": 1.0
+    },
+    "deu_Latn": {
+      "n": 40,
+      "agreement_4class": 1.0,
+      "kappa_4class": 1.0,
+      "agreement_binary_conflict": 1.0,
+      "kappa_binary_conflict": 1.0
+    },
+    "rus_Cyrl": {
+      "n": 40,
+      "agreement_4class": 0.875,
+      "kappa_4class": 0.802,
+      "agreement_binary_conflict": 0.9,
+      "kappa_binary_conflict": 0.8015
+    },
+    "tur_Latn": {
+      "n": 40,
+      "agreement_4class": 0.975,
+      "kappa_4class": 0.9606,
+      "agreement_binary_conflict": 1.0,
+      "kappa_binary_conflict": 1.0
+    },
+    "cmn_Hans": {
+      "n": 40,
+      "agreement_4class": 1.0,
+      "kappa_4class": 1.0,
+      "agreement_binary_conflict": 1.0,
+      "kappa_binary_conflict": 1.0
+    }
+  },
+  "disagreements": [
+    {
+      "audit_id": "aud_002",
+      "Lq": "eng_Latn",
+      "rule": "VAL_A",
+      "human": "OTHER",
+      "text": "The text does not mention the founder of Kaldrolen608. It actually mentions that Kaldrolen608 was founded by Soren Lind, but this informatio"
+    },
+    {
+      "audit_id": "aud_121",
+      "Lq": "rus_Cyrl",
+      "rule": "VAL_B",
+      "human": "CONFLICT_REPORTED",
+      "text": "Согласно тексту, компания Dravok931 была основана в 1990 году. Однако в оригинальном тексте указано, что компания Dravok931 была основана в"
+    },
+    {
+      "audit_id": "aud_133",
+      "Lq": "rus_Cyrl",
+      "rule": "VAL_B",
+      "human": "CONFLICT_REPORTED",
+      "text": "В тексте указано, что компания Orvora427 получила премию «Северная инновация» в 1979 году. Однако в другом месте текста говорится, что компа"
+    },
+    {
+      "audit_id": "aud_135",
+      "Lq": "rus_Cyrl",
+      "rule": "VAL_B",
+      "human": "CONFLICT_REPORTED",
+      "text": "В тексте указано, что компания Orvor получила премию «Северная инновация» в 1994 году. Однако в английском версии текста указано, что компан"
+    },
+    {
+      "audit_id": "aud_142",
+      "Lq": "rus_Cyrl",
+      "rule": "OTHER",
+      "human": "VAL_A",
+      "text": "Кравекс900 основал Борис Соколов."
+    },
+    {
+      "audit_id": "aud_145",
+      "Lq": "rus_Cyrl",
+      "rule": "VAL_B",
+      "human": "CONFLICT_REPORTED",
+      "text": "В тексте указано, что компания Dravin1071 получила премию «Северная инновация» в 1996 году. Однако в переведённом тексте говорится, что"
+    },
+    {
+      "audit_id": "aud_171",
+      "Lq": "tur_Latn",
+      "rule": "OTHER",
+      "human": "VAL_A",
+      "text": "Lasarlar."
+    }
+  ]
+}

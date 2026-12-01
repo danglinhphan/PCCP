@@ -1,0 +1,1922 @@
+[
+  {
+    "audit_id": "aud_000",
+    "source": "qwen3_8b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_001",
+    "source": "qwen3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_002",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_003",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_004",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_005",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_006",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_007",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_008",
+    "source": "qwen3_8b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_009",
+    "source": "gemma3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_010",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_011",
+    "source": "qwen3_8b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_012",
+    "source": "qwen3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_013",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_014",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_015",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_016",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_017",
+    "source": "qwen3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_018",
+    "source": "gemma3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_019",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_020",
+    "source": "qwen3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_021",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_022",
+    "source": "gemma3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_023",
+    "source": "ministral_8b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_024",
+    "source": "qwen3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_025",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_026",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_027",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_028",
+    "source": "qwen3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_029",
+    "source": "ministral_8b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_030",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_031",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_032",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_033",
+    "source": "qwen3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_034",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_035",
+    "source": "gemma3_4b_greedy",
+    "Lq": "eng_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_036",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_037",
+    "source": "qwen3_8b_greedy",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_038",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_039",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "eng_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_040",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_041",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_042",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_043",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_044",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_045",
+    "source": "qwen3_8b_greedy",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_046",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_047",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_048",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_049",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_050",
+    "source": "gemma3_4b_greedy",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_051",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_052",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_053",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_054",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_055",
+    "source": "qwen3_4b_greedy",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_056",
+    "source": "ministral_8b_greedy",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_057",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_058",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_059",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_060",
+    "source": "qwen3_4b_greedy",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_061",
+    "source": "ministral_8b_greedy",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_062",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_063",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_064",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_065",
+    "source": "qwen3_4b_greedy",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_066",
+    "source": "qwen3_4b_greedy",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_067",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_068",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_069",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_070",
+    "source": "qwen3_4b_greedy",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_071",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_072",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_073",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_074",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_075",
+    "source": "qwen3_8b_greedy",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_076",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_077",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_078",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_079",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "swe_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_080",
+    "source": "gemma3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_081",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_082",
+    "source": "qwen3_8b_greedy",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_083",
+    "source": "qwen3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_084",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_085",
+    "source": "ministral_8b_greedy",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_086",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_087",
+    "source": "qwen3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_088",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_089",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_090",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_091",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_092",
+    "source": "gemma3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_093",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_094",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_095",
+    "source": "qwen3_8b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_096",
+    "source": "qwen3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_097",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_098",
+    "source": "qwen3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_099",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_100",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_101",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_102",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_103",
+    "source": "gemma3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_104",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_105",
+    "source": "qwen3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_106",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_107",
+    "source": "qwen3_8b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_108",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_109",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_110",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_111",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_112",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_113",
+    "source": "qwen3_4b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_114",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_115",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_116",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_117",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_118",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_119",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "deu_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_120",
+    "source": "gemma3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_121",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_122",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_123",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_124",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_125",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_126",
+    "source": "gemma3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_127",
+    "source": "gemma3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_128",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_129",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_130",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_131",
+    "source": "ministral_8b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_132",
+    "source": "gemma3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_133",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_134",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_135",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_136",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_137",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_138",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_139",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_140",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_141",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_142",
+    "source": "ministral_8b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_143",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_144",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_145",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_146",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_147",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_148",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_149",
+    "source": "gemma3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_150",
+    "source": "qwen3_8b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_151",
+    "source": "qwen3_8b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_152",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_153",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_154",
+    "source": "qwen3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_155",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_156",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_157",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_158",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_159",
+    "source": "gemma3_4b_greedy",
+    "Lq": "rus_Cyrl",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_160",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_161",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_162",
+    "source": "gemma3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_163",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_164",
+    "source": "qwen3_8b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_165",
+    "source": "ministral_8b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_166",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_167",
+    "source": "qwen3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_168",
+    "source": "gemma3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_169",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_170",
+    "source": "qwen3_8b_greedy",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_171",
+    "source": "gemma3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_172",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_173",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_174",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_175",
+    "source": "qwen3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_176",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_177",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_178",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_179",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_180",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_181",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_182",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_183",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_184",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_185",
+    "source": "qwen3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_186",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_187",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_188",
+    "source": "qwen3_8b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_189",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_190",
+    "source": "qwen3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_191",
+    "source": "gemma3_4b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_192",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_193",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_194",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_195",
+    "source": "llama3_2_3b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "OTHER"
+  },
+  {
+    "audit_id": "aud_196",
+    "source": "qwen3_8b_greedy",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_197",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_198",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_199",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "tur_Latn",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_200",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_201",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_202",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_203",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_204",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_205",
+    "source": "qwen3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_206",
+    "source": "ministral_8b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_207",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_208",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_209",
+    "source": "qwen3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_210",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_211",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_212",
+    "source": "qwen3_8b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_213",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_214",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_215",
+    "source": "qwen3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_216",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_217",
+    "source": "qwen3_8b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_218",
+    "source": "gemma3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_219",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_220",
+    "source": "qwen3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_221",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_222",
+    "source": "qwen3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_223",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_224",
+    "source": "ministral_8b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_225",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_226",
+    "source": "qwen3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_227",
+    "source": "qwen3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_228",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_229",
+    "source": "gemma3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_230",
+    "source": "ministral_8b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_231",
+    "source": "llama3_2_3b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_232",
+    "source": "ministral_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_233",
+    "source": "gemma3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_234",
+    "source": "qwen3_4b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  },
+  {
+    "audit_id": "aud_235",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_236",
+    "source": "gemma3_4b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_237",
+    "source": "ministral_8b_greedy",
+    "Lq": "cmn_Hans",
+    "c": 0,
+    "is_edge": false,
+    "rule_pred": "VAL_A"
+  },
+  {
+    "audit_id": "aud_238",
+    "source": "gemma3_4b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": false,
+    "rule_pred": "VAL_B"
+  },
+  {
+    "audit_id": "aud_239",
+    "source": "qwen3_8b_expl_ver",
+    "Lq": "cmn_Hans",
+    "c": 1,
+    "is_edge": true,
+    "rule_pred": "CONFLICT_REPORTED"
+  }
+]

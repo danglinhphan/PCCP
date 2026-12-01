@@ -1,0 +1,14 @@
+.PHONY: test reproduce-v5 verify-latex
+
+test:
+	.venv/bin/pytest -q
+
+reproduce-v5:
+	.venv/bin/python scripts/analyze_v4_all.py --out-dir outputs/v4
+	.venv/bin/python scripts/analyze_v5_breakthrough.py
+	.venv/bin/python scripts/build_v4_paper_metrics.py
+	.venv/bin/python scripts/verify_v4_latex_numbers.py
+	.venv/bin/python scripts/plot_v4_figures.py
+
+verify-latex:
+	.venv/bin/python scripts/verify_v4_latex_numbers.py

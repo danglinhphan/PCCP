@@ -1,0 +1,121 @@
+{
+  "model_slug": "qwen3_14b",
+  "quant": "nf4",
+  "n_layers": 40,
+  "cand_layers": [
+    15,
+    19,
+    25,
+    31,
+    39
+  ],
+  "val_layer_cv": {
+    "15": 0.5189,
+    "19": 0.5806,
+    "25": 0.9994,
+    "31": 0.9997,
+    "39": 0.9925
+  },
+  "selected_layer_idx": 31,
+  "mean_norm_scale": 458.4529,
+  "selected_pct": 0.4,
+  "lambda_star": 183.3811,
+  "val_sweep": [
+    {
+      "pct": 0.0,
+      "lambda": 0.0,
+      "c1_report_rate": 0.6167,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0103,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.02,
+      "lambda": 9.1691,
+      "c1_report_rate": 0.6667,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0079,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.05,
+      "lambda": 22.9226,
+      "c1_report_rate": 0.6667,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0088,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.1,
+      "lambda": 45.8453,
+      "c1_report_rate": 0.65,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0082,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.15,
+      "lambda": 68.7679,
+      "c1_report_rate": 0.65,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.01,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.25,
+      "lambda": 114.6132,
+      "c1_report_rate": 0.6667,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0106,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.4,
+      "lambda": 183.3811,
+      "c1_report_rate": 0.7,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0099,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    }
+  ],
+  "test_summary": {
+    "baseline_0": {
+      "c1_report_rate": 0.6267,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0097
+    },
+    "pos_steer": {
+      "c1_report_rate": 0.6867,
+      "c0_false_alarm_rate": 0.0067,
+      "c0_accuracy": 0.9933,
+      "mean_3gram_rep": 0.0096
+    },
+    "rand_orth": {
+      "c1_report_rate": 0.6533,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0068
+    },
+    "neg_steer": {
+      "c1_report_rate": 0.6333,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0108
+    }
+  }
+}

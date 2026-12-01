@@ -1,0 +1,8 @@
+{
+  "stage1_branch": "FALLBACK_CONTRASTIVE_B4",
+  "stage1_pass_count": 1,
+  "stage3_steering_branch": "PARTIAL_OR_NULL_STEERING",
+  "stage3_strong_steering_count": 2,
+  "stage4_w1_branch": "SIMPLIFY_TO_ADAPTIVE_SHRINKAGE",
+  "stage4_w1_gain_models": 1
+}

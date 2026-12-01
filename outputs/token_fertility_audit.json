@@ -1,0 +1,95 @@
+{
+  "n_sentences": 1012,
+  "models": {
+    "qwen3": {
+      "total_tokens": {
+        "eng": 27621,
+        "swe": 43240,
+        "deu": 43058,
+        "rus": 48471,
+        "tur": 44846,
+        "cmn": 27701
+      },
+      "fertility_ratio_vs_eng": {
+        "eng": 1.0,
+        "swe": 1.565,
+        "deu": 1.559,
+        "rus": 1.755,
+        "tur": 1.624,
+        "cmn": 1.003
+      }
+    },
+    "gemma3": {
+      "total_tokens": {
+        "eng": 27114,
+        "swe": 37303,
+        "deu": 36020,
+        "rus": 37023,
+        "tur": 37142,
+        "cmn": 29240
+      },
+      "fertility_ratio_vs_eng": {
+        "eng": 1.0,
+        "swe": 1.376,
+        "deu": 1.328,
+        "rus": 1.365,
+        "tur": 1.37,
+        "cmn": 1.078
+      }
+    },
+    "llama3.1": {
+      "total_tokens": {
+        "eng": 27171,
+        "swe": 42624,
+        "deu": 42974,
+        "rus": 43916,
+        "tur": 38095,
+        "cmn": 34808
+      },
+      "fertility_ratio_vs_eng": {
+        "eng": 1.0,
+        "swe": 1.569,
+        "deu": 1.582,
+        "rus": 1.616,
+        "tur": 1.402,
+        "cmn": 1.281
+      }
+    },
+    "ministral": {
+      "total_tokens": {
+        "eng": 27827,
+        "swe": 39130,
+        "deu": 36297,
+        "rus": 41857,
+        "tur": 41493,
+        "cmn": 39043
+      },
+      "fertility_ratio_vs_eng": {
+        "eng": 1.0,
+        "swe": 1.406,
+        "deu": 1.304,
+        "rus": 1.504,
+        "tur": 1.491,
+        "cmn": 1.403
+      }
+    },
+    "glm4": {
+      "total_tokens": {
+        "eng": 27185,
+        "swe": 40659,
+        "deu": 39410,
+        "rus": 38710,
+        "tur": 44714,
+        "cmn": 25720
+      },
+      "fertility_ratio_vs_eng": {
+        "eng": 1.0,
+        "swe": 1.496,
+        "deu": 1.45,
+        "rus": 1.424,
+        "tur": 1.645,
+        "cmn": 0.946
+      }
+    }
+  }
+}

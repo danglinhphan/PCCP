@@ -1,0 +1,21 @@
+seed: 42
+languages: ["eng_Latn", "swe_Latn", "deu_Latn", "rus_Cyrl", "tur_Latn", "cmn_Hans"]
+pilot_pairs:
+  - ["eng_Latn", "rus_Cyrl"]
+  - ["eng_Latn", "cmn_Hans"]
+  - ["eng_Latn", "swe_Latn"]
+lengths: [1000, 2500]
+modes: ["word_matched", "token_matched"]
+token_tolerance: 15
+models:
+  - name: "Qwen/Qwen3-4B-MLX-4bit"
+    short_name: "qwen3-4b"
+  - name: "mlx-community/gemma-3-4b-it-4bit"
+    short_name: "gemma3-4b"
+inference:
+  batch_size: 1
+  top_k_logits: 50
+  clear_cache_every: 50
+  thermal_sleep_sec: 5
+  thermal_sleep_every: 25
+  kv_bits: 8

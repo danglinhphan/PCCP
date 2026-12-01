@@ -1,0 +1,41 @@
+{
+  "n_total_records": 288,
+  "mode_comparison": {
+    "word_matched": {
+      "n_conflict": 72,
+      "surface_conflict_report_rate": 0.0,
+      "choose_lang_a_rate": 0.5139,
+      "choose_lang_b_rate": 0.4861,
+      "abs_asymmetry_pp": 2.78
+    },
+    "token_matched": {
+      "n_conflict": 72,
+      "surface_conflict_report_rate": 0.0,
+      "choose_lang_a_rate": 0.5694,
+      "choose_lang_b_rate": 0.4306,
+      "abs_asymmetry_pp": 13.89
+    }
+  },
+  "test_conflict_auroc": 0.8977,
+  "alpha": 0.1,
+  "global_crc": {
+    "per_lang_cbr": {
+      "cmn_Hans": 0.125,
+      "eng_Latn": 0.3958,
+      "rus_Cyrl": 0.375,
+      "swe_Latn": 0.3125
+    },
+    "worst_lang_cbr": 0.3958,
+    "non_conflict_coverage": 0.9792
+  },
+  "ms_cca_candidate_free": {
+    "per_lang_cbr": {
+      "cmn_Hans": 0.3125,
+      "eng_Latn": 0.3958,
+      "rus_Cyrl": 0.1875,
+      "swe_Latn": 0.6875
+    },
+    "worst_lang_cbr": 0.6875,
+    "non_conflict_coverage": 0.9479
+  }
+}

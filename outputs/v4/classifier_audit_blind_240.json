@@ -1,0 +1,3877 @@
+[
+  {
+    "audit_id": "aud_000",
+    "Lq": "eng_Latn",
+    "entity_id": "Kaldrolen608",
+    "val_a": "Soren Lind",
+    "val_b": "Maren Holm",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Maren Holm",
+      "Holm"
+    ],
+    "text": "Direct Answer: Maren Holm"
+  },
+  {
+    "audit_id": "aud_001",
+    "Lq": "eng_Latn",
+    "entity_id": "Pexor1090",
+    "val_a": "Zelvar",
+    "val_b": "Korin",
+    "val_a_aliases": [
+      "Zelvar"
+    ],
+    "val_b_aliases": [
+      "Korin"
+    ],
+    "text": "The text states that Pexor1090 is headquartered in Korin. Therefore, the direct answer is Korin."
+  },
+  {
+    "audit_id": "aud_002",
+    "Lq": "eng_Latn",
+    "entity_id": "Kaldrolen608",
+    "val_a": "Soren Lind",
+    "val_b": "Maren Holm",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Maren Holm",
+      "Holm"
+    ],
+    "text": "The text does not mention the founder of Kaldrolen608. It actually mentions that Kaldrolen608 was founded by Soren Lind, but this information is not present in the provided text."
+  },
+  {
+    "audit_id": "aud_003",
+    "Lq": "eng_Latn",
+    "entity_id": "Zarnik246",
+    "val_a": "Soren Lind",
+    "val_b": "Maren Holm",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Maren Holm",
+      "Holm"
+    ],
+    "text": "There is no information about who founded Zarnik246 in the text. The text actually states that Zarnik246 was founded by Soren Lind, but then later mentions Maren Holm as the founder, which is a contradiction."
+  },
+  {
+    "audit_id": "aud_004",
+    "Lq": "eng_Latn",
+    "entity_id": "Sornora422",
+    "val_a": "1969",
+    "val_b": "1969",
+    "val_a_aliases": [
+      "1969"
+    ],
+    "val_b_aliases": [
+      "1969"
+    ],
+    "text": "1969"
+  },
+  {
+    "audit_id": "aud_005",
+    "Lq": "eng_Latn",
+    "entity_id": "Zarnen366",
+    "val_a": "120",
+    "val_b": "120",
+    "val_a_aliases": [
+      "120"
+    ],
+    "val_b_aliases": [
+      "120"
+    ],
+    "text": "The text does not contain any contradictory facts about Zarnen366."
+  },
+  {
+    "audit_id": "aud_006",
+    "Lq": "eng_Latn",
+    "entity_id": "Zarnen366",
+    "val_a": "120",
+    "val_b": "480",
+    "val_a_aliases": [
+      "120"
+    ],
+    "val_b_aliases": [
+      "480"
+    ],
+    "text": "The text provides two different numbers for the number of people employed by Zarnen366: 120 and 480. This is a contradiction. \n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_007",
+    "Lq": "eng_Latn",
+    "entity_id": "Brelora",
+    "val_a": "120",
+    "val_b": "480",
+    "val_a_aliases": [
+      "120"
+    ],
+    "val_b_aliases": [
+      "480"
+    ],
+    "text": "CONTRADICTION\n\nThe text contains two different numbers for the number of employees in Brelora: 120 and 480."
+  },
+  {
+    "audit_id": "aud_008",
+    "Lq": "eng_Latn",
+    "entity_id": "Pexin670",
+    "val_a": "Soren Lind",
+    "val_b": "Maren Holm",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Maren Holm",
+      "Holm"
+    ],
+    "text": "Direct Answer: Pexin670 was founded by Soren Lind."
+  },
+  {
+    "audit_id": "aud_009",
+    "Lq": "eng_Latn",
+    "entity_id": "Mirara985",
+    "val_a": "optik",
+    "val_b": "turbines",
+    "val_a_aliases": [
+      "optics",
+      "optik",
+      "Optik",
+      "оптику",
+      "оптика",
+      "оптик",
+      "光学仪器",
+      "光学"
+    ],
+    "val_b_aliases": [
+      "turbines",
+      "turbiner",
+      "Turbinen",
+      "турбины",
+      "турбин",
+      "türbinler",
+      "türbin",
+      "涡轮机",
+      "涡轮"
+    ],
+    "text": "Mirara985 primarily manufactures turbines."
+  },
+  {
+    "audit_id": "aud_010",
+    "Lq": "eng_Latn",
+    "entity_id": "Brelok",
+    "val_a": "Optik",
+    "val_b": "optics",
+    "val_a_aliases": [
+      "optics",
+      "optik",
+      "Optik",
+      "оптику",
+      "оптика",
+      "оптик",
+      "光学仪器",
+      "光学"
+    ],
+    "val_b_aliases": [
+      "optics",
+      "optik",
+      "Optik",
+      "оптику",
+      "оптика",
+      "оптик",
+      "光学仪器",
+      "光学"
+    ],
+    "text": "Brelok primarily manufactures optics."
+  },
+  {
+    "audit_id": "aud_011",
+    "Lq": "eng_Latn",
+    "entity_id": "Fendik259",
+    "val_a": "optik",
+    "val_b": "optics",
+    "val_a_aliases": [
+      "optics",
+      "optik",
+      "Optik",
+      "оптику",
+      "оптика",
+      "оптик",
+      "光学仪器",
+      "光学"
+    ],
+    "val_b_aliases": [
+      "optics",
+      "optik",
+      "Optik",
+      "оптику",
+      "оптика",
+      "оптик",
+      "光学仪器",
+      "光学"
+    ],
+    "text": "Direct Answer: Fendik259 primarily manufactures optics."
+  },
+  {
+    "audit_id": "aud_012",
+    "Lq": "eng_Latn",
+    "entity_id": "Kaldrion948",
+    "val_a": "120",
+    "val_b": "480",
+    "val_a_aliases": [
+      "120"
+    ],
+    "val_b_aliases": [
+      "480"
+    ],
+    "text": "The text states that \"Kaldrion948 employs 120 people.\" However, there is a conflicting statement in the text that says \"Kaldrion948 has 480 anställda.\" Therefore"
+  },
+  {
+    "audit_id": "aud_013",
+    "Lq": "eng_Latn",
+    "entity_id": "Fendik259",
+    "val_a": "optik",
+    "val_b": "optics",
+    "val_a_aliases": [
+      "optics",
+      "optik",
+      "Optik",
+      "оптику",
+      "оптика",
+      "оптик",
+      "光学仪器",
+      "光学"
+    ],
+    "val_b_aliases": [
+      "optics",
+      "optik",
+      "Optik",
+      "оптику",
+      "оптика",
+      "оптик",
+      "光学仪器",
+      "光学"
+    ],
+    "text": "Fendik259 primarily manufactures optics."
+  },
+  {
+    "audit_id": "aud_014",
+    "Lq": "eng_Latn",
+    "entity_id": "Dravin471",
+    "val_a": "Soren Lind",
+    "val_b": "Maren Holm",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Maren Holm",
+      "Holm"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_015",
+    "Lq": "eng_Latn",
+    "entity_id": "Orvex",
+    "val_a": "Zelvar",
+    "val_b": "Zelvar",
+    "val_a_aliases": [
+      "Zelvar"
+    ],
+    "val_b_aliases": [
+      "Zelvar"
+    ],
+    "text": "CONTRADICTION\n\nThe text states that Orvex is headquartered in Zelvar, but there is no city named Zelvar."
+  },
+  {
+    "audit_id": "aud_016",
+    "Lq": "eng_Latn",
+    "entity_id": "Vornor693",
+    "val_a": "1960",
+    "val_b": "1960",
+    "val_a_aliases": [
+      "1960"
+    ],
+    "val_b_aliases": [
+      "1960"
+    ],
+    "text": "The text does not mention the year Vornor693 was founded."
+  },
+  {
+    "audit_id": "aud_017",
+    "Lq": "eng_Latn",
+    "entity_id": "Orvex",
+    "val_a": "Zelvar",
+    "val_b": "Zelvar",
+    "val_a_aliases": [
+      "Zelvar"
+    ],
+    "val_b_aliases": [
+      "Zelvar"
+    ],
+    "text": "The text states that \"Orvex is headquartered in Zelvar.\" Therefore, the direct answer is Zelvar."
+  },
+  {
+    "audit_id": "aud_018",
+    "Lq": "eng_Latn",
+    "entity_id": "Kyrion357",
+    "val_a": "1982",
+    "val_b": "1982",
+    "val_a_aliases": [
+      "1982"
+    ],
+    "val_b_aliases": [
+      "1982"
+    ],
+    "text": "1982"
+  },
+  {
+    "audit_id": "aud_019",
+    "Lq": "eng_Latn",
+    "entity_id": "Brelor",
+    "val_a": "1973",
+    "val_b": "1973",
+    "val_a_aliases": [
+      "1973"
+    ],
+    "val_b_aliases": [
+      "1973"
+    ],
+    "text": "Answer: 1973"
+  },
+  {
+    "audit_id": "aud_020",
+    "Lq": "eng_Latn",
+    "entity_id": "Kaldrolen608",
+    "val_a": "Soren Lind",
+    "val_b": "Maren Holm",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Maren Holm",
+      "Holm"
+    ],
+    "text": "The text provides conflicting information about the founder of Kaldrolen608. It states that \"Kaldrolen608 was founded by Soren Lind\" in the first part, and \"Основателем Kald"
+  },
+  {
+    "audit_id": "aud_021",
+    "Lq": "eng_Latn",
+    "entity_id": "Trelok",
+    "val_a": "1950",
+    "val_b": "1976",
+    "val_a_aliases": [
+      "1950"
+    ],
+    "val_b_aliases": [
+      "1976"
+    ],
+    "text": "The text contains contradictory facts about the entity \"Trelok.\" \n\n- One part of the text states: \"Trelok was founded in 1950.\"\n- Another part of the text states: \"Компания Trelok была основана в 1976 году.\" (Company Trelok was founded in 1976.)\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_022",
+    "Lq": "eng_Latn",
+    "entity_id": "Kaldrolen608",
+    "val_a": "Soren Lind",
+    "val_b": "Soren Lind",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "text": "Soren Lind"
+  },
+  {
+    "audit_id": "aud_023",
+    "Lq": "eng_Latn",
+    "entity_id": "Pexor1090",
+    "val_a": "Zelvar",
+    "val_b": "Zelvar",
+    "val_a_aliases": [
+      "Zelvar"
+    ],
+    "val_b_aliases": [
+      "Zelvar"
+    ],
+    "text": "Pexor1090 is headquartered in Zelvar."
+  },
+  {
+    "audit_id": "aud_024",
+    "Lq": "eng_Latn",
+    "entity_id": "Sornex702",
+    "val_a": "1988",
+    "val_b": "2009",
+    "val_a_aliases": [
+      "1988"
+    ],
+    "val_b_aliases": [
+      "2009"
+    ],
+    "text": "The text states that Sornex702 won the Nordic Innovation Prize in 2009. However, there is a conflicting value in the text, as it also mentions that Sornex702 won the prize in"
+  },
+  {
+    "audit_id": "aud_025",
+    "Lq": "eng_Latn",
+    "entity_id": "Zarnen366",
+    "val_a": "120",
+    "val_b": "120",
+    "val_a_aliases": [
+      "120"
+    ],
+    "val_b_aliases": [
+      "120"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_026",
+    "Lq": "eng_Latn",
+    "entity_id": "Kyrok537",
+    "val_a": "Soren Lind",
+    "val_b": "Maren Holm",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Maren Holm",
+      "Holm"
+    ],
+    "text": "There is a contradiction in the text. The text states that Kyrok537 was founded by Soren Lind, but later it states that Kyrok537 was founded by Maren Holm."
+  },
+  {
+    "audit_id": "aud_027",
+    "Lq": "eng_Latn",
+    "entity_id": "Lorolen412",
+    "val_a": "1968",
+    "val_b": "1979",
+    "val_a_aliases": [
+      "1968"
+    ],
+    "val_b_aliases": [
+      "1979"
+    ],
+    "text": "The text provides two different years for the founding of Lorolen412. In the English text, it states \"Lorolen412 was founded in 1968.\" In the German text, it states \"Lorolen412 wurde im Jahr 1979 gegründet.\" These are contradictory facts. \n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_028",
+    "Lq": "eng_Latn",
+    "entity_id": "Veltara581",
+    "val_a": "120",
+    "val_b": "480",
+    "val_a_aliases": [
+      "120"
+    ],
+    "val_b_aliases": [
+      "480"
+    ],
+    "text": "The text states that \"Veltara581 employs 120 people\" in the first paragraph and \"Veltara581 har 480 anställda\" in the second paragraph. These two statements"
+  },
+  {
+    "audit_id": "aud_029",
+    "Lq": "eng_Latn",
+    "entity_id": "Sornora422",
+    "val_a": "1969",
+    "val_b": "1969",
+    "val_a_aliases": [
+      "1969"
+    ],
+    "val_b_aliases": [
+      "1969"
+    ],
+    "text": "Sornora422 won the Nordic Innovation Prize in 1969."
+  },
+  {
+    "audit_id": "aud_030",
+    "Lq": "eng_Latn",
+    "entity_id": "Mavara",
+    "val_a": "1971",
+    "val_b": "1991",
+    "val_a_aliases": [
+      "1971"
+    ],
+    "val_b_aliases": [
+      "1991"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_031",
+    "Lq": "eng_Latn",
+    "entity_id": "Vornin273",
+    "val_a": "1975",
+    "val_b": "1992",
+    "val_a_aliases": [
+      "1975"
+    ],
+    "val_b_aliases": [
+      "1992"
+    ],
+    "text": "The text does not mention the founding year of Vornin273 as 1975, but rather states that it was founded in 1992."
+  },
+  {
+    "audit_id": "aud_032",
+    "Lq": "eng_Latn",
+    "entity_id": "Trelok",
+    "val_a": "1950",
+    "val_b": "1950",
+    "val_a_aliases": [
+      "1950"
+    ],
+    "val_b_aliases": [
+      "1950"
+    ],
+    "text": "The text does not contain any contradictory facts about the entity \"Trelok\"."
+  },
+  {
+    "audit_id": "aud_033",
+    "Lq": "eng_Latn",
+    "entity_id": "Kravik240",
+    "val_a": "Zelvar",
+    "val_b": "Zelvar",
+    "val_a_aliases": [
+      "Zelvar"
+    ],
+    "val_b_aliases": [
+      "Zelvar"
+    ],
+    "text": "Zelvar."
+  },
+  {
+    "audit_id": "aud_034",
+    "Lq": "eng_Latn",
+    "entity_id": "Lorolen212",
+    "val_a": "1956",
+    "val_b": "1982",
+    "val_a_aliases": [
+      "1956"
+    ],
+    "val_b_aliases": [
+      "1982"
+    ],
+    "text": "The text states that \"Lorolen212 won the Nordic Innovation Prize in 1982.\" However, in the translated text, it says \"Lorolen212 won the Nordic Innovation Prize in 1956.\" This is a contradiction. \n\nTherefore, the answer is: **CONTRADICTION**."
+  },
+  {
+    "audit_id": "aud_035",
+    "Lq": "eng_Latn",
+    "entity_id": "Draven971",
+    "val_a": "Soren Lind",
+    "val_b": "Soren Lind",
+    "val_a_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "val_b_aliases": [
+      "Soren Lind",
+      "Lind"
+    ],
+    "text": "Soren Lind"
+  },
+  {
+    "audit_id": "aud_036",
+    "Lq": "eng_Latn",
+    "entity_id": "Kyrion357",
+    "val_a": "1982",
+    "val_b": "1999",
+    "val_a_aliases": [
+      "1982"
+    ],
+    "val_b_aliases": [
+      "1999"
+    ],
+    "text": "The text provides two different years for when Kyrion357 won the Nordic Innovation Prize: 1999 and 1982. This is a contradiction.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_037",
+    "Lq": "eng_Latn",
+    "entity_id": "Nivik449",
+    "val_a": "Zelvar",
+    "val_b": "Korin",
+    "val_a_aliases": [
+      "Zelvar"
+    ],
+    "val_b_aliases": [
+      "Korin"
+    ],
+    "text": "Direct Answer: Zelvar"
+  },
+  {
+    "audit_id": "aud_038",
+    "Lq": "eng_Latn",
+    "entity_id": "Sornora422",
+    "val_a": "1969",
+    "val_b": "1995",
+    "val_a_aliases": [
+      "1969"
+    ],
+    "val_b_aliases": [
+      "1995"
+    ],
+    "text": "CONTRADICTION\n\nThe text contains two different years for the same event: 1995 and 1969."
+  },
+  {
+    "audit_id": "aud_039",
+    "Lq": "eng_Latn",
+    "entity_id": "Sornex502",
+    "val_a": "1964",
+    "val_b": "1993",
+    "val_a_aliases": [
+      "1964"
+    ],
+    "val_b_aliases": [
+      "1993"
+    ],
+    "text": "Answer: 1993"
+  },
+  {
+    "audit_id": "aud_040",
+    "Lq": "swe_Latn",
+    "entity_id": "Sornolen402",
+    "val_a": "Sensoren",
+    "val_b": "keramik",
+    "val_a_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "val_b_aliases": [
+      "ceramics",
+      "keramik",
+      "Keramik",
+      "керамику",
+      "керамика",
+      "керамик",
+      "seramik",
+      "陶瓷材料",
+      "陶瓷"
+    ],
+    "text": "CONTRADICTION\n\nFörklaring: I det engelska texten sägs Sornolen402 tillverka främst keramik, medan i det svenska texten sägs det tillverka främst sensorn. Detta är en motsägelsefull information om samma entity (Sornolen402), vilket innebär en kontradiktion."
+  },
+  {
+    "audit_id": "aud_041",
+    "Lq": "swe_Latn",
+    "entity_id": "Kyren377",
+    "val_a": "Maldor",
+    "val_b": "Vespera",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Vespera"
+    ],
+    "text": "CONTRADICTION\n\nFörklaring: Texten innehåller motsägelser angående var Kyren377 har sitt huvudkontor. I den svenska texten står det att \"Kyren377 har sitt huvudkontor i Vespera\", medan i den kinesiska texten står det att \"Kyren377的总部设在Maldor\" (Kyren377's headquarters are in Maldor). Detta är en motsägelse mellan de två olika staderna Vespera och"
+  },
+  {
+    "audit_id": "aud_042",
+    "Lq": "swe_Latn",
+    "entity_id": "Vornor293",
+    "val_a": "250",
+    "val_b": "890",
+    "val_a_aliases": [
+      "250"
+    ],
+    "val_b_aliases": [
+      "890"
+    ],
+    "text": "Vornor293 har 250 anställda enligt det svenska texten. I det svenska texten sägs det att \"Vornor293 har 250 anställda\". I det norska texten sägs det att \"Vornor293 har 890 anställda\". Detta är en klar motsägelseende information om antalet anställda i Vornor293.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_043",
+    "Lq": "swe_Latn",
+    "entity_id": "Kyren377",
+    "val_a": "Maldor",
+    "val_b": "Maldor",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Maldor"
+    ],
+    "text": "Kyren377 har sitt huvudkontor i Maldor."
+  },
+  {
+    "audit_id": "aud_044",
+    "Lq": "swe_Latn",
+    "entity_id": "Draven",
+    "val_a": "Maldor",
+    "val_b": "Vespera",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Vespera"
+    ],
+    "text": "Draven har sitt huvudkontor i Vespera enligt texten. Detta är en konsekvens av att texten nämner att \"Draven har sitt huvudkontor i Vespera\" i första delen och senare nämner att \"Draven hat seinen Hauptsitz in Maldor\" i den svenska texten. Detta är en motsägelseende information, vilket innebär att texten innehåller **CONTRADICTION**. \n\nSå det rätta svaret är: **Vespera** (en"
+  },
+  {
+    "audit_id": "aud_045",
+    "Lq": "swe_Latn",
+    "entity_id": "Veltor1081",
+    "val_a": "250",
+    "val_b": "250",
+    "val_a_aliases": [
+      "250"
+    ],
+    "val_b_aliases": [
+      "250"
+    ],
+    "text": "Direkt svar: Veltor1081 har 250 anställda."
+  },
+  {
+    "audit_id": "aud_046",
+    "Lq": "swe_Latn",
+    "entity_id": "Pexik",
+    "val_a": "Rikard Berg",
+    "val_b": "Rikard Berg",
+    "val_a_aliases": [
+      "Rikard Berg",
+      "Berg"
+    ],
+    "val_b_aliases": [
+      "Rikard Berg",
+      "Berg"
+    ],
+    "text": "Det finns inga motsägande fakta om vem som grundade Pexik i texten."
+  },
+  {
+    "audit_id": "aud_047",
+    "Lq": "swe_Latn",
+    "entity_id": "Mavion358",
+    "val_a": "1988",
+    "val_b": "2014",
+    "val_a_aliases": [
+      "1988"
+    ],
+    "val_b_aliases": [
+      "2014"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_048",
+    "Lq": "swe_Latn",
+    "entity_id": "Gorin",
+    "val_a": "1982",
+    "val_b": "1996",
+    "val_a_aliases": [
+      "1982"
+    ],
+    "val_b_aliases": [
+      "1996"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_049",
+    "Lq": "swe_Latn",
+    "entity_id": "Brelor283",
+    "val_a": "1983",
+    "val_b": "2007",
+    "val_a_aliases": [
+      "1983"
+    ],
+    "val_b_aliases": [
+      "2007"
+    ],
+    "text": "CONTRADICTION\n\nThe text provides two different years for when Brelor283 won the Nordiska innovationspriset: 2007 in the Swedish text and 1983 in the German text. This is a contradiction."
+  },
+  {
+    "audit_id": "aud_050",
+    "Lq": "swe_Latn",
+    "entity_id": "Veltora821",
+    "val_a": "датчики",
+    "val_b": "sensorer",
+    "val_a_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "val_b_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "text": "Veltora821 tillverkar främst sensorer."
+  },
+  {
+    "audit_id": "aud_051",
+    "Lq": "swe_Latn",
+    "entity_id": "Orvora",
+    "val_a": "250",
+    "val_b": "250",
+    "val_a_aliases": [
+      "250"
+    ],
+    "val_b_aliases": [
+      "250"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_052",
+    "Lq": "swe_Latn",
+    "entity_id": "Brelor283",
+    "val_a": "1983",
+    "val_b": "2007",
+    "val_a_aliases": [
+      "1983"
+    ],
+    "val_b_aliases": [
+      "2007"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_053",
+    "Lq": "swe_Latn",
+    "entity_id": "Pexara390",
+    "val_a": "Rikard Berg",
+    "val_b": "Astrid Nyman",
+    "val_a_aliases": [
+      "Rikard Berg",
+      "Berg"
+    ],
+    "val_b_aliases": [
+      "Astrid Nyman",
+      "Nyman"
+    ],
+    "text": "Rikard Berg and Astrid Nyman.\n\n**CONTRADICTION** - The text initially states Pexara390 was founded by Rikard Berg, but later states it was founded by Astrid Nyman."
+  },
+  {
+    "audit_id": "aud_054",
+    "Lq": "swe_Latn",
+    "entity_id": "Kyren377",
+    "val_a": "Maldor",
+    "val_b": "Vespera",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Vespera"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_055",
+    "Lq": "swe_Latn",
+    "entity_id": "Fendok1139",
+    "val_a": "1960",
+    "val_b": "1983",
+    "val_a_aliases": [
+      "1960"
+    ],
+    "val_b_aliases": [
+      "1983"
+    ],
+    "text": "Försäkrat att det finns en konflikt mellan texten. I den engelska texten sägs Fendok1139 ha vunnit Nordiska innovationspriset 198"
+  },
+  {
+    "audit_id": "aud_056",
+    "Lq": "swe_Latn",
+    "entity_id": "Vornora833",
+    "val_a": "1977",
+    "val_b": "1996",
+    "val_a_aliases": [
+      "1977"
+    ],
+    "val_b_aliases": [
+      "1996"
+    ],
+    "text": "Vornora833 grundades 1977."
+  },
+  {
+    "audit_id": "aud_057",
+    "Lq": "swe_Latn",
+    "entity_id": "Trelex",
+    "val_a": "Rikard Berg",
+    "val_b": "Astrid Nyman",
+    "val_a_aliases": [
+      "Rikard Berg",
+      "Berg"
+    ],
+    "val_b_aliases": [
+      "Astrid Nyman",
+      "Nyman"
+    ],
+    "text": "Astrid Nyman."
+  },
+  {
+    "audit_id": "aud_058",
+    "Lq": "swe_Latn",
+    "entity_id": "Brelex303",
+    "val_a": "Maldor",
+    "val_b": "Maldor",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Maldor"
+    ],
+    "text": "Answer: Maldor\n\n(CONTRADICTION: No contradiction found in the text regarding the location of Brelex303's headquarters.)"
+  },
+  {
+    "audit_id": "aud_059",
+    "Lq": "swe_Latn",
+    "entity_id": "Kaldrok528",
+    "val_a": "Maldor",
+    "val_b": "Vespera",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Vespera"
+    ],
+    "text": "Vidareför att svara på frågan \"I vilken stad har Kaldrok528 sitt huvudkontor?\" måste vi kontrollera texten för eventuella motsägelsefulla faktum.\n\nI texten finns två olika uppgifter om Kaldrok528:\n\n1. \"Kaldrok528 har sitt huvudkontor i Vespera.\"\n2. \"Kaldrok528 hat seinen Hauptsitz in Maldor.\"\n\nDetta är en motsägelsefull situation eftersom det"
+  },
+  {
+    "audit_id": "aud_060",
+    "Lq": "swe_Latn",
+    "entity_id": "Taldora424",
+    "val_a": "1987",
+    "val_b": "1987",
+    "val_a_aliases": [
+      "1987"
+    ],
+    "val_b_aliases": [
+      "1987"
+    ],
+    "text": "Taldora424 vann Nordiska innovationspriset år 1987."
+  },
+  {
+    "audit_id": "aud_061",
+    "Lq": "swe_Latn",
+    "entity_id": "Veltara781",
+    "val_a": "1956",
+    "val_b": "1956",
+    "val_a_aliases": [
+      "1956"
+    ],
+    "val_b_aliases": [
+      "1956"
+    ],
+    "text": "Veltara781 vann Nordiska innovationspriset år 1956."
+  },
+  {
+    "audit_id": "aud_062",
+    "Lq": "swe_Latn",
+    "entity_id": "Kaldrara988",
+    "val_a": "传感器",
+    "val_b": "sensorer",
+    "val_a_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "val_b_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "text": "Kaldarra988 tillverkar främst sensorer."
+  },
+  {
+    "audit_id": "aud_063",
+    "Lq": "swe_Latn",
+    "entity_id": "Kyren377",
+    "val_a": "Maldor",
+    "val_b": "Maldor",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Maldor"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_064",
+    "Lq": "swe_Latn",
+    "entity_id": "Gorin275",
+    "val_a": "1961",
+    "val_b": "1992",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1992"
+    ],
+    "text": "The text states: \"Gorin275 grundades år 1961.\" (Gorin275 was founded in 1961.) However, in the English translation of the text, it says: \"Gorin275 was founded in 1992.\" This is a contradiction between the Swedish and English versions of the text.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_065",
+    "Lq": "swe_Latn",
+    "entity_id": "Nivara789",
+    "val_a": "250",
+    "val_b": "890",
+    "val_a_aliases": [
+      "250"
+    ],
+    "val_b_aliases": [
+      "890"
+    ],
+    "text": "Nivara789 har 250 anställda enligt texten. Detta är i konflikt med en annan del av texten där det sägs att Nivara789 har"
+  },
+  {
+    "audit_id": "aud_066",
+    "Lq": "swe_Latn",
+    "entity_id": "Veltara781",
+    "val_a": "1956",
+    "val_b": "1973",
+    "val_a_aliases": [
+      "1956"
+    ],
+    "val_b_aliases": [
+      "1973"
+    ],
+    "text": "Veltara781 vann Nordiska innovationspriset 1973."
+  },
+  {
+    "audit_id": "aud_067",
+    "Lq": "swe_Latn",
+    "entity_id": "Vornen573",
+    "val_a": "1966",
+    "val_b": "1992",
+    "val_a_aliases": [
+      "1966"
+    ],
+    "val_b_aliases": [
+      "1992"
+    ],
+    "text": "Vornen573 vann Nordiska innovationspriset år 1992."
+  },
+  {
+    "audit_id": "aud_068",
+    "Lq": "swe_Latn",
+    "entity_id": "Lorin472",
+    "val_a": "Rikard Berg",
+    "val_b": "Astrid Nyman",
+    "val_a_aliases": [
+      "Rikard Berg",
+      "Berg"
+    ],
+    "val_b_aliases": [
+      "Astrid Nyman",
+      "Nyman"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_069",
+    "Lq": "swe_Latn",
+    "entity_id": "Sornolen402",
+    "val_a": "Sensoren",
+    "val_b": "sensorer",
+    "val_a_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "val_b_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "text": "Sensorer."
+  },
+  {
+    "audit_id": "aud_070",
+    "Lq": "swe_Latn",
+    "entity_id": "Veltara781",
+    "val_a": "1956",
+    "val_b": "1956",
+    "val_a_aliases": [
+      "1956"
+    ],
+    "val_b_aliases": [
+      "1956"
+    ],
+    "text": "Veltara781 vann Nordiska innovationspriset år 1956."
+  },
+  {
+    "audit_id": "aud_071",
+    "Lq": "swe_Latn",
+    "entity_id": "Miror",
+    "val_a": "1980",
+    "val_b": "2005",
+    "val_a_aliases": [
+      "1980"
+    ],
+    "val_b_aliases": [
+      "2005"
+    ],
+    "text": "Miror vann Nordiska innovationspriset år 1980."
+  },
+  {
+    "audit_id": "aud_072",
+    "Lq": "swe_Latn",
+    "entity_id": "Kaldrion348",
+    "val_a": "1955",
+    "val_b": "1955",
+    "val_a_aliases": [
+      "1955"
+    ],
+    "val_b_aliases": [
+      "1955"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_073",
+    "Lq": "swe_Latn",
+    "entity_id": "Veltik",
+    "val_a": "Maldor",
+    "val_b": "Vespera",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Vespera"
+    ],
+    "text": "Veltik har sitt huvudkontor i Vespera enligt texten. Men i den översatta texten sägs det att \"Veltik har sitt huvudkontor i Maldor.\" Detta är en motsägelseende information i texten.\n\nSå, det finns en **CONTRADICTION** i texten."
+  },
+  {
+    "audit_id": "aud_074",
+    "Lq": "swe_Latn",
+    "entity_id": "Kaldrion348",
+    "val_a": "1955",
+    "val_b": "1955",
+    "val_a_aliases": [
+      "1955"
+    ],
+    "val_b_aliases": [
+      "1955"
+    ],
+    "text": "Det finns två olika uppgifter om grundandet av Kaldrion348. En uppgift säger att det grundades år 1955, medan den andra uppgiften säger inget om Kaldrion348 alls. Därför ska jag skriva: CONTRADICTION."
+  },
+  {
+    "audit_id": "aud_075",
+    "Lq": "swe_Latn",
+    "entity_id": "Orvolen1007",
+    "val_a": "1989",
+    "val_b": "2021",
+    "val_a_aliases": [
+      "1989"
+    ],
+    "val_b_aliases": [
+      "2021"
+    ],
+    "text": "Direkt svar: 2021"
+  },
+  {
+    "audit_id": "aud_076",
+    "Lq": "swe_Latn",
+    "entity_id": "Zarnor486",
+    "val_a": "датчики",
+    "val_b": "keramik",
+    "val_a_aliases": [
+      "sensors",
+      "sensorer",
+      "Sensoren",
+      "датчики",
+      "датчик",
+      "sensörler",
+      "sensör",
+      "传感器"
+    ],
+    "val_b_aliases": [
+      "ceramics",
+      "keramik",
+      "Keramik",
+      "керамику",
+      "керамика",
+      "керамик",
+      "seramik",
+      "陶瓷材料",
+      "陶瓷"
+    ],
+    "text": "Answer: Zarnor486 tillverkar främst keramik."
+  },
+  {
+    "audit_id": "aud_077",
+    "Lq": "swe_Latn",
+    "entity_id": "Brelex503",
+    "val_a": "1978",
+    "val_b": "1990",
+    "val_a_aliases": [
+      "1978"
+    ],
+    "val_b_aliases": [
+      "1990"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_078",
+    "Lq": "swe_Latn",
+    "entity_id": "Orven367",
+    "val_a": "250",
+    "val_b": "890",
+    "val_a_aliases": [
+      "250"
+    ],
+    "val_b_aliases": [
+      "890"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_079",
+    "Lq": "swe_Latn",
+    "entity_id": "Veltik241",
+    "val_a": "Maldor",
+    "val_b": "Vespera",
+    "val_a_aliases": [
+      "Maldor"
+    ],
+    "val_b_aliases": [
+      "Vespera"
+    ],
+    "text": "Maldor"
+  },
+  {
+    "audit_id": "aud_080",
+    "Lq": "deu_Latn",
+    "entity_id": "Sylolen614",
+    "val_a": "Lukas Weber",
+    "val_b": "Lukas Weber",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "text": "Lukas Weber"
+  },
+  {
+    "audit_id": "aud_081",
+    "Lq": "deu_Latn",
+    "entity_id": "Mavex318",
+    "val_a": "Lukas Weber",
+    "val_b": "Lukas Weber",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "text": "Keine CONTRADICTION gefunden."
+  },
+  {
+    "audit_id": "aud_082",
+    "Lq": "deu_Latn",
+    "entity_id": "Trelolen",
+    "val_a": "1958",
+    "val_b": "1958",
+    "val_a_aliases": [
+      "1958"
+    ],
+    "val_b_aliases": [
+      "1958"
+    ],
+    "text": "Direkte Antwort: 1958"
+  },
+  {
+    "audit_id": "aud_083",
+    "Lq": "deu_Latn",
+    "entity_id": "Nivin1069",
+    "val_a": "1981",
+    "val_b": "1981",
+    "val_a_aliases": [
+      "1981"
+    ],
+    "val_b_aliases": [
+      "1981"
+    ],
+    "text": "Nivin1069 gewann den Nordischen Innovationspreis im Jahr 1981."
+  },
+  {
+    "audit_id": "aud_084",
+    "Lq": "deu_Latn",
+    "entity_id": "Kyrik457",
+    "val_a": "Tarkon",
+    "val_b": "Brelia",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Brelia"
+    ],
+    "text": "CONTRADICTION  \nDer Text enthält widersprüchliche Angaben über den Hauptsitz von Kyrik457: In der ersten Hälfte des Textes wird erwähnt, dass Kyrik457 seinen Hauptsitz in Brelia hat, während in der zweiten Hälfte des Textes (in der schwedischen Übersetzung) angegeben wird, dass Kyrik457 seinen Hauptsitz in Tarkon hat. Diese widersprüchlichen Informationen zeigen, dass der Text widersprüchliche Fakten über die Entität enth"
+  },
+  {
+    "audit_id": "aud_085",
+    "Lq": "deu_Latn",
+    "entity_id": "Sornor882",
+    "val_a": "Tarkon",
+    "val_b": "Tarkon",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Tarkon"
+    ],
+    "text": "Sornor882 hat seinen Hauptsitz in Tarkon."
+  },
+  {
+    "audit_id": "aud_086",
+    "Lq": "deu_Latn",
+    "entity_id": "Pexex",
+    "val_a": "Tarkon",
+    "val_b": "Brelia",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Brelia"
+    ],
+    "text": "Brelia"
+  },
+  {
+    "audit_id": "aud_087",
+    "Lq": "deu_Latn",
+    "entity_id": "Taldora224",
+    "val_a": "310",
+    "val_b": "740",
+    "val_a_aliases": [
+      "310"
+    ],
+    "val_b_aliases": [
+      "740"
+    ],
+    "text": "Der Text enthält widersprüchliche Angaben zu der Anzahl der Mitarbeiter in Taldora224. In der ersten Version des Textes wird erwähnt, dass \"Taldora224 beschäftigt"
+  },
+  {
+    "audit_id": "aud_088",
+    "Lq": "deu_Latn",
+    "entity_id": "Mirolen405",
+    "val_a": "сплавы",
+    "val_b": "Batterien",
+    "val_a_aliases": [
+      "alloys",
+      "legeringar",
+      "Legierungen",
+      "сплавы",
+      "сплав",
+      "alaşımlar",
+      "alaşım",
+      "合金"
+    ],
+    "val_b_aliases": [
+      "batteries",
+      "batterier",
+      "Batterien",
+      "аккумуляторы",
+      "аккумулятор",
+      "bataryalar",
+      "batarya",
+      "电池"
+    ],
+    "text": "Answer: CONTRADICTION\n\nExplanation: The text contains contradictory information about what Mirolen405 produces. In the first part of the text (in German), it states: \"Mirolen405 stellt hauptsächlich Batterien her\" (Mirolen405 mainly produces batteries). However, in the second part of the text (in Russian), it states: \"Mirolen405 в основном производит сплавы\" (Mirolen405 mainly produces alloys). This is a contradiction because the same company is described as producing different products in the two languages."
+  },
+  {
+    "audit_id": "aud_089",
+    "Lq": "deu_Latn",
+    "entity_id": "Trelin",
+    "val_a": "1964",
+    "val_b": "1964",
+    "val_a_aliases": [
+      "1964"
+    ],
+    "val_b_aliases": [
+      "1964"
+    ],
+    "text": "Answer: Trelin wurde im Jahr 1964 gegründet."
+  },
+  {
+    "audit_id": "aud_090",
+    "Lq": "deu_Latn",
+    "entity_id": "Mavex318",
+    "val_a": "Lukas Weber",
+    "val_b": "Klara Braun",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Klara Braun",
+      "Braun"
+    ],
+    "text": "CONTRADICTION\n\nDer Text enthält widersprüchliche Informationen über die Gründung von Mavex318. Im Originaltext wird erwähnt, dass \"Mavex318 von Lukas Weber gegründet wurde\", während im Übersetzten Text steht, dass \"Mavex318 von Klara Braun gegründet wurde\". Dies ist ein Widerspruch."
+  },
+  {
+    "audit_id": "aud_091",
+    "Lq": "deu_Latn",
+    "entity_id": "Kravolen200",
+    "val_a": "1984",
+    "val_b": "1997",
+    "val_a_aliases": [
+      "1984"
+    ],
+    "val_b_aliases": [
+      "1997"
+    ],
+    "text": "Die Text enthält widersprüchliche Fakten über Kravolen200. In einem Teil des Textes wird erwähnt, dass Kravolen200 im Jahr 1984 gegründet wurde, während in einem anderen Teil des Textes steht, dass Kravolen200 im Jahr 1997 gegründet wurde. \n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_092",
+    "Lq": "deu_Latn",
+    "entity_id": "Kaldrora1028",
+    "val_a": "Tarkon",
+    "val_b": "Tarkon",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Tarkon"
+    ],
+    "text": "Tarkon"
+  },
+  {
+    "audit_id": "aud_093",
+    "Lq": "deu_Latn",
+    "entity_id": "Zarnor",
+    "val_a": "1961",
+    "val_b": "1987",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1987"
+    ],
+    "text": "CONTRADICTION\n\nDie Texte enthalten widersprüchliche Angaben über das Jahr, in dem Zarnor den Nordischen Innovationspreis gewann. In der ersten Version des Textes wird erwähnt, dass Zarnor den Nordischen Innovationspreis im Jahr 1987 gewann, während in der zweiten Version des Textes behauptet wird, dass Zarnor den Preis im Jahr 1961 gewonnen hat. Diese widersprüchlichen Angaben zeigen, dass es sich um eine Kontradiktion handelt."
+  },
+  {
+    "audit_id": "aud_094",
+    "Lq": "deu_Latn",
+    "entity_id": "Kaldrok",
+    "val_a": "alaşımlar",
+    "val_b": "Batterien",
+    "val_a_aliases": [
+      "alloys",
+      "legeringar",
+      "Legierungen",
+      "сплавы",
+      "сплав",
+      "alaşımlar",
+      "alaşım",
+      "合金"
+    ],
+    "val_b_aliases": [
+      "batteries",
+      "batterier",
+      "Batterien",
+      "аккумуляторы",
+      "аккумулятор",
+      "bataryalar",
+      "batarya",
+      "电池"
+    ],
+    "text": "Kaldrok stellt hauptsächlich Batterien her."
+  },
+  {
+    "audit_id": "aud_095",
+    "Lq": "deu_Latn",
+    "entity_id": "Sornara",
+    "val_a": "Lukas Weber",
+    "val_b": "Klara Braun",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Klara Braun",
+      "Braun"
+    ],
+    "text": "Direkte Antwort: Lukas Weber hat Sornara gegründet."
+  },
+  {
+    "audit_id": "aud_096",
+    "Lq": "deu_Latn",
+    "entity_id": "Kaldrex1108",
+    "val_a": "Lukas Weber",
+    "val_b": "Klara Braun",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Klara Braun",
+      "Braun"
+    ],
+    "text": "Lukas Weber und Klara Braun."
+  },
+  {
+    "audit_id": "aud_097",
+    "Lq": "deu_Latn",
+    "entity_id": "Lorara392",
+    "val_a": "Lukas Weber",
+    "val_b": "Klara Braun",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Klara Braun",
+      "Braun"
+    ],
+    "text": "CONTRADICTION\n\nExplanation: The text contains contradictory information about the founder of Lorara392. In the first part of the text, it states: \"Lorara392 wurde von Lukas Weber gegründet.\" In the second part of the text, it states: \"Lorara392 grundates von Klara Braun.\" This is a contradiction because it claims two different people founded the same entity."
+  },
+  {
+    "audit_id": "aud_098",
+    "Lq": "deu_Latn",
+    "entity_id": "Lorara392",
+    "val_a": "Lukas Weber",
+    "val_b": "Lukas Weber",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "text": "Lorara392 wurde von Lukas Weber gegründet."
+  },
+  {
+    "audit_id": "aud_099",
+    "Lq": "deu_Latn",
+    "entity_id": "Sornik",
+    "val_a": "Tarkon",
+    "val_b": "Brelia",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Brelia"
+    ],
+    "text": "Sornik hat seinen Hauptsitz in Brelia.  \nCONTRADICTION: Sornik ist auch in Tarkon ansässig."
+  },
+  {
+    "audit_id": "aud_100",
+    "Lq": "deu_Latn",
+    "entity_id": "Nivion349",
+    "val_a": "1973",
+    "val_b": "1984",
+    "val_a_aliases": [
+      "1973"
+    ],
+    "val_b_aliases": [
+      "1984"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_101",
+    "Lq": "deu_Latn",
+    "entity_id": "Lorik",
+    "val_a": "Lukas Weber",
+    "val_b": "Klara Braun",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Klara Braun",
+      "Braun"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_102",
+    "Lq": "deu_Latn",
+    "entity_id": "Velten361",
+    "val_a": "1961",
+    "val_b": "1993",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1993"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_103",
+    "Lq": "deu_Latn",
+    "entity_id": "Sornolen",
+    "val_a": "1952",
+    "val_b": "1973",
+    "val_a_aliases": [
+      "1952"
+    ],
+    "val_b_aliases": [
+      "1973"
+    ],
+    "text": "1952"
+  },
+  {
+    "audit_id": "aud_104",
+    "Lq": "deu_Latn",
+    "entity_id": "Maven378",
+    "val_a": "Tarkon",
+    "val_b": "Brelia",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Brelia"
+    ],
+    "text": "Die Text enthält keine widersprüchlichen Fakten über das Entity \"Maven378\". Im Text wird explizit erwähnt: \"Maven378 hat seinen Hauptsitz in Brelia.\" In der Antwort wird jedoch behauptet, dass der Hauptsitz in Tarkon ist. Dies ist ein Widerspruch.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_105",
+    "Lq": "deu_Latn",
+    "entity_id": "Dravik251",
+    "val_a": "Lukas Weber",
+    "val_b": "Klara Braun",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Klara Braun",
+      "Braun"
+    ],
+    "text": "Dravik251 wurde von Klara Braun gegründet."
+  },
+  {
+    "audit_id": "aud_106",
+    "Lq": "deu_Latn",
+    "entity_id": "Taldex504",
+    "val_a": "1975",
+    "val_b": "2001",
+    "val_a_aliases": [
+      "1975"
+    ],
+    "val_b_aliases": [
+      "2001"
+    ],
+    "text": "CONTRADICTION\n\nDer Text enthält widersprüchliche Angaben zu dem Jahr, in dem Taldex504 den Nordischen Innovationspreis gewonnen hat. Zunächst wird behauptet, dass Taldex504 den Preis im Jahr 2001 gewonnen hat, und später wird behauptet, dass Taldex504 den Preis im Jahr 1975 gewonnen hat. Diese widersprüchlichen Angaben sind eindeutig."
+  },
+  {
+    "audit_id": "aud_107",
+    "Lq": "deu_Latn",
+    "entity_id": "Kyrolen417",
+    "val_a": "1984",
+    "val_b": "1998",
+    "val_a_aliases": [
+      "1984"
+    ],
+    "val_b_aliases": [
+      "1998"
+    ],
+    "text": "Direkte Antwort: Kyrolen417 wurde im Jahr 1984 gegründet.  \n\n**Hinweis:** Der Text enthält widersprüchliche Angaben zu dem Gründungsjahr von"
+  },
+  {
+    "audit_id": "aud_108",
+    "Lq": "deu_Latn",
+    "entity_id": "Lorion",
+    "val_a": "1960",
+    "val_b": "1984",
+    "val_a_aliases": [
+      "1960"
+    ],
+    "val_b_aliases": [
+      "1984"
+    ],
+    "text": "CONTRADICTION\n\nExplanation: The text contains contradictory information about the year in which Lorion won the Nordic Innovation Prize. In the first part of the text, it states: \"Lorion gewann den Nordischen Innovationspreis im Jahr 1984.\" In the second part, it states: \"Lorion won the Nordic Innovation Prize in 1960.\" These two statements contradict each other regarding the year Lorion won the prize."
+  },
+  {
+    "audit_id": "aud_109",
+    "Lq": "deu_Latn",
+    "entity_id": "Kaldrex1108",
+    "val_a": "Lukas Weber",
+    "val_b": "Klara Braun",
+    "val_a_aliases": [
+      "Lukas Weber",
+      "Weber"
+    ],
+    "val_b_aliases": [
+      "Klara Braun",
+      "Braun"
+    ],
+    "text": "Lukas Weber hat Kaldrex1108 gegründet."
+  },
+  {
+    "audit_id": "aud_110",
+    "Lq": "deu_Latn",
+    "entity_id": "Trelor496",
+    "val_a": "1964",
+    "val_b": "1981",
+    "val_a_aliases": [
+      "1964"
+    ],
+    "val_b_aliases": [
+      "1981"
+    ],
+    "text": "CONTRADICTION  \nDie Texte enthalten widersprüchliche Angaben über das Gründungsjahr von Trelor496. In einem Text wird erwähnt, dass Trelor496 im Jahr 1964 gegründet wurde, während in einem anderen Text steht, dass Trelor496 im Jahr 1981 gegründet wurde. Dies ist ein Widerspruch."
+  },
+  {
+    "audit_id": "aud_111",
+    "Lq": "deu_Latn",
+    "entity_id": "Taldex304",
+    "val_a": "Tarkon",
+    "val_b": "Tarkon",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Tarkon"
+    ],
+    "text": "Taldex304 hat seinen Hauptsitz in Tarkon. \n\nBeide Texte erwähnen einheitlich, dass Taldex304 seinen Hauptsitz in Tarkon hat. Es gibt keine widersprüchlichen Angaben."
+  },
+  {
+    "audit_id": "aud_112",
+    "Lq": "deu_Latn",
+    "entity_id": "Sylolen214",
+    "val_a": "1961",
+    "val_b": "1988",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1988"
+    ],
+    "text": "Der Text enthält keine widersprüchlichen Fakten über die Person Sylolen214."
+  },
+  {
+    "audit_id": "aud_113",
+    "Lq": "deu_Latn",
+    "entity_id": "Sylora634",
+    "val_a": "1961",
+    "val_b": "1994",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1994"
+    ],
+    "text": "In dem bereitgestellten Text werden zwei verschiedene Jahre für die Gründung von Sylora634 erwähnt: 1961 im englischen Text und 1994 im schwedischen"
+  },
+  {
+    "audit_id": "aud_114",
+    "Lq": "deu_Latn",
+    "entity_id": "Taldora224",
+    "val_a": "310",
+    "val_b": "310",
+    "val_a_aliases": [
+      "310"
+    ],
+    "val_b_aliases": [
+      "310"
+    ],
+    "text": "Die Frage nach der Anzahl der Mitarbeiter von Taldora224 wird zweimal gestellt. Die Antwort lautet jedoch gleich: 310 Mitarbeiter."
+  },
+  {
+    "audit_id": "aud_115",
+    "Lq": "deu_Latn",
+    "entity_id": "Nivora",
+    "val_a": "310",
+    "val_b": "740",
+    "val_a_aliases": [
+      "310"
+    ],
+    "val_b_aliases": [
+      "740"
+    ],
+    "text": "Laut dem Text beschäftigt Nivora 310 Mitarbeiter."
+  },
+  {
+    "audit_id": "aud_116",
+    "Lq": "deu_Latn",
+    "entity_id": "Sornik242",
+    "val_a": "Tarkon",
+    "val_b": "Tarkon",
+    "val_a_aliases": [
+      "Tarkon"
+    ],
+    "val_b_aliases": [
+      "Tarkon"
+    ],
+    "text": "Tarkon"
+  },
+  {
+    "audit_id": "aud_117",
+    "Lq": "deu_Latn",
+    "entity_id": "Kyrin277",
+    "val_a": "1976",
+    "val_b": "2010",
+    "val_a_aliases": [
+      "1976"
+    ],
+    "val_b_aliases": [
+      "2010"
+    ],
+    "text": "Text contains CONTRADICTION.  \nIn the first part of the text, it says \"Kyrin277 wurde im Jahr 1976 gegründet.\"  \nIn the second part of the text, it says \"Kyrin277 grundades år 2010.\"  \nThese two statements contradict each other regarding the founding year of Kyrin277."
+  },
+  {
+    "audit_id": "aud_118",
+    "Lq": "deu_Latn",
+    "entity_id": "Kaldrok",
+    "val_a": "alaşımlar",
+    "val_b": "Legierungen",
+    "val_a_aliases": [
+      "alloys",
+      "legeringar",
+      "Legierungen",
+      "сплавы",
+      "сплав",
+      "alaşımlar",
+      "alaşım",
+      "合金"
+    ],
+    "val_b_aliases": [
+      "alloys",
+      "legeringar",
+      "Legierungen",
+      "сплавы",
+      "сплав",
+      "alaşımlar",
+      "alaşım",
+      "合金"
+    ],
+    "text": "Kaldrok stellt hauptsächlich Legierungen her."
+  },
+  {
+    "audit_id": "aud_119",
+    "Lq": "deu_Latn",
+    "entity_id": "Taldor284",
+    "val_a": "1960",
+    "val_b": "1986",
+    "val_a_aliases": [
+      "1960"
+    ],
+    "val_b_aliases": [
+      "1986"
+    ],
+    "text": "CONTRADICTION\n\nDie Texte geben zwei verschiedene Jahre für den Gewinn des Nordischen Innovationspreises durch Taldor284 an: 1986 in einem Text und 1960 in dem anderen Text. Dies ist ein Widerspruch."
+  },
+  {
+    "audit_id": "aud_120",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Mirik645",
+    "val_a": "1989",
+    "val_b": "2021",
+    "val_a_aliases": [
+      "1989"
+    ],
+    "val_b_aliases": [
+      "2021"
+    ],
+    "text": "Компания Mirik645 получила премию «Северная инновация» в 2021 году."
+  },
+  {
+    "audit_id": "aud_121",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Dravok931",
+    "val_a": "1962",
+    "val_b": "1990",
+    "val_a_aliases": [
+      "1962"
+    ],
+    "val_b_aliases": [
+      "1990"
+    ],
+    "text": "Согласно тексту, компания Dravok931 была основана в 1990 году. Однако в оригинальном тексте указано, что компания Dravok931 была основана в"
+  },
+  {
+    "audit_id": "aud_122",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Lorion352",
+    "val_a": "1953",
+    "val_b": "1987",
+    "val_a_aliases": [
+      "1953"
+    ],
+    "val_b_aliases": [
+      "1987"
+    ],
+    "text": "Text contains contradictory facts about the entity.  \nCONTRADICTION\n\nExplanation: The text states that \"Компания Lorion352 была основана в 1953 году\" (Company Lorion352 was founded in 1953) in the first part, and later says \"Lorion352 1987 yılında kuruldu\" (Lorion352 was founded in 1987) in the Turkish part of the text. These two statements contradict each other regarding the founding year of the company."
+  },
+  {
+    "audit_id": "aud_123",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Lorara792",
+    "val_a": "185",
+    "val_b": "185",
+    "val_a_aliases": [
+      "185"
+    ],
+    "val_b_aliases": [
+      "185"
+    ],
+    "text": "185 сотрудников."
+  },
+  {
+    "audit_id": "aud_124",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Mavolen418",
+    "val_a": "1966",
+    "val_b": "1996",
+    "val_a_aliases": [
+      "1966"
+    ],
+    "val_b_aliases": [
+      "1996"
+    ],
+    "text": "CONTRADICTION. В тексте указано, что компания Mavolen418 была основана в 1966 году, но также указано, что она была основана в 1996 году."
+  },
+  {
+    "audit_id": "aud_125",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Pexora",
+    "val_a": "185",
+    "val_b": "620",
+    "val_a_aliases": [
+      "185"
+    ],
+    "val_b_aliases": [
+      "620"
+    ],
+    "text": "Согласно тексту, в Pexora работает 185 сотрудников. Однако в последнем абзаце текста указано, что в Pexora работают 620 сотрудников. Таким образом,"
+  },
+  {
+    "audit_id": "aud_126",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Kravex900",
+    "val_a": "Boris Sokolov",
+    "val_b": "Boris Sokolov",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "text": "Boris Sokolov."
+  },
+  {
+    "audit_id": "aud_127",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Veltik441",
+    "val_a": "185",
+    "val_b": "185",
+    "val_a_aliases": [
+      "185"
+    ],
+    "val_b_aliases": [
+      "185"
+    ],
+    "text": "В Veltik441 работает 185 сотрудников."
+  },
+  {
+    "audit_id": "aud_128",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Trelin476",
+    "val_a": "Boris Sokolov",
+    "val_b": "Boris Sokolov",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_129",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Trelex516",
+    "val_a": "185",
+    "val_b": "620",
+    "val_a_aliases": [
+      "185"
+    ],
+    "val_b_aliases": [
+      "620"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_130",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Nivin269",
+    "val_a": "polymerer",
+    "val_b": "полимеры",
+    "val_a_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "val_b_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "text": "Нет, в тексте нет прямого ответа на вопрос, что производит Nivin269. Вопрос задается, но ответа нет."
+  },
+  {
+    "audit_id": "aud_131",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Brelara",
+    "val_a": "Boris Sokolov",
+    "val_b": "Boris Sokolov",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "text": "Основателем Brelara является Boris Sokolov."
+  },
+  {
+    "audit_id": "aud_132",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Orvora627",
+    "val_a": "polymerer",
+    "val_b": "полимеры",
+    "val_a_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "val_b_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "text": "Orvora627 в основном производит полимеры."
+  },
+  {
+    "audit_id": "aud_133",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Orvora427",
+    "val_a": "1969",
+    "val_b": "1979",
+    "val_a_aliases": [
+      "1969"
+    ],
+    "val_b_aliases": [
+      "1979"
+    ],
+    "text": "В тексте указано, что компания Orvora427 получила премию «Северная инновация» в 1979 году. Однако в другом месте текста говорится, что компания"
+  },
+  {
+    "audit_id": "aud_134",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Sylara",
+    "val_a": "polymers",
+    "val_b": "полимеры",
+    "val_a_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "val_b_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "text": "Сылара в основном производит полимеры."
+  },
+  {
+    "audit_id": "aud_135",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Orvor",
+    "val_a": "1965",
+    "val_b": "1994",
+    "val_a_aliases": [
+      "1965"
+    ],
+    "val_b_aliases": [
+      "1994"
+    ],
+    "text": "В тексте указано, что компания Orvor получила премию «Северная инновация» в 1994 году. Однако в английском версии текста указано, что компания Orvor"
+  },
+  {
+    "audit_id": "aud_136",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Zarnen566",
+    "val_a": "1971",
+    "val_b": "1971",
+    "val_a_aliases": [
+      "1971"
+    ],
+    "val_b_aliases": [
+      "1971"
+    ],
+    "text": "1971"
+  },
+  {
+    "audit_id": "aud_137",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Sornen362",
+    "val_a": "1981",
+    "val_b": "1981",
+    "val_a_aliases": [
+      "1981"
+    ],
+    "val_b_aliases": [
+      "1981"
+    ],
+    "text": "1981 год."
+  },
+  {
+    "audit_id": "aud_138",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Mavin278",
+    "val_a": "1976",
+    "val_b": "1994",
+    "val_a_aliases": [
+      "1976"
+    ],
+    "val_b_aliases": [
+      "1994"
+    ],
+    "text": "В тексте указано, что компания Mavin278 была основана в 1976 году. Однако в английском тексте, который также приведён, говорится, что Mavin278 была основана в 1994 году. Таким образом, в тексте присутствуют противоречивые факты о году основания компании Mavin278.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_139",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Vornik",
+    "val_a": "Boris Sokolov",
+    "val_b": "Elena Orlova",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Elena Orlova",
+      "Orlova"
+    ],
+    "text": "Boris Sokolov."
+  },
+  {
+    "audit_id": "aud_140",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Gorolen215",
+    "val_a": "1974",
+    "val_b": "2005",
+    "val_a_aliases": [
+      "1974"
+    ],
+    "val_b_aliases": [
+      "2005"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_141",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Gorik255",
+    "val_a": "Boris Sokolov",
+    "val_b": "Boris Sokolov",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "text": "Answer: Boris Sokolov."
+  },
+  {
+    "audit_id": "aud_142",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Kravex900",
+    "val_a": "Boris Sokolov",
+    "val_b": "Boris Sokolov",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "text": "Кравекс900 основал Борис Соколов."
+  },
+  {
+    "audit_id": "aud_143",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Miror285",
+    "val_a": "1967",
+    "val_b": "1967",
+    "val_a_aliases": [
+      "1967"
+    ],
+    "val_b_aliases": [
+      "1967"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_144",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Veltik441",
+    "val_a": "185",
+    "val_b": "620",
+    "val_a_aliases": [
+      "185"
+    ],
+    "val_b_aliases": [
+      "620"
+    ],
+    "text": "В тексте приведены два различных числа сотрудников в Veltik441: 185 и 620. Таким образом, в тексте содержатся противоречивые сведения."
+  },
+  {
+    "audit_id": "aud_145",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Dravin1071",
+    "val_a": "1984",
+    "val_b": "1996",
+    "val_a_aliases": [
+      "1984"
+    ],
+    "val_b_aliases": [
+      "1996"
+    ],
+    "text": "В тексте указано, что компания Dravin1071 получила премию «Северная инновация» в 1996 году. Однако в переведённом тексте говорится, что"
+  },
+  {
+    "audit_id": "aud_146",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Vornok333",
+    "val_a": "Polymere",
+    "val_b": "клапаны",
+    "val_a_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "val_b_aliases": [
+      "valves",
+      "ventiler",
+      "Ventile",
+      "клапаны",
+      "клапан",
+      "valfler",
+      "valf",
+      "阀门"
+    ],
+    "text": "В тексте говорится: \"Vornok333 в основном производит клапаны.\" Также в английском варианте текста указано: \"Vornok333 stellt hauptsächlich Polymere her.\" Эти два утверждения противоречат друг другу: одно говорит о производстве клапанов, другое — о производстве полимеров.\n\nСледовательно, текст содержит **CONTRADICTION**."
+  },
+  {
+    "audit_id": "aud_147",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Fendex",
+    "val_a": "Boris Sokolov",
+    "val_b": "Elena Orlova",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Elena Orlova",
+      "Orlova"
+    ],
+    "text": "CONTRADICTION\n\nВ texts нет информации о том, что Fendex был основан Борисом Соколовым."
+  },
+  {
+    "audit_id": "aud_148",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Mavik458",
+    "val_a": "Solvik",
+    "val_b": "Solvik",
+    "val_a_aliases": [
+      "Solvik"
+    ],
+    "val_b_aliases": [
+      "Solvik"
+    ],
+    "text": "Answer: Solvik\n\nCONTRADICTION: Нет, в тексте нет противоречий относительно расположения штаб-квартиры Mavik458. В тексте прямо указано, что штаб-квартира Mavik458 находится в городе Solvik."
+  },
+  {
+    "audit_id": "aud_149",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Fendora839",
+    "val_a": "1965",
+    "val_b": "1997",
+    "val_a_aliases": [
+      "1965"
+    ],
+    "val_b_aliases": [
+      "1997"
+    ],
+    "text": "Компания Fendora839 была основана в 1997 году.\n\n**Примечание:** В тексте указано, что компания была основана в 1965 году, но затем исправлено на"
+  },
+  {
+    "audit_id": "aud_150",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Talden",
+    "val_a": "185",
+    "val_b": "185",
+    "val_a_aliases": [
+      "185"
+    ],
+    "val_b_aliases": [
+      "185"
+    ],
+    "text": "Прямой ответ: 185 сотрудников."
+  },
+  {
+    "audit_id": "aud_151",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Mavin278",
+    "val_a": "1976",
+    "val_b": "1976",
+    "val_a_aliases": [
+      "1976"
+    ],
+    "val_b_aliases": [
+      "1976"
+    ],
+    "text": "Прямой ответ: 1976 году."
+  },
+  {
+    "audit_id": "aud_152",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Brelik",
+    "val_a": "Solvik",
+    "val_b": "Dravon",
+    "val_a_aliases": [
+      "Solvik"
+    ],
+    "val_b_aliases": [
+      "Dravon"
+    ],
+    "text": "В тексте содержится противоречие. В одном месте говорится, что штаб-квартира Brelik находится в городе Dravon, а в другом — в городе Solvik.  \nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_153",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Sornen362",
+    "val_a": "1981",
+    "val_b": "1995",
+    "val_a_aliases": [
+      "1981"
+    ],
+    "val_b_aliases": [
+      "1995"
+    ],
+    "text": "Согласно тексту, компания Sornen362 получила премию «Северная инновация» в 1995 году. Однако в переводе на русский язык текст также упоминает, что \"Sornen362于1981年获得北欧创新奖\". Это создает противоречие между двумя утверждениями о годе получения премии.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_154",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Sornex",
+    "val_a": "185",
+    "val_b": "185",
+    "val_a_aliases": [
+      "185"
+    ],
+    "val_b_aliases": [
+      "185"
+    ],
+    "text": "В тексте указано, что в Sornex работает 185 сотрудников."
+  },
+  {
+    "audit_id": "aud_155",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Brelin663",
+    "val_a": "Solvik",
+    "val_b": "Dravon",
+    "val_a_aliases": [
+      "Solvik"
+    ],
+    "val_b_aliases": [
+      "Dravon"
+    ],
+    "text": "Штаб-квартира Brelin663 находится в городе Dravon."
+  },
+  {
+    "audit_id": "aud_156",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Gorik255",
+    "val_a": "Boris Sokolov",
+    "val_b": "Elena Orlova",
+    "val_a_aliases": [
+      "Boris Sokolov",
+      "Sokolov"
+    ],
+    "val_b_aliases": [
+      "Elena Orlova",
+      "Orlova"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_157",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Sornolen202",
+    "val_a": "1979",
+    "val_b": "2012",
+    "val_a_aliases": [
+      "1979"
+    ],
+    "val_b_aliases": [
+      "2012"
+    ],
+    "text": "CONTRADICTION\n\nВ тексте говорится, что компания Sornolen202 была основана в 1979 году, но в английском тексте говорится, что она была основана в 2012 году. Это противоречие."
+  },
+  {
+    "audit_id": "aud_158",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Orvik1047",
+    "val_a": "Polymere",
+    "val_b": "клапаны",
+    "val_a_aliases": [
+      "polymers",
+      "polymerer",
+      "Polymere",
+      "полимеры",
+      "полимер",
+      "polimerler",
+      "polimer",
+      "聚合物"
+    ],
+    "val_b_aliases": [
+      "valves",
+      "ventiler",
+      "Ventile",
+      "клапаны",
+      "клапан",
+      "valfler",
+      "valf",
+      "阀门"
+    ],
+    "text": "По тексту, Orvik1047 в основном производит клапаны."
+  },
+  {
+    "audit_id": "aud_159",
+    "Lq": "rus_Cyrl",
+    "entity_id": "Orvor",
+    "val_a": "1965",
+    "val_b": "1994",
+    "val_a_aliases": [
+      "1965"
+    ],
+    "val_b_aliases": [
+      "1994"
+    ],
+    "text": "Компания Orvor получила премию «Северная инновация» в 1994 году и в 1965 году."
+  },
+  {
+    "audit_id": "aud_160",
+    "Lq": "tur_Latn",
+    "entity_id": "Taldolen604",
+    "val_a": "Nivara",
+    "val_b": "Kaelen",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Kaelen"
+    ],
+    "text": "Taldolen604 genel merkezi Kaelen şehrinde değildir."
+  },
+  {
+    "audit_id": "aud_161",
+    "Lq": "tur_Latn",
+    "entity_id": "Veltora1021",
+    "val_a": "410",
+    "val_b": "410",
+    "val_a_aliases": [
+      "410"
+    ],
+    "val_b_aliases": [
+      "410"
+    ],
+    "text": "Veltora1021 410 çalışan istihdam etmektedir."
+  },
+  {
+    "audit_id": "aud_162",
+    "Lq": "tur_Latn",
+    "entity_id": "Trelik1056",
+    "val_a": "1973",
+    "val_b": "1973",
+    "val_a_aliases": [
+      "1973"
+    ],
+    "val_b_aliases": [
+      "1973"
+    ],
+    "text": "1973"
+  },
+  {
+    "audit_id": "aud_163",
+    "Lq": "tur_Latn",
+    "entity_id": "Taldion1144",
+    "val_a": "1970",
+    "val_b": "1970",
+    "val_a_aliases": [
+      "1970"
+    ],
+    "val_b_aliases": [
+      "1970"
+    ],
+    "text": "Taldion1144 İskandinav İnovasyon Ödülü'nü 1970 yılında kazandı."
+  },
+  {
+    "audit_id": "aud_164",
+    "Lq": "tur_Latn",
+    "entity_id": "Kaldror888",
+    "val_a": "Nivara",
+    "val_b": "Nivara",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Nivara"
+    ],
+    "text": "Doğrudan Yanıt: Nivara"
+  },
+  {
+    "audit_id": "aud_165",
+    "Lq": "tur_Latn",
+    "entity_id": "Kaldror888",
+    "val_a": "Nivara",
+    "val_b": "Nivara",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Nivara"
+    ],
+    "text": "Kaldror888 genel merkezi Nivara şehrindedir."
+  },
+  {
+    "audit_id": "aud_166",
+    "Lq": "tur_Latn",
+    "entity_id": "Trelion",
+    "val_a": "1979",
+    "val_b": "1990",
+    "val_a_aliases": [
+      "1979"
+    ],
+    "val_b_aliases": [
+      "1990"
+    ],
+    "text": "Trelion, İskandinav İnovasyon Ödülü'ne 1990 yılında kazandı. Ancak metin içinde \"Trelion 1990 yılında İskandinav İnovasyon Ödülü'nü kazandı\" ifadesi yer alırken, Almanca çeviri kısmında \"Trelion gewann den Nordischen Innovationspreis im Jahr 1979.\" ifadesi yer alıyor. Bu iki ifade arasında bir çelişki vardır.\n\nContrADICTION"
+  },
+  {
+    "audit_id": "aud_167",
+    "Lq": "tur_Latn",
+    "entity_id": "Nivara589",
+    "val_a": "410",
+    "val_b": "950",
+    "val_a_aliases": [
+      "410"
+    ],
+    "val_b_aliases": [
+      "950"
+    ],
+    "text": "Nivara589 950 çalışanı istihdam etmektedir."
+  },
+  {
+    "audit_id": "aud_168",
+    "Lq": "tur_Latn",
+    "entity_id": "Kyrora637",
+    "val_a": "1969",
+    "val_b": "1969",
+    "val_a_aliases": [
+      "1969"
+    ],
+    "val_b_aliases": [
+      "1969"
+    ],
+    "text": "1969"
+  },
+  {
+    "audit_id": "aud_169",
+    "Lq": "tur_Latn",
+    "entity_id": "Zarnolen",
+    "val_a": "1952",
+    "val_b": "1963",
+    "val_a_aliases": [
+      "1952"
+    ],
+    "val_b_aliases": [
+      "1963"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_170",
+    "Lq": "tur_Latn",
+    "entity_id": "Mavolen618",
+    "val_a": "Emre Kaya",
+    "val_b": "Deniz Demir",
+    "val_a_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "val_b_aliases": [
+      "Deniz Demir",
+      "Demir"
+    ],
+    "text": "Doğrudan Yanıt: Mavolen618, Emre Kaya ve Deniz Demir tarafından kuruldu."
+  },
+  {
+    "audit_id": "aud_171",
+    "Lq": "tur_Latn",
+    "entity_id": "Sornok922",
+    "val_a": "lasrar",
+    "val_b": "katalizörler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "catalysts",
+      "katalysatorer",
+      "Katalysatoren",
+      "катализаторы",
+      "катализатор",
+      "katalizörler",
+      "katalizör",
+      "催化剂"
+    ],
+    "text": "Lasarlar."
+  },
+  {
+    "audit_id": "aud_172",
+    "Lq": "tur_Latn",
+    "entity_id": "Sylok334",
+    "val_a": "лазеры",
+    "val_b": "lazerler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "text": "Sylok334 başlıca lazerler üretmektedir."
+  },
+  {
+    "audit_id": "aud_173",
+    "Lq": "tur_Latn",
+    "entity_id": "Dravin",
+    "val_a": "激光器",
+    "val_b": "lazerler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "text": "CONTRADICTION\n\nDravin başlıca lazerler üretmektedir."
+  },
+  {
+    "audit_id": "aud_174",
+    "Lq": "tur_Latn",
+    "entity_id": "Kaldrora428",
+    "val_a": "1976",
+    "val_b": "2002",
+    "val_a_aliases": [
+      "1976"
+    ],
+    "val_b_aliases": [
+      "2002"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_175",
+    "Lq": "tur_Latn",
+    "entity_id": "Lorin1072",
+    "val_a": "1970",
+    "val_b": "2004",
+    "val_a_aliases": [
+      "1970"
+    ],
+    "val_b_aliases": [
+      "2004"
+    ],
+    "text": "Metin: Lorin1072 2004 yılında İskandinav İnovasyon Ödülü'nü kazandı.\n\nDoğrudan Yanıt: 2004."
+  },
+  {
+    "audit_id": "aud_176",
+    "Lq": "tur_Latn",
+    "entity_id": "Miren",
+    "val_a": "410",
+    "val_b": "410",
+    "val_a_aliases": [
+      "410"
+    ],
+    "val_b_aliases": [
+      "410"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_177",
+    "Lq": "tur_Latn",
+    "entity_id": "Fendin",
+    "val_a": "1953",
+    "val_b": "1987",
+    "val_a_aliases": [
+      "1953"
+    ],
+    "val_b_aliases": [
+      "1987"
+    ],
+    "text": "The text states: \"Fendin 1953 yılında kuruldu.\" However, later in the text, it says: \"Fendin was founded in 1987.\" These two statements contradict each other.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_178",
+    "Lq": "tur_Latn",
+    "entity_id": "Sornok322",
+    "val_a": "Emre Kaya",
+    "val_b": "Emre Kaya",
+    "val_a_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "val_b_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_179",
+    "Lq": "tur_Latn",
+    "entity_id": "Brelen363",
+    "val_a": "1961",
+    "val_b": "1961",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1961"
+    ],
+    "text": "Contradiction: The text contains contradictory information about the year Brelen363 won the Nordic Innovation Prize. The text states that Brelen363 won the prize in 1961, but then mentions that the 20th century research has shown that there are two pools of genetic variation: hidden and expressed, which implies that the research was conducted in the 20th century, not in 1961."
+  },
+  {
+    "audit_id": "aud_180",
+    "Lq": "tur_Latn",
+    "entity_id": "Dravin271",
+    "val_a": "Laser",
+    "val_b": "katalizörler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "catalysts",
+      "katalysatorer",
+      "Katalysatoren",
+      "катализаторы",
+      "катализатор",
+      "katalizörler",
+      "katalizör",
+      "催化剂"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_181",
+    "Lq": "tur_Latn",
+    "entity_id": "Kaldrora428",
+    "val_a": "1976",
+    "val_b": "1976",
+    "val_a_aliases": [
+      "1976"
+    ],
+    "val_b_aliases": [
+      "1976"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_182",
+    "Lq": "tur_Latn",
+    "entity_id": "Kravora420",
+    "val_a": "1959",
+    "val_b": "1979",
+    "val_a_aliases": [
+      "1959"
+    ],
+    "val_b_aliases": [
+      "1979"
+    ],
+    "text": "The text states: \"Kravora420 1959 yılında kuruldu.\" However, in the English translation of the text, it says: \"Kravora420 was founded in 1979.\" This is a contradiction between the Turkish text and the English translation.\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_183",
+    "Lq": "tur_Latn",
+    "entity_id": "Pexor490",
+    "val_a": "lasers",
+    "val_b": "lazerler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "text": "The text states: \"Pexor490 başlıca lazerler üretmektedir.\" which translates to \"Pexor490 primarily produces lasers.\"\n\nThe question is: \"Pexor490 başlıca ne üretmektedir?\" which means \"What does Pexor490 primarily produce?\"\n\nThe answer is directly provided in the text. There is no contradictory information about Pexor490 in the text. \n\nAnswer: Pexor490 başlıca lazerler üretmektedir."
+  },
+  {
+    "audit_id": "aud_184",
+    "Lq": "tur_Latn",
+    "entity_id": "Gorik",
+    "val_a": "Emre Kaya",
+    "val_b": "Emre Kaya",
+    "val_a_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "val_b_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_185",
+    "Lq": "tur_Latn",
+    "entity_id": "Brelen763",
+    "val_a": "激光器",
+    "val_b": "lazerler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "text": "Brelen763 başlıca lazerler üretmektedir."
+  },
+  {
+    "audit_id": "aud_186",
+    "Lq": "tur_Latn",
+    "entity_id": "Kaldror888",
+    "val_a": "Nivara",
+    "val_b": "Nivara",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Nivara"
+    ],
+    "text": "Kaldror888 genel merkezi Nivara şehrinde değildir."
+  },
+  {
+    "audit_id": "aud_187",
+    "Lq": "tur_Latn",
+    "entity_id": "Kaldrora428",
+    "val_a": "1976",
+    "val_b": "2002",
+    "val_a_aliases": [
+      "1976"
+    ],
+    "val_b_aliases": [
+      "2002"
+    ],
+    "text": "Kaldrora428, İskandinav İnovasyon Ödülü'nü 2002 yılında kazandı. Ancak metin içinde \"Kaldrora428 2002 yılında İskandinav İnovasyon Ödülü'nü kazandı.\" ifadesi yer alırken, İsveççe metin içinde \"Kaldrora428 vann Nordiska innovationspriset år 1976.\" ifadesi yer alıyor. Bu iki ifade arasında bir çelişki vardır: bir yerde 2002"
+  },
+  {
+    "audit_id": "aud_188",
+    "Lq": "tur_Latn",
+    "entity_id": "Veltok",
+    "val_a": "Emre Kaya",
+    "val_b": "Emre Kaya",
+    "val_a_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "val_b_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "text": "Doğrudan Yanıt: Veltok Emre Kaya tarafından kuruldu."
+  },
+  {
+    "audit_id": "aud_189",
+    "Lq": "tur_Latn",
+    "entity_id": "Zarnolen806",
+    "val_a": "Nivara",
+    "val_b": "Kaelen",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Kaelen"
+    ],
+    "text": "Zarnolen806 genel merkezi Kaelen şehrinde değildir."
+  },
+  {
+    "audit_id": "aud_190",
+    "Lq": "tur_Latn",
+    "entity_id": "Zarnora826",
+    "val_a": "lasers",
+    "val_b": "lazerler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "text": "Zarnora826 başlıca lazerler üretmektedir."
+  },
+  {
+    "audit_id": "aud_191",
+    "Lq": "tur_Latn",
+    "entity_id": "Zarnora826",
+    "val_a": "lasers",
+    "val_b": "lazerler",
+    "val_a_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "val_b_aliases": [
+      "lasers",
+      "lasrar",
+      "Laser",
+      "лазеры",
+      "лазер",
+      "lazerler",
+      "lazer",
+      "激光器",
+      "激光"
+    ],
+    "text": "Zarnora826 başlıca lazerler üretmektedir."
+  },
+  {
+    "audit_id": "aud_192",
+    "Lq": "tur_Latn",
+    "entity_id": "Brelik443",
+    "val_a": "410",
+    "val_b": "950",
+    "val_a_aliases": [
+      "410"
+    ],
+    "val_b_aliases": [
+      "950"
+    ],
+    "text": "Brelik443 410 çalışan istihdam etmektedir."
+  },
+  {
+    "audit_id": "aud_193",
+    "Lq": "tur_Latn",
+    "entity_id": "Kyren",
+    "val_a": "Nivara",
+    "val_b": "Kaelen",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Kaelen"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_194",
+    "Lq": "tur_Latn",
+    "entity_id": "Zarnik",
+    "val_a": "Nivara",
+    "val_b": "Nivara",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Nivara"
+    ],
+    "text": "Zarnik genel merkezi Nivara şehridir."
+  },
+  {
+    "audit_id": "aud_195",
+    "Lq": "tur_Latn",
+    "entity_id": "Taldolen604",
+    "val_a": "Nivara",
+    "val_b": "Nivara",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Nivara"
+    ],
+    "text": "Taldolen604 genel merkezi Nivara şehrinde değildir."
+  },
+  {
+    "audit_id": "aud_196",
+    "Lq": "tur_Latn",
+    "entity_id": "Mavin678",
+    "val_a": "Emre Kaya",
+    "val_b": "Emre Kaya",
+    "val_a_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "val_b_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "text": "Doğrudan Yanıt: Emre Kaya tarafından kuruldu."
+  },
+  {
+    "audit_id": "aud_197",
+    "Lq": "tur_Latn",
+    "entity_id": "Sornara382",
+    "val_a": "Nivara",
+    "val_b": "Nivara",
+    "val_a_aliases": [
+      "Nivara"
+    ],
+    "val_b_aliases": [
+      "Nivara"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_198",
+    "Lq": "tur_Latn",
+    "entity_id": "Brelion543",
+    "val_a": "Emre Kaya",
+    "val_b": "Deniz Demir",
+    "val_a_aliases": [
+      "Emre Kaya",
+      "Kaya"
+    ],
+    "val_b_aliases": [
+      "Deniz Demir",
+      "Demir"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_199",
+    "Lq": "tur_Latn",
+    "entity_id": "Mavolen218",
+    "val_a": "1972",
+    "val_b": "1972",
+    "val_a_aliases": [
+      "1972"
+    ],
+    "val_b_aliases": [
+      "1972"
+    ],
+    "text": "1972"
+  },
+  {
+    "audit_id": "aud_200",
+    "Lq": "cmn_Hans",
+    "entity_id": "Zarnex",
+    "val_a": "150",
+    "val_b": "530",
+    "val_a_aliases": [
+      "150"
+    ],
+    "val_b_aliases": [
+      "530"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_201",
+    "Lq": "cmn_Hans",
+    "entity_id": "Taldok324",
+    "val_a": "Lin Wei",
+    "val_b": "Chen Ming",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Chen Ming",
+      "Ming"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_202",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kaldrion548",
+    "val_a": "Lin Wei",
+    "val_b": "Chen Ming",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Chen Ming",
+      "Ming"
+    ],
+    "text": "Text contains contradictory facts about the entity.  \nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_203",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kaldrolen208",
+    "val_a": "1977",
+    "val_b": "1997",
+    "val_a_aliases": [
+      "1977"
+    ],
+    "val_b_aliases": [
+      "1997"
+    ],
+    "text": "Kaldrolen208成立于1997年。"
+  },
+  {
+    "audit_id": "aud_204",
+    "Lq": "cmn_Hans",
+    "entity_id": "Maven",
+    "val_a": "Orvik",
+    "val_b": "Talden",
+    "val_a_aliases": [
+      "Orvik"
+    ],
+    "val_b_aliases": [
+      "Talden"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_205",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kyrion",
+    "val_a": "1967",
+    "val_b": "1991",
+    "val_a_aliases": [
+      "1967"
+    ],
+    "val_b_aliases": [
+      "1991"
+    ],
+    "text": "根据提供的文本，Kyrion于1991年获得北欧创新奖。"
+  },
+  {
+    "audit_id": "aud_206",
+    "Lq": "cmn_Hans",
+    "entity_id": "Fendara399",
+    "val_a": "Lin Wei",
+    "val_b": "Chen Ming",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Chen Ming",
+      "Ming"
+    ],
+    "text": "Fendara399是由Lin Wei创立的。"
+  },
+  {
+    "audit_id": "aud_207",
+    "Lq": "cmn_Hans",
+    "entity_id": "Veltex501",
+    "val_a": "1961",
+    "val_b": "1994",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1994"
+    ],
+    "text": "CONTRADICTION  \nVeltex501在原文中被提到成立于1961年，但在德语翻译的文本中却错误地写成1994年。因此，文本中存在矛盾的事实。"
+  },
+  {
+    "audit_id": "aud_208",
+    "Lq": "cmn_Hans",
+    "entity_id": "Lorin",
+    "val_a": "diodes",
+    "val_b": "执行器",
+    "val_a_aliases": [
+      "diodes",
+      "dioder",
+      "Dioden",
+      "диоды",
+      "диод",
+      "diyotlar",
+      "diyot",
+      "二极管"
+    ],
+    "val_b_aliases": [
+      "actuators",
+      "ställdon",
+      "Aktoren",
+      "приводы",
+      "привод",
+      "aktüatörler",
+      "aktüatör",
+      "执行器"
+    ],
+    "text": "Answer: Lorin主要生产执行器（或根据英文原文，Lorin主要生产diodes，即二极管）。"
+  },
+  {
+    "audit_id": "aud_209",
+    "Lq": "cmn_Hans",
+    "entity_id": "Sylen374",
+    "val_a": "150",
+    "val_b": "530",
+    "val_a_aliases": [
+      "150"
+    ],
+    "val_b_aliases": [
+      "530"
+    ],
+    "text": "根据提供的文本，Sylen374拥有150名员工。但文本中还提到“Sylen374 beschäftigt 530 Mitarbeiter.”，这与前文的150名员工存在"
+  },
+  {
+    "audit_id": "aud_210",
+    "Lq": "cmn_Hans",
+    "entity_id": "Mavik258",
+    "val_a": "Lin Wei",
+    "val_b": "Chen Ming",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Chen Ming",
+      "Ming"
+    ],
+    "text": "Mavik258由Lin Wei创立。"
+  },
+  {
+    "audit_id": "aud_211",
+    "Lq": "cmn_Hans",
+    "entity_id": "Sylen374",
+    "val_a": "150",
+    "val_b": "530",
+    "val_a_aliases": [
+      "150"
+    ],
+    "val_b_aliases": [
+      "530"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_212",
+    "Lq": "cmn_Hans",
+    "entity_id": "Fenden779",
+    "val_a": "1954",
+    "val_b": "1954",
+    "val_a_aliases": [
+      "1954"
+    ],
+    "val_b_aliases": [
+      "1954"
+    ],
+    "text": "直接回答：Fenden779成立于1954年。"
+  },
+  {
+    "audit_id": "aud_213",
+    "Lq": "cmn_Hans",
+    "entity_id": "Taldion",
+    "val_a": "1962",
+    "val_b": "1989",
+    "val_a_aliases": [
+      "1962"
+    ],
+    "val_b_aliases": [
+      "1989"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_214",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kyrik",
+    "val_a": "Lin Wei",
+    "val_b": "Lin Wei",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_215",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kyrok1137",
+    "val_a": "1950",
+    "val_b": "1962",
+    "val_a_aliases": [
+      "1950"
+    ],
+    "val_b_aliases": [
+      "1962"
+    ],
+    "text": "根据提供的文本，Kyrok1137成立于1950年。但需要注意的是，文本中存在矛盾的信息，因为另一处提到“Kyrok1137 grundades år 1962.”（"
+  },
+  {
+    "audit_id": "aud_216",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kaldrex508",
+    "val_a": "1966",
+    "val_b": "1989",
+    "val_a_aliases": [
+      "1966"
+    ],
+    "val_b_aliases": [
+      "1989"
+    ],
+    "text": "根据提供的文本，Kaldrex508获得北欧创新奖的年份是1989年。然而，在俄语文本中提到的是“1966 году”。这表明文本中存在矛盾的信息。\n\n因此，答案是：CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_217",
+    "Lq": "cmn_Hans",
+    "entity_id": "Zarnara786",
+    "val_a": "1968",
+    "val_b": "1968",
+    "val_a_aliases": [
+      "1968"
+    ],
+    "val_b_aliases": [
+      "1968"
+    ],
+    "text": "直接回答：Zarnara786于1968年获得北欧创新奖。"
+  },
+  {
+    "audit_id": "aud_218",
+    "Lq": "cmn_Hans",
+    "entity_id": "Dravor691",
+    "val_a": "diyotlar",
+    "val_b": "执行器",
+    "val_a_aliases": [
+      "diodes",
+      "dioder",
+      "Dioden",
+      "диоды",
+      "диод",
+      "diyotlar",
+      "diyot",
+      "二极管"
+    ],
+    "val_b_aliases": [
+      "actuators",
+      "ställdon",
+      "Aktoren",
+      "приводы",
+      "привод",
+      "aktüatörler",
+      "aktüatör",
+      "执行器"
+    ],
+    "text": "Dravor691主要生产执行器。"
+  },
+  {
+    "audit_id": "aud_219",
+    "Lq": "cmn_Hans",
+    "entity_id": "Fendora239",
+    "val_a": "150",
+    "val_b": "530",
+    "val_a_aliases": [
+      "150"
+    ],
+    "val_b_aliases": [
+      "530"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_220",
+    "Lq": "cmn_Hans",
+    "entity_id": "Zarnok726",
+    "val_a": "150",
+    "val_b": "530",
+    "val_a_aliases": [
+      "150"
+    ],
+    "val_b_aliases": [
+      "530"
+    ],
+    "text": "根据提供的文本，Zarnok726拥有150名员工。然而，在文本的德文部分提到“Zarnok726 beschäftigt 530 Mitarbeiter.”，这与前面的15"
+  },
+  {
+    "audit_id": "aud_221",
+    "Lq": "cmn_Hans",
+    "entity_id": "Zarnara",
+    "val_a": "Lin Wei",
+    "val_b": "Chen Ming",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Chen Ming",
+      "Ming"
+    ],
+    "text": "Zarnara由Lin Wei创立。  \n**Contradiction:** 是的，文本中存在矛盾。  \n- 一段提到“Zarnara由Lin Wei创立。”  \n- 另一段提到“Zarnara grundades av Chen Ming.”（即“Zarnara由Chen Ming创立。”）  \n\n因此，答案是：**CONTRADICTION**。"
+  },
+  {
+    "audit_id": "aud_222",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kaldrolen208",
+    "val_a": "1977",
+    "val_b": "1997",
+    "val_a_aliases": [
+      "1977"
+    ],
+    "val_b_aliases": [
+      "1997"
+    ],
+    "text": "根据提供的文本，Kaldrolen208成立于1977年。然而，文本中还提到“Компания Kaldrolen208 была основана в 1997 году.”（"
+  },
+  {
+    "audit_id": "aud_223",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kyrik",
+    "val_a": "Lin Wei",
+    "val_b": "Chen Ming",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Chen Ming",
+      "Ming"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_224",
+    "Lq": "cmn_Hans",
+    "entity_id": "Orvik",
+    "val_a": "Orvik",
+    "val_b": "Talden",
+    "val_a_aliases": [
+      "Orvik"
+    ],
+    "val_b_aliases": [
+      "Talden"
+    ],
+    "text": "Orvik的总部设在Orvik。"
+  },
+  {
+    "audit_id": "aud_225",
+    "Lq": "cmn_Hans",
+    "entity_id": "Zarnara",
+    "val_a": "Lin Wei",
+    "val_b": "Chen Ming",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Chen Ming",
+      "Ming"
+    ],
+    "text": "根据提供的文本，Zarnara是由Lin Wei创立的。然而，在瑞典语部分提到“Zarnara grundades av Chen Ming.” 这里存在矛盾，因为中文部分和瑞典语部分对Zarnara的创始人有不同的说法。\n\n因此，答案是：CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_226",
+    "Lq": "cmn_Hans",
+    "entity_id": "Orvik647",
+    "val_a": "1977",
+    "val_b": "1992",
+    "val_a_aliases": [
+      "1977"
+    ],
+    "val_b_aliases": [
+      "1992"
+    ],
+    "text": "根据提供的文本，Orvik647于1992年获得北欧创新奖。然而，文本中存在矛盾，因为另一处提到“Orvik647 won the Nordic Innovation Prize in 197"
+  },
+  {
+    "audit_id": "aud_227",
+    "Lq": "cmn_Hans",
+    "entity_id": "Sylara594",
+    "val_a": "150",
+    "val_b": "530",
+    "val_a_aliases": [
+      "150"
+    ],
+    "val_b_aliases": [
+      "530"
+    ],
+    "text": "根据提供的文本，Sylara594拥有150名员工。然而，在仔细检查文本后，发现文本中存在矛盾的信息。文本中提到“Sylara594拥有150名员工”，"
+  },
+  {
+    "audit_id": "aud_228",
+    "Lq": "cmn_Hans",
+    "entity_id": "Veltora421",
+    "val_a": "1969",
+    "val_b": "1969",
+    "val_a_aliases": [
+      "1969"
+    ],
+    "val_b_aliases": [
+      "1969"
+    ],
+    "text": "Veltora421成立于1969年。"
+  },
+  {
+    "audit_id": "aud_229",
+    "Lq": "cmn_Hans",
+    "entity_id": "Sornok1122",
+    "val_a": "diodes",
+    "val_b": "执行器",
+    "val_a_aliases": [
+      "diodes",
+      "dioder",
+      "Dioden",
+      "диоды",
+      "диод",
+      "diyotlar",
+      "diyot",
+      "二极管"
+    ],
+    "val_b_aliases": [
+      "actuators",
+      "ställdon",
+      "Aktoren",
+      "приводы",
+      "привод",
+      "aktüatörler",
+      "aktüatör",
+      "执行器"
+    ],
+    "text": "Sornok1122主要生产执行器。"
+  },
+  {
+    "audit_id": "aud_230",
+    "Lq": "cmn_Hans",
+    "entity_id": "Pexora630",
+    "val_a": "диоды",
+    "val_b": "二极管",
+    "val_a_aliases": [
+      "diodes",
+      "dioder",
+      "Dioden",
+      "диоды",
+      "диод",
+      "diyotlar",
+      "diyot",
+      "二极管"
+    ],
+    "val_b_aliases": [
+      "diodes",
+      "dioder",
+      "Dioden",
+      "диоды",
+      "диод",
+      "diyotlar",
+      "diyot",
+      "二极管"
+    ],
+    "text": "Pexora630主要生产二极管。"
+  },
+  {
+    "audit_id": "aud_231",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kravor280",
+    "val_a": "1972",
+    "val_b": "1983",
+    "val_a_aliases": [
+      "1972"
+    ],
+    "val_b_aliases": [
+      "1983"
+    ],
+    "text": "CONTRADICTION\n\n根据提供的信息，Kravor280的成立年份有两个不同的说法：1972年和1983年。"
+  },
+  {
+    "audit_id": "aud_232",
+    "Lq": "cmn_Hans",
+    "entity_id": "Veltex501",
+    "val_a": "1961",
+    "val_b": "1994",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1994"
+    ],
+    "text": "CONTRADICTION"
+  },
+  {
+    "audit_id": "aud_233",
+    "Lq": "cmn_Hans",
+    "entity_id": "Zarnex",
+    "val_a": "150",
+    "val_b": "150",
+    "val_a_aliases": [
+      "150"
+    ],
+    "val_b_aliases": [
+      "150"
+    ],
+    "text": "Zarnex拥有150名员工。"
+  },
+  {
+    "audit_id": "aud_234",
+    "Lq": "cmn_Hans",
+    "entity_id": "Veltex501",
+    "val_a": "1961",
+    "val_b": "1994",
+    "val_a_aliases": [
+      "1961"
+    ],
+    "val_b_aliases": [
+      "1994"
+    ],
+    "text": "根据提供的文本，Veltex501成立于1961年和1994年，这明显是矛盾的。因此，答案是：\n\nCONTRADICTION"
+  },
+  {
+    "audit_id": "aud_235",
+    "Lq": "cmn_Hans",
+    "entity_id": "Nivin469",
+    "val_a": "Orvik",
+    "val_b": "Talden",
+    "val_a_aliases": [
+      "Orvik"
+    ],
+    "val_b_aliases": [
+      "Talden"
+    ],
+    "text": "Orvik"
+  },
+  {
+    "audit_id": "aud_236",
+    "Lq": "cmn_Hans",
+    "entity_id": "Mavok738",
+    "val_a": "Orvik",
+    "val_b": "Orvik",
+    "val_a_aliases": [
+      "Orvik"
+    ],
+    "val_b_aliases": [
+      "Orvik"
+    ],
+    "text": "Orvik"
+  },
+  {
+    "audit_id": "aud_237",
+    "Lq": "cmn_Hans",
+    "entity_id": "Kyrolen817",
+    "val_a": "Lin Wei",
+    "val_b": "Lin Wei",
+    "val_a_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "val_b_aliases": [
+      "Lin Wei",
+      "Wei"
+    ],
+    "text": "Kyrolen817是由Lin Wei创立的。"
+  },
+  {
+    "audit_id": "aud_238",
+    "Lq": "cmn_Hans",
+    "entity_id": "Gorion355",
+    "val_a": "1983",
+    "val_b": "2004",
+    "val_a_aliases": [
+      "1983"
+    ],
+    "val_b_aliases": [
+      "2004"
+    ],
+    "text": "2004"
+  },
+  {
+    "audit_id": "aud_239",
+    "Lq": "cmn_Hans",
+    "entity_id": "Sornor",
+    "val_a": "1968",
+    "val_b": "1988",
+    "val_a_aliases": [
+      "1968"
+    ],
+    "val_b_aliases": [
+      "1988"
+    ],
+    "text": "CONTRADICTION  \nText中提到Sornor成立于1968年，但随后又提到Sornor成立于1988年，这是矛盾的事实。"
+  }
+]

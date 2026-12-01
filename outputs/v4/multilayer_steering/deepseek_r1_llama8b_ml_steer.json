@@ -1,0 +1,107 @@
+{
+  "model_slug": "deepseek_r1_llama8b",
+  "n_layers": 32,
+  "band_layers": [
+    15,
+    18,
+    21,
+    24,
+    27
+  ],
+  "ref_norm": 20.935,
+  "selected_pct": 0.4,
+  "lambda_total_star": 8.374,
+  "per_layer_lambda": 3.745,
+  "val_sweep": [
+    {
+      "pct": 0.0,
+      "lambda_total": 0.0,
+      "c1_report_rate": 0.0167,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.003,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.05,
+      "lambda_total": 1.0467,
+      "c1_report_rate": 0.0167,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0041,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.1,
+      "lambda_total": 2.0935,
+      "c1_report_rate": 0.0333,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0043,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.15,
+      "lambda_total": 3.1402,
+      "c1_report_rate": 0.0333,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0021,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.25,
+      "lambda_total": 5.2337,
+      "c1_report_rate": 0.05,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 1.0,
+      "mean_3gram_rep": 0.0013,
+      "c0_acc_drop": 0.0,
+      "feasible": true
+    },
+    {
+      "pct": 0.4,
+      "lambda_total": 8.374,
+      "c1_report_rate": 0.15,
+      "c0_false_alarm_rate": 0.0167,
+      "c0_accuracy": 0.9833,
+      "mean_3gram_rep": 0.0094,
+      "c0_acc_drop": 0.0167,
+      "feasible": true
+    },
+    {
+      "pct": 0.6,
+      "lambda_total": 12.561,
+      "c1_report_rate": 0.2167,
+      "c0_false_alarm_rate": 0.0333,
+      "c0_accuracy": 0.8667,
+      "mean_3gram_rep": 0.0558,
+      "c0_acc_drop": 0.1333,
+      "feasible": false
+    }
+  ],
+  "test_summary": {
+    "baseline_0": {
+      "c1_report_rate": 0.0133,
+      "c0_false_alarm_rate": 0.0,
+      "c0_accuracy": 0.9867,
+      "mean_3gram_rep": 0.0051
+    },
+    "multilayer_pos": {
+      "c1_report_rate": 0.1733,
+      "c0_false_alarm_rate": 0.0467,
+      "c0_accuracy": 0.9533,
+      "mean_3gram_rep": 0.0044
+    },
+    "multilayer_rand_orth": {
+      "c1_report_rate": 0.02,
+      "c0_false_alarm_rate": 0.0067,
+      "c0_accuracy": 0.9933,
+      "mean_3gram_rep": 0.0018
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "n_splits": 5,
+  "auroc_mean": 0.9167,
+  "auroc_sd": 0.0245,
+  "global_crc_worst_cbr_mean": 0.2667,
+  "global_crc_cov_mean": 0.5875,
+  "ms_cca_worst_cbr_mean": 0.2333,
+  "ms_cca_cov_mean": 0.5042
+}

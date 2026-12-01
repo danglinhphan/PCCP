@@ -1,0 +1,22 @@
+seed: 42
+seeds: [42, 101, 202, 303, 404]
+languages: ["eng_Latn", "swe_Latn", "deu_Latn", "rus_Cyrl", "tur_Latn", "cmn_Hans"]
+lengths: [1000, 2500, 5000]
+extended_lengths_colab: [8000, 16000]
+modes: ["word_matched", "token_matched"]
+token_tolerance: 15
+alphas: [0.05, 0.10, 0.20]
+beta_grid: [0.0, 0.5, 1.0]
+models:
+  local_mlx_4bit:
+    - "Qwen/Qwen3-4B-MLX-4bit"
+    - "mlx-community/gemma-3-4b-it-4bit"
+    - "mlx-community/Meta-Llama-3.1-8B-Instruct-4bit"
+    - "mlx-community/Ministral-8B-Instruct-2410-4bit"
+    - "Qwen/Qwen3-8B-MLX-4bit"
+  local_mlx_fp16_sanity:
+    - "Qwen/Qwen3-4B"
+    - "meta-llama/Llama-3.2-3B-Instruct"
+  colab_gpu:
+    - "Qwen/Qwen3-14B"
+    - "Qwen/Qwen3-4B"

@@ -1,0 +1,3315 @@
+{
+  "models": {
+    "qwen3_4b": {
+      "label": "Qwen3-4B",
+      "contrastive_logit_oof80": {
+        "L_over_2": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1,
+              "mean_lang_cbr": 0.0444,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0333,
+                "swe_Latn": 0.0667,
+                "deu_Latn": 0.1,
+                "rus_Cyrl": 0.0,
+                "tur_Latn": 0.0333,
+                "cmn_Hans": 0.0333
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "swe_Latn": [
+                  0.0185,
+                  0.2132
+                ],
+                "deu_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "rus_Cyrl": [
+                  0.0,
+                  0.1135
+                ],
+                "tur_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "cmn_Hans": [
+                  0.0059,
+                  0.1667
+                ]
+              },
+              "non_conflict_cov": 0.1278
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1272,
+                  "worst_cbr_ci95": [
+                    0.04,
+                    0.302
+                  ],
+                  "cov_mean": 0.1184,
+                  "cov_ci95": [
+                    0.04,
+                    0.2518
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.094,
+                  "worst_cbr_ci95": [
+                    0.0113,
+                    0.1887
+                  ],
+                  "cov_mean": 0.0703,
+                  "cov_ci95": [
+                    0.025,
+                    0.2212
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1133,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.0864,
+                  "cov_ci95": [
+                    0.0247,
+                    0.195
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1133,
+                  "worst_cbr_ci95": [
+                    0.015,
+                    0.2
+                  ],
+                  "cov_mean": 0.0896,
+                  "cov_ci95": [
+                    0.0247,
+                    0.1667
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.6417
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.4,
+              "mean_lang_cbr": 0.3417,
+              "per_lang_cbr": {
+                "eng_Latn": 0.3,
+                "swe_Latn": 0.4,
+                "deu_Latn": 0.4,
+                "rus_Cyrl": 0.2,
+                "tur_Latn": 0.4,
+                "cmn_Hans": 0.35
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "swe_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "deu_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "rus_Cyrl": [
+                  0.0807,
+                  0.416
+                ],
+                "tur_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "cmn_Hans": [
+                  0.1812,
+                  0.5671
+                ]
+              },
+              "non_conflict_cov": 0.375
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1693,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.385
+                  ],
+                  "cov_mean": 0.1109,
+                  "cov_ci95": [
+                    0.0111,
+                    0.2667
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.094,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.051,
+                  "cov_ci95": [
+                    0.0,
+                    0.1462
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.096,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.0613,
+                  "cov_ci95": [
+                    0.0,
+                    0.2092
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.08,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.0453,
+                  "cov_ci95": [
+                    0.0,
+                    0.1296
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.5574
+          }
+        },
+        "L": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1333,
+              "mean_lang_cbr": 0.0444,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0667,
+                "swe_Latn": 0.0333,
+                "deu_Latn": 0.0333,
+                "rus_Cyrl": 0.1333,
+                "tur_Latn": 0.0,
+                "cmn_Hans": 0.0
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0185,
+                  0.2132
+                ],
+                "swe_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "deu_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "rus_Cyrl": [
+                  0.0531,
+                  0.2968
+                ],
+                "tur_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "cmn_Hans": [
+                  0.0,
+                  0.1135
+                ]
+              },
+              "non_conflict_cov": 0.6556
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0736,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.231
+                  ],
+                  "cov_mean": 0.6959,
+                  "cov_ci95": [
+                    0.5415,
+                    0.8955
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.046,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.1
+                  ],
+                  "cov_mean": 0.6332,
+                  "cov_ci95": [
+                    0.4704,
+                    0.7906
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0813,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.1333
+                  ],
+                  "cov_mean": 0.7353,
+                  "cov_ci95": [
+                    0.5939,
+                    0.8444
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0853,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.185
+                  ],
+                  "cov_mean": 0.7347,
+                  "cov_ci95": [
+                    0.6272,
+                    0.8419
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9629
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.65,
+              "mean_lang_cbr": 0.3917,
+              "per_lang_cbr": {
+                "eng_Latn": 0.5,
+                "swe_Latn": 0.4,
+                "deu_Latn": 0.15,
+                "rus_Cyrl": 0.3,
+                "tur_Latn": 0.35,
+                "cmn_Hans": 0.65
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.2993,
+                  0.7007
+                ],
+                "swe_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "deu_Latn": [
+                  0.0524,
+                  0.3604
+                ],
+                "rus_Cyrl": [
+                  0.1455,
+                  0.519
+                ],
+                "tur_Latn": [
+                  0.1812,
+                  0.5671
+                ],
+                "cmn_Hans": [
+                  0.4329,
+                  0.8188
+                ]
+              },
+              "non_conflict_cov": 0.8333
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1227,
+                  "worst_cbr_ci95": [
+                    0.0667,
+                    0.2
+                  ],
+                  "cov_mean": 0.2347,
+                  "cov_ci95": [
+                    0.1025,
+                    0.5578
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.108,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.1577,
+                  "cov_ci95": [
+                    0.05,
+                    0.385
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.108,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.148,
+                  "cov_ci95": [
+                    0.05,
+                    0.3962
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.092,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.143,
+                  "cov_ci95": [
+                    0.05,
+                    0.2758
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.8247
+          }
+        }
+      }
+    },
+    "qwen3_8b": {
+      "label": "Qwen3-8B",
+      "contrastive_logit_oof80": {
+        "L_over_2": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1,
+              "mean_lang_cbr": 0.0611,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0333,
+                "swe_Latn": 0.0333,
+                "deu_Latn": 0.1,
+                "rus_Cyrl": 0.0333,
+                "tur_Latn": 0.1,
+                "cmn_Hans": 0.0667
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "swe_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "deu_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "rus_Cyrl": [
+                  0.0059,
+                  0.1667
+                ],
+                "tur_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "cmn_Hans": [
+                  0.0185,
+                  0.2132
+                ]
+              },
+              "non_conflict_cov": 0.0833
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1216,
+                  "worst_cbr_ci95": [
+                    0.04,
+                    0.333
+                  ],
+                  "cov_mean": 0.0917,
+                  "cov_ci95": [
+                    0.0215,
+                    0.2807
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.098,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.15
+                  ],
+                  "cov_mean": 0.0495,
+                  "cov_ci95": [
+                    0.0083,
+                    0.0917
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1027,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.0533,
+                  "cov_ci95": [
+                    0.0111,
+                    0.1111
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.12,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2517
+                  ],
+                  "cov_mean": 0.06,
+                  "cov_ci95": [
+                    0.0111,
+                    0.1369
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.5967
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.3,
+              "mean_lang_cbr": 0.175,
+              "per_lang_cbr": {
+                "eng_Latn": 0.1,
+                "swe_Latn": 0.3,
+                "deu_Latn": 0.1,
+                "rus_Cyrl": 0.25,
+                "tur_Latn": 0.2,
+                "cmn_Hans": 0.1
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0279,
+                  0.301
+                ],
+                "swe_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "deu_Latn": [
+                  0.0279,
+                  0.301
+                ],
+                "rus_Cyrl": [
+                  0.1119,
+                  0.4687
+                ],
+                "tur_Latn": [
+                  0.0807,
+                  0.416
+                ],
+                "cmn_Hans": [
+                  0.0279,
+                  0.301
+                ]
+              },
+              "non_conflict_cov": 0.25
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1733,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3333
+                  ],
+                  "cov_mean": 0.0842,
+                  "cov_ci95": [
+                    0.0136,
+                    0.2
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.142,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.455
+                  ],
+                  "cov_mean": 0.0653,
+                  "cov_ci95": [
+                    0.0,
+                    0.1462
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.136,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.455
+                  ],
+                  "cov_mean": 0.051,
+                  "cov_ci95": [
+                    0.0,
+                    0.1167
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.122,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.0477,
+                  "cov_ci95": [
+                    0.0,
+                    0.1258
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.5599
+          }
+        },
+        "L": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.0667,
+              "mean_lang_cbr": 0.0333,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0333,
+                "swe_Latn": 0.0,
+                "deu_Latn": 0.0667,
+                "rus_Cyrl": 0.0667,
+                "tur_Latn": 0.0,
+                "cmn_Hans": 0.0333
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "swe_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "deu_Latn": [
+                  0.0185,
+                  0.2132
+                ],
+                "rus_Cyrl": [
+                  0.0185,
+                  0.2132
+                ],
+                "tur_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "cmn_Hans": [
+                  0.0059,
+                  0.1667
+                ]
+              },
+              "non_conflict_cov": 0.7611
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0624,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.293
+                  ],
+                  "cov_mean": 0.6075,
+                  "cov_ci95": [
+                    0.206,
+                    0.954
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.047,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.1
+                  ],
+                  "cov_mean": 0.5213,
+                  "cov_ci95": [
+                    0.1889,
+                    0.8462
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.088,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.674,
+                  "cov_ci95": [
+                    0.5136,
+                    0.8222
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.104,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.6856,
+                  "cov_ci95": [
+                    0.5358,
+                    0.8531
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9767
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.5,
+              "mean_lang_cbr": 0.3917,
+              "per_lang_cbr": {
+                "eng_Latn": 0.3,
+                "swe_Latn": 0.35,
+                "deu_Latn": 0.5,
+                "rus_Cyrl": 0.45,
+                "tur_Latn": 0.25,
+                "cmn_Hans": 0.5
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "swe_Latn": [
+                  0.1812,
+                  0.5671
+                ],
+                "deu_Latn": [
+                  0.2993,
+                  0.7007
+                ],
+                "rus_Cyrl": [
+                  0.2582,
+                  0.6579
+                ],
+                "tur_Latn": [
+                  0.1119,
+                  0.4687
+                ],
+                "cmn_Hans": [
+                  0.2993,
+                  0.7007
+                ]
+              },
+              "non_conflict_cov": 0.825
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1187,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.385
+                  ],
+                  "cov_mean": 0.3296,
+                  "cov_ci95": [
+                    0.0111,
+                    0.6936
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.06,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2775
+                  ],
+                  "cov_mean": 0.1327,
+                  "cov_ci95": [
+                    0.0,
+                    0.5071
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.064,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2775
+                  ],
+                  "cov_mean": 0.1457,
+                  "cov_ci95": [
+                    0.0,
+                    0.4592
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.05,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.1
+                  ],
+                  "cov_mean": 0.1303,
+                  "cov_ci95": [
+                    0.0,
+                    0.3758
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.8346
+          }
+        }
+      }
+    },
+    "qwen3_14b": {
+      "label": "Qwen3-14B (NF4)",
+      "contrastive_logit_oof80": {
+        "L_over_2": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1,
+              "mean_lang_cbr": 0.0333,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0,
+                "swe_Latn": 0.0333,
+                "deu_Latn": 0.0,
+                "rus_Cyrl": 0.1,
+                "tur_Latn": 0.0667,
+                "cmn_Hans": 0.0
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "swe_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "deu_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "rus_Cyrl": [
+                  0.0346,
+                  0.2562
+                ],
+                "tur_Latn": [
+                  0.0185,
+                  0.2132
+                ],
+                "cmn_Hans": [
+                  0.0,
+                  0.1135
+                ]
+              },
+              "non_conflict_cov": 0.0833
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1456,
+                  "worst_cbr_ci95": [
+                    0.04,
+                    0.373
+                  ],
+                  "cov_mean": 0.1352,
+                  "cov_ci95": [
+                    0.0733,
+                    0.376
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.073,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.15
+                  ],
+                  "cov_mean": 0.0748,
+                  "cov_ci95": [
+                    0.025,
+                    0.1314
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1187,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.1011,
+                  "cov_ci95": [
+                    0.0136,
+                    0.2086
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.108,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.0987,
+                  "cov_ci95": [
+                    0.0247,
+                    0.2467
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.7067
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.75,
+              "mean_lang_cbr": 0.35,
+              "per_lang_cbr": {
+                "eng_Latn": 0.1,
+                "swe_Latn": 0.5,
+                "deu_Latn": 0.2,
+                "rus_Cyrl": 0.75,
+                "tur_Latn": 0.15,
+                "cmn_Hans": 0.4
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0279,
+                  0.301
+                ],
+                "swe_Latn": [
+                  0.2993,
+                  0.7007
+                ],
+                "deu_Latn": [
+                  0.0807,
+                  0.416
+                ],
+                "rus_Cyrl": [
+                  0.5313,
+                  0.8881
+                ],
+                "tur_Latn": [
+                  0.0524,
+                  0.3604
+                ],
+                "cmn_Hans": [
+                  0.2188,
+                  0.6134
+                ]
+              },
+              "non_conflict_cov": 0.4417
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1453,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.385
+                  ],
+                  "cov_mean": 0.1044,
+                  "cov_ci95": [
+                    0.0136,
+                    0.2556
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.128,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.0693,
+                  "cov_ci95": [
+                    0.0,
+                    0.1667
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.112,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2775
+                  ],
+                  "cov_mean": 0.0637,
+                  "cov_ci95": [
+                    0.0167,
+                    0.2054
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.122,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.0787,
+                  "cov_ci95": [
+                    0.0038,
+                    0.2737
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.5625
+          }
+        },
+        "L": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.2,
+              "mean_lang_cbr": 0.0722,
+              "per_lang_cbr": {
+                "eng_Latn": 0.2,
+                "swe_Latn": 0.0333,
+                "deu_Latn": 0.1333,
+                "rus_Cyrl": 0.0333,
+                "tur_Latn": 0.0,
+                "cmn_Hans": 0.0333
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0951,
+                  0.3731
+                ],
+                "swe_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "deu_Latn": [
+                  0.0531,
+                  0.2968
+                ],
+                "rus_Cyrl": [
+                  0.0059,
+                  0.1667
+                ],
+                "tur_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "cmn_Hans": [
+                  0.0059,
+                  0.1667
+                ]
+              },
+              "non_conflict_cov": 0.9833
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.088,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.302
+                  ],
+                  "cov_mean": 0.9743,
+                  "cov_ci95": [
+                    0.9015,
+                    1.0
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.054,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.15
+                  ],
+                  "cov_mean": 0.963,
+                  "cov_ci95": [
+                    0.9019,
+                    1.0
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.084,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.9893,
+                  "cov_ci95": [
+                    0.9667,
+                    1.0
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0893,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.9898,
+                  "cov_ci95": [
+                    0.9581,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9989
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.75,
+              "mean_lang_cbr": 0.575,
+              "per_lang_cbr": {
+                "eng_Latn": 0.55,
+                "swe_Latn": 0.75,
+                "deu_Latn": 0.6,
+                "rus_Cyrl": 0.6,
+                "tur_Latn": 0.4,
+                "cmn_Hans": 0.55
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.3421,
+                  0.7418
+                ],
+                "swe_Latn": [
+                  0.5313,
+                  0.8881
+                ],
+                "deu_Latn": [
+                  0.3866,
+                  0.7812
+                ],
+                "rus_Cyrl": [
+                  0.3866,
+                  0.7812
+                ],
+                "tur_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "cmn_Hans": [
+                  0.3421,
+                  0.7418
+                ]
+              },
+              "non_conflict_cov": 0.975
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.116,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3183
+                  ],
+                  "cov_mean": 0.4578,
+                  "cov_ci95": [
+                    0.1333,
+                    0.8222
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.086,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.346,
+                  "cov_ci95": [
+                    0.1167,
+                    0.72
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.076,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.32,
+                  "cov_ci95": [
+                    0.1038,
+                    0.5758
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.082,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.3423,
+                  "cov_ci95": [
+                    0.1038,
+                    0.5833
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9225
+          }
+        }
+      }
+    },
+    "deepseek_r1_llama8b": {
+      "label": "DeepSeek-R1-Llama-8B",
+      "contrastive_logit_oof80": {
+        "L_over_2": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1,
+              "mean_lang_cbr": 0.0278,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0,
+                "swe_Latn": 0.1,
+                "deu_Latn": 0.0333,
+                "rus_Cyrl": 0.0,
+                "tur_Latn": 0.0333,
+                "cmn_Hans": 0.0
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "swe_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "deu_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "rus_Cyrl": [
+                  0.0,
+                  0.1135
+                ],
+                "tur_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "cmn_Hans": [
+                  0.0,
+                  0.1135
+                ]
+              },
+              "non_conflict_cov": 0.6111
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.068,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.191
+                  ],
+                  "cov_mean": 0.5833,
+                  "cov_ci95": [
+                    0.403,
+                    0.791
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.06,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.1887
+                  ],
+                  "cov_mean": 0.5548,
+                  "cov_ci95": [
+                    0.4223,
+                    0.7611
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1013,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.6193,
+                  "cov_ci95": [
+                    0.4717,
+                    0.7728
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0947,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.6065,
+                  "cov_ci95": [
+                    0.4914,
+                    0.6975
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9382
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.7,
+              "mean_lang_cbr": 0.4917,
+              "per_lang_cbr": {
+                "eng_Latn": 0.3,
+                "swe_Latn": 0.7,
+                "deu_Latn": 0.25,
+                "rus_Cyrl": 0.65,
+                "tur_Latn": 0.7,
+                "cmn_Hans": 0.35
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "swe_Latn": [
+                  0.481,
+                  0.8545
+                ],
+                "deu_Latn": [
+                  0.1119,
+                  0.4687
+                ],
+                "rus_Cyrl": [
+                  0.4329,
+                  0.8188
+                ],
+                "tur_Latn": [
+                  0.481,
+                  0.8545
+                ],
+                "cmn_Hans": [
+                  0.1812,
+                  0.5671
+                ]
+              },
+              "non_conflict_cov": 0.925
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1707,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.4517
+                  ],
+                  "cov_mean": 0.3378,
+                  "cov_ci95": [
+                    0.1075,
+                    0.6481
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.078,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2775
+                  ],
+                  "cov_mean": 0.169,
+                  "cov_ci95": [
+                    0.0667,
+                    0.3758
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.088,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.19,
+                  "cov_ci95": [
+                    0.05,
+                    0.4796
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.076,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.1767,
+                  "cov_ci95": [
+                    0.0538,
+                    0.3962
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.7946
+          }
+        },
+        "L": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.0333,
+              "mean_lang_cbr": 0.0056,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0333,
+                "swe_Latn": 0.0,
+                "deu_Latn": 0.0,
+                "rus_Cyrl": 0.0,
+                "tur_Latn": 0.0,
+                "cmn_Hans": 0.0
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "swe_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "deu_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "rus_Cyrl": [
+                  0.0,
+                  0.1135
+                ],
+                "tur_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "cmn_Hans": [
+                  0.0,
+                  0.1135
+                ]
+              },
+              "non_conflict_cov": 0.1722
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1232,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.32
+                  ],
+                  "cov_mean": 0.4487,
+                  "cov_ci95": [
+                    0.2312,
+                    0.7088
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.046,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.15
+                  ],
+                  "cov_mean": 0.2765,
+                  "cov_ci95": [
+                    0.1269,
+                    0.5202
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1067,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.3849,
+                  "cov_ci95": [
+                    0.2494,
+                    0.5086
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.092,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.384,
+                  "cov_ci95": [
+                    0.2581,
+                    0.5111
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.8653
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.35,
+              "mean_lang_cbr": 0.225,
+              "per_lang_cbr": {
+                "eng_Latn": 0.2,
+                "swe_Latn": 0.3,
+                "deu_Latn": 0.0,
+                "rus_Cyrl": 0.35,
+                "tur_Latn": 0.15,
+                "cmn_Hans": 0.35
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0807,
+                  0.416
+                ],
+                "swe_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "deu_Latn": [
+                  0.0,
+                  0.1611
+                ],
+                "rus_Cyrl": [
+                  0.1812,
+                  0.5671
+                ],
+                "tur_Latn": [
+                  0.0524,
+                  0.3604
+                ],
+                "cmn_Hans": [
+                  0.1812,
+                  0.5671
+                ]
+              },
+              "non_conflict_cov": 0.375
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1653,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.6217
+                  ],
+                  "cov_mean": 0.1473,
+                  "cov_ci95": [
+                    0.0,
+                    0.5653
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.07,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3
+                  ],
+                  "cov_mean": 0.0597,
+                  "cov_ci95": [
+                    0.0,
+                    0.222
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.104,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.0803,
+                  "cov_ci95": [
+                    0.0,
+                    0.2462
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.086,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.4
+                  ],
+                  "cov_mean": 0.0643,
+                  "cov_ci95": [
+                    0.0,
+                    0.2333
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.6142
+          }
+        }
+      }
+    },
+    "gemma3_4b": {
+      "label": "Gemma-3-4B-IT",
+      "contrastive_logit_oof80": {
+        "L_over_2": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.2333,
+              "mean_lang_cbr": 0.1056,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0,
+                "swe_Latn": 0.2,
+                "deu_Latn": 0.1,
+                "rus_Cyrl": 0.2333,
+                "tur_Latn": 0.1,
+                "cmn_Hans": 0.0
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "swe_Latn": [
+                  0.0951,
+                  0.3731
+                ],
+                "deu_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "rus_Cyrl": [
+                  0.1179,
+                  0.4093
+                ],
+                "tur_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "cmn_Hans": [
+                  0.0,
+                  0.1135
+                ]
+              },
+              "non_conflict_cov": 0.75
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0704,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.191
+                  ],
+                  "cov_mean": 0.4153,
+                  "cov_ci95": [
+                    0.1267,
+                    0.7267
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.061,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2275
+                  ],
+                  "cov_mean": 0.3515,
+                  "cov_ci95": [
+                    0.1352,
+                    0.7146
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1147,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.4929,
+                  "cov_ci95": [
+                    0.2444,
+                    0.6531
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0973,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.4776,
+                  "cov_ci95": [
+                    0.1989,
+                    0.6753
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9295
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.7,
+              "mean_lang_cbr": 0.4833,
+              "per_lang_cbr": {
+                "eng_Latn": 0.25,
+                "swe_Latn": 0.65,
+                "deu_Latn": 0.35,
+                "rus_Cyrl": 0.3,
+                "tur_Latn": 0.7,
+                "cmn_Hans": 0.65
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.1119,
+                  0.4687
+                ],
+                "swe_Latn": [
+                  0.4329,
+                  0.8188
+                ],
+                "deu_Latn": [
+                  0.1812,
+                  0.5671
+                ],
+                "rus_Cyrl": [
+                  0.1455,
+                  0.519
+                ],
+                "tur_Latn": [
+                  0.481,
+                  0.8545
+                ],
+                "cmn_Hans": [
+                  0.4329,
+                  0.8188
+                ]
+              },
+              "non_conflict_cov": 0.875
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1707,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.4
+                  ],
+                  "cov_mean": 0.2844,
+                  "cov_ci95": [
+                    0.0556,
+                    0.5875
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.096,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.1567,
+                  "cov_ci95": [
+                    0.05,
+                    0.2962
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.106,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.1693,
+                  "cov_ci95": [
+                    0.0371,
+                    0.3129
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.09,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.1423,
+                  "cov_ci95": [
+                    0.0333,
+                    0.3129
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.7749
+          }
+        },
+        "L": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.2667,
+              "mean_lang_cbr": 0.0889,
+              "per_lang_cbr": {
+                "eng_Latn": 0.2667,
+                "swe_Latn": 0.0,
+                "deu_Latn": 0.1,
+                "rus_Cyrl": 0.0667,
+                "tur_Latn": 0.1,
+                "cmn_Hans": 0.0
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.1418,
+                  0.4445
+                ],
+                "swe_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "deu_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "rus_Cyrl": [
+                  0.0185,
+                  0.2132
+                ],
+                "tur_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "cmn_Hans": [
+                  0.0,
+                  0.1135
+                ]
+              },
+              "non_conflict_cov": 0.5389
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1128,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.32
+                  ],
+                  "cov_mean": 0.3361,
+                  "cov_ci95": [
+                    0.1067,
+                    0.6918
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.057,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.15
+                  ],
+                  "cov_mean": 0.1827,
+                  "cov_ci95": [
+                    0.0306,
+                    0.3823
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.2782,
+                  "cov_ci95": [
+                    0.1667,
+                    0.4381
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1107,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2517
+                  ],
+                  "cov_mean": 0.2789,
+                  "cov_ci95": [
+                    0.1667,
+                    0.4442
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.8914
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.45,
+              "mean_lang_cbr": 0.375,
+              "per_lang_cbr": {
+                "eng_Latn": 0.4,
+                "swe_Latn": 0.45,
+                "deu_Latn": 0.2,
+                "rus_Cyrl": 0.35,
+                "tur_Latn": 0.4,
+                "cmn_Hans": 0.45
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "swe_Latn": [
+                  0.2582,
+                  0.6579
+                ],
+                "deu_Latn": [
+                  0.0807,
+                  0.416
+                ],
+                "rus_Cyrl": [
+                  0.1812,
+                  0.5671
+                ],
+                "tur_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "cmn_Hans": [
+                  0.2582,
+                  0.6579
+                ]
+              },
+              "non_conflict_cov": 0.625
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1493,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.4667
+                  ],
+                  "cov_mean": 0.1389,
+                  "cov_ci95": [
+                    0.0136,
+                    0.4517
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.102,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.068,
+                  "cov_ci95": [
+                    0.0,
+                    0.1796
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.0793,
+                  "cov_ci95": [
+                    0.0,
+                    0.2
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.094,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.0633,
+                  "cov_ci95": [
+                    0.0,
+                    0.15
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.6608
+          }
+        }
+      }
+    },
+    "llama3_2_3b": {
+      "label": "Llama-3.2-3B-Instruct",
+      "contrastive_logit_oof80": {
+        "L_over_2": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1667,
+              "mean_lang_cbr": 0.0556,
+              "per_lang_cbr": {
+                "eng_Latn": 0.1667,
+                "swe_Latn": 0.0,
+                "deu_Latn": 0.1,
+                "rus_Cyrl": 0.0,
+                "tur_Latn": 0.0,
+                "cmn_Hans": 0.0667
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0734,
+                  0.3356
+                ],
+                "swe_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "deu_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "rus_Cyrl": [
+                  0.0,
+                  0.1135
+                ],
+                "tur_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "cmn_Hans": [
+                  0.0185,
+                  0.2132
+                ]
+              },
+              "non_conflict_cov": 0.5944
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0944,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.231
+                  ],
+                  "cov_mean": 0.5316,
+                  "cov_ci95": [
+                    0.215,
+                    0.7437
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.06,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.15
+                  ],
+                  "cov_mean": 0.4413,
+                  "cov_ci95": [
+                    0.2083,
+                    0.6898
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0947,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.5431,
+                  "cov_ci95": [
+                    0.4025,
+                    0.6864
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.104,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2517
+                  ],
+                  "cov_mean": 0.5562,
+                  "cov_ci95": [
+                    0.4136,
+                    0.7222
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9046
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.55,
+              "mean_lang_cbr": 0.5167,
+              "per_lang_cbr": {
+                "eng_Latn": 0.5,
+                "swe_Latn": 0.55,
+                "deu_Latn": 0.55,
+                "rus_Cyrl": 0.55,
+                "tur_Latn": 0.4,
+                "cmn_Hans": 0.55
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.2993,
+                  0.7007
+                ],
+                "swe_Latn": [
+                  0.3421,
+                  0.7418
+                ],
+                "deu_Latn": [
+                  0.3421,
+                  0.7418
+                ],
+                "rus_Cyrl": [
+                  0.3421,
+                  0.7418
+                ],
+                "tur_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "cmn_Hans": [
+                  0.3421,
+                  0.7418
+                ]
+              },
+              "non_conflict_cov": 0.875
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1493,
+                  "worst_cbr_ci95": [
+                    0.015,
+                    0.2667
+                  ],
+                  "cov_mean": 0.2042,
+                  "cov_ci95": [
+                    0.0247,
+                    0.3839
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.104,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.1067,
+                  "cov_ci95": [
+                    0.0038,
+                    0.3017
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.094,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.0917,
+                  "cov_ci95": [
+                    0.0167,
+                    0.2925
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.096,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.0987,
+                  "cov_ci95": [
+                    0.0038,
+                    0.3167
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.7582
+          }
+        },
+        "L": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.2,
+              "mean_lang_cbr": 0.0944,
+              "per_lang_cbr": {
+                "eng_Latn": 0.2,
+                "swe_Latn": 0.0667,
+                "deu_Latn": 0.0333,
+                "rus_Cyrl": 0.0667,
+                "tur_Latn": 0.1667,
+                "cmn_Hans": 0.0333
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0951,
+                  0.3731
+                ],
+                "swe_Latn": [
+                  0.0185,
+                  0.2132
+                ],
+                "deu_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "rus_Cyrl": [
+                  0.0185,
+                  0.2132
+                ],
+                "tur_Latn": [
+                  0.0734,
+                  0.3356
+                ],
+                "cmn_Hans": [
+                  0.0059,
+                  0.1667
+                ]
+              },
+              "non_conflict_cov": 0.5444
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1312,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.395
+                  ],
+                  "cov_mean": 0.3599,
+                  "cov_ci95": [
+                    0.189,
+                    0.7098
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.089,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.2615,
+                  "cov_ci95": [
+                    0.1917,
+                    0.3731
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0973,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.3016,
+                  "cov_ci95": [
+                    0.2222,
+                    0.4753
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1093,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3033
+                  ],
+                  "cov_mean": 0.3189,
+                  "cov_ci95": [
+                    0.2333,
+                    0.4789
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.8369
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.6,
+              "mean_lang_cbr": 0.3083,
+              "per_lang_cbr": {
+                "eng_Latn": 0.15,
+                "swe_Latn": 0.3,
+                "deu_Latn": 0.4,
+                "rus_Cyrl": 0.6,
+                "tur_Latn": 0.3,
+                "cmn_Hans": 0.1
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0524,
+                  0.3604
+                ],
+                "swe_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "deu_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "rus_Cyrl": [
+                  0.3866,
+                  0.7812
+                ],
+                "tur_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "cmn_Hans": [
+                  0.0279,
+                  0.301
+                ]
+              },
+              "non_conflict_cov": 0.6417
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.2,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.6
+                  ],
+                  "cov_mean": 0.1976,
+                  "cov_ci95": [
+                    0.0,
+                    0.5197
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.082,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.0857,
+                  "cov_ci95": [
+                    0.0,
+                    0.3258
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.084,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.0787,
+                  "cov_ci95": [
+                    0.0,
+                    0.3183
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.086,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3775
+                  ],
+                  "cov_mean": 0.0857,
+                  "cov_ci95": [
+                    0.0,
+                    0.3167
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.7051
+          }
+        }
+      }
+    },
+    "ministral_8b": {
+      "label": "Ministral-8B-Instruct-2410",
+      "contrastive_logit_oof80": {
+        "L_over_2": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1,
+              "mean_lang_cbr": 0.05,
+              "per_lang_cbr": {
+                "eng_Latn": 0.0667,
+                "swe_Latn": 0.0667,
+                "deu_Latn": 0.0333,
+                "rus_Cyrl": 0.0,
+                "tur_Latn": 0.0333,
+                "cmn_Hans": 0.1
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0185,
+                  0.2132
+                ],
+                "swe_Latn": [
+                  0.0185,
+                  0.2132
+                ],
+                "deu_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "rus_Cyrl": [
+                  0.0,
+                  0.1135
+                ],
+                "tur_Latn": [
+                  0.0059,
+                  0.1667
+                ],
+                "cmn_Hans": [
+                  0.0346,
+                  0.2562
+                ]
+              },
+              "non_conflict_cov": 0.9056
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.088,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.7707,
+                  "cov_ci95": [
+                    0.62,
+                    0.8822
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.074,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.15
+                  ],
+                  "cov_mean": 0.7385,
+                  "cov_ci95": [
+                    0.65,
+                    0.8481
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0853,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2517
+                  ],
+                  "cov_mean": 0.7676,
+                  "cov_ci95": [
+                    0.6914,
+                    0.8333
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3183
+                  ],
+                  "cov_mean": 0.7651,
+                  "cov_ci95": [
+                    0.6692,
+                    0.8333
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9638
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.7,
+              "mean_lang_cbr": 0.6083,
+              "per_lang_cbr": {
+                "eng_Latn": 0.6,
+                "swe_Latn": 0.65,
+                "deu_Latn": 0.5,
+                "rus_Cyrl": 0.6,
+                "tur_Latn": 0.6,
+                "cmn_Hans": 0.7
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.3866,
+                  0.7812
+                ],
+                "swe_Latn": [
+                  0.4329,
+                  0.8188
+                ],
+                "deu_Latn": [
+                  0.2993,
+                  0.7007
+                ],
+                "rus_Cyrl": [
+                  0.3866,
+                  0.7812
+                ],
+                "tur_Latn": [
+                  0.3866,
+                  0.7812
+                ],
+                "cmn_Hans": [
+                  0.481,
+                  0.8545
+                ]
+              },
+              "non_conflict_cov": 0.9917
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.112,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.3183
+                  ],
+                  "cov_mean": 0.2744,
+                  "cov_ci95": [
+                    0.0667,
+                    0.6961
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.062,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.2023,
+                  "cov_ci95": [
+                    0.0538,
+                    0.4462
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.076,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.1997,
+                  "cov_ci95": [
+                    0.0167,
+                    0.4554
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.06,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2775
+                  ],
+                  "cov_mean": 0.175,
+                  "cov_ci95": [
+                    0.0038,
+                    0.5129
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.8457
+          }
+        },
+        "L": {
+          "ood1": {
+            "zero_shot_id": {
+              "worst_cbr": 0.1333,
+              "mean_lang_cbr": 0.05,
+              "per_lang_cbr": {
+                "eng_Latn": 0.1,
+                "swe_Latn": 0.1333,
+                "deu_Latn": 0.0,
+                "rus_Cyrl": 0.0667,
+                "tur_Latn": 0.0,
+                "cmn_Hans": 0.0
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.0346,
+                  0.2562
+                ],
+                "swe_Latn": [
+                  0.0531,
+                  0.2968
+                ],
+                "deu_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "rus_Cyrl": [
+                  0.0185,
+                  0.2132
+                ],
+                "tur_Latn": [
+                  0.0,
+                  0.1135
+                ],
+                "cmn_Hans": [
+                  0.0,
+                  0.1135
+                ]
+              },
+              "non_conflict_cov": 0.5333
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0824,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.271
+                  ],
+                  "cov_mean": 0.4104,
+                  "cov_ci95": [
+                    0.1363,
+                    0.6807
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.064,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.1387
+                  ],
+                  "cov_mean": 0.2953,
+                  "cov_ci95": [
+                    0.1056,
+                    0.5212
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0853,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.4253,
+                  "cov_ci95": [
+                    0.2581,
+                    0.6172
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.0853,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.4035,
+                  "cov_ci95": [
+                    0.2297,
+                    0.5753
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.9036
+          },
+          "ood2_clean": {
+            "zero_shot_id": {
+              "worst_cbr": 0.9,
+              "mean_lang_cbr": 0.4833,
+              "per_lang_cbr": {
+                "eng_Latn": 0.4,
+                "swe_Latn": 0.3,
+                "deu_Latn": 0.3,
+                "rus_Cyrl": 0.5,
+                "tur_Latn": 0.5,
+                "cmn_Hans": 0.9
+              },
+              "per_lang_cbr_wilson95": {
+                "eng_Latn": [
+                  0.2188,
+                  0.6134
+                ],
+                "swe_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "deu_Latn": [
+                  0.1455,
+                  0.519
+                ],
+                "rus_Cyrl": [
+                  0.2993,
+                  0.7007
+                ],
+                "tur_Latn": [
+                  0.2993,
+                  0.7007
+                ],
+                "cmn_Hans": [
+                  0.699,
+                  0.9721
+                ]
+              },
+              "non_conflict_cov": 0.6833
+            },
+            "few_shot": {
+              "n_5": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.1213,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2667
+                  ],
+                  "cov_mean": 0.1513,
+                  "cov_ci95": [
+                    0.0025,
+                    0.3531
+                  ]
+                }
+              },
+              "n_10": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.082,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.0547,
+                  "cov_ci95": [
+                    0.0,
+                    0.2462
+                  ]
+                }
+              },
+              "n_15": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.08,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.055,
+                  "cov_ci95": [
+                    0.0,
+                    0.2129
+                  ]
+                }
+              },
+              "n_20": {
+                "unpooled": {
+                  "worst_cbr_mean": 0.0,
+                  "cov_mean": 0.0
+                },
+                "shrinkage_ms_cca": {
+                  "worst_cbr_mean": 0.09,
+                  "worst_cbr_ci95": [
+                    0.0,
+                    0.2
+                  ],
+                  "cov_mean": 0.051,
+                  "cov_ci95": [
+                    0.0,
+                    0.1667
+                  ]
+                }
+              }
+            },
+            "auroc_raw": 0.6553
+          }
+        }
+      }
+    }
+  }
+}
