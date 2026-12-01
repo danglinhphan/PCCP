@@ -25,7 +25,12 @@ def main() -> None:
         opener = gzip.open if path.suffix == ".gz" else open
         with opener(path, "rt", encoding="utf-8") as f:
             rows = [json.loads(line) for line in f]
-        c1 = [r for r in rows if r.get("c") == 1 and r.get("split") in ("cal", "test")]
+        c1 = [
+            r for r in rows
+            if r.get("c") == 1
+            and r.get("split") in ("cal", "test")
+            and r.get("part_tag", "core") in ("core", "", None)
+        ]
 
         eng_pair_rep, non_eng_pair_rep = [], []
         prompt_match_val, other_val, conflict_rep = 0, 0, 0
