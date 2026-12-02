@@ -44,7 +44,7 @@ When multilingual large language models (LLMs) read contradictory facts written 
 \label{sec:intro}
 Suppose a multilingual retrieval system hands a language model two passages about the same company: an English article stating it was founded in 1995, and a Swedish article stating 2003. Ideally, the model should flag the disagreement; in practice, it almost always picks one answer silently \citep{kurfali2025conflicting,ostling2026language}. Looking only at final text answers conflates three separate factors: cross-script tokenization differences \citep{petrov2023language,ahia2023all}, internal conflict awareness versus decoding-stage suppression \citep{kadavath2022language,tian2023just}, and per-language calibration of abstention thresholds \citep{vovk2012conditional,gibbs2025conformal}.
 
-To isolate each factor without entity leakage or length artifacts, we evaluate \NumModels\ open-weight models spanning four base architectural families and five post-training/scale regimes (3B--14B) across six languages (English, Swedish, German, Russian, Turkish, and Mandarin Chinese; \texttt{eng}, \texttt{swe}, \texttt{deu}, \texttt{rus}, \texttt{tur}, \texttt{cmn}) and six semantic relations (Appendix Table~\ref{tab:relations}). We organize our study around three research questions:
+To isolate each factor without entity leakage or length artifacts, we evaluate \NumModels\ open-weight models spanning four base architectural families and five post-training/scale regimes (3B--14B) across six languages (English, Swedish, German, Russian, Turkish, and Mandarin Chinese; \texttt{eng}, \texttt{swe}, \texttt{deu}, \texttt{rus}, \texttt{tur}, \texttt{cmn}) and six semantic relations (Appendix Table~\ref{tab:relations}). We organize our study around three research questions (Figure~\ref{fig:overview}):
 \begin{itemize}
   \item \textbf{RQ1 (Representation vs.\ Suppression):} Do LLMs fail to represent cross-lingual contradictions internally, or do they encode them cleanly and suppress them during decoding?
   \item \textbf{RQ2 (Causal Mechanism):} Can explicit reasoning traces (\texttt{<think>}) or activation steering causally surface suppressed conflicts, and how does this depend on model family?
@@ -56,6 +56,13 @@ Our results establish three main findings:
   \item \textbf{Causal Decoding Suppression (RQ2):} Explicit \texttt{<think>} tracing and activation steering confirm that contradiction blindness happens at decoding, governed by both reasoning post-training and backbone depth geometry.
   \item \textbf{Risk-Controlled Abstention Under Shift (RQ3):} Because unpooled per-language conformal thresholds collapse at small sample sizes, we introduce Adaptive Shrinkage Mondrian Split Conformal Conflict Abstention (MS-CCA; Proposition~\ref{prop:beta}, Theorem~\ref{thm:shrinkage}), which bounds per-language miss rates in-domain and on out-of-domain benchmarks when paired with L2-anchored few-shot adaptation.
 \end{enumerate}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.96\textwidth]{figures/fig0_overview.pdf}
+  \caption{\textbf{Overview of the PCCP Pipeline.} (1) Bilingual haystacks are matched within $\le 5$ tokens with zero entity overlap. (2) Single-pass prefill states $[L/2, L]$ cleanly separate conflicts even when greedy surface outputs suppress them ($0\%$--$27\%$ reported). (3) Adaptive Shrinkage MS-CCA converts internal scores into per-language abstention decisions.}
+  \label{fig:overview}
+\end{figure*}
 
 \section{Related Work}
 \label{sec:related}
