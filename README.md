@@ -23,14 +23,24 @@ Official codebase, zero-leakage multilingual datasets, verified V2–V5 experime
 
 ## Reproducibility & Verification
 
+### Offline Verification on a Fresh Clone
 ```bash
 # Run offline unit, V3 zero-overlap integrity, and V4/V5 pipeline tests (37 passed)
 .venv/bin/pytest -q
 
-# Recompute CPU statistical consolidations, canonical metrics, macros/tables, and figures
-.venv/bin/python scripts/analyze_v4_all.py --out-dir outputs/v4
-.venv/bin/python scripts/analyze_v5_breakthrough.py
+# Recompute evidence-pair asymmetry, consolidate canonical metrics, verify macros/tables, and plot figures
+.venv/bin/python scripts/analyze_evidence_pairs.py
 .venv/bin/python scripts/build_v4_paper_metrics.py
 .venv/bin/python scripts/verify_v4_latex_numbers.py
-.venv/bin/python scripts/plot_v4_figures.py
+uv run --with matplotlib python scripts/plot_v4_figures.py
 ```
+
+### Full Hidden-State Recomputation (Requires Gitignored Core Artifacts)
+`scripts/analyze_v4_all.py` and `scripts/analyze_v5_breakthrough.py` additionally require the gitignored core prompt files (`data/processed/pccp_v2_*.jsonl.gz`) and BF16 hidden-state archives (`outputs/v2_colab_*_bf16_hidden_core.npz`):
+```bash
+.venv/bin/python scripts/analyze_v4_all.py --out-dir outputs/v4
+.venv/bin/python scripts/analyze_v5_breakthrough.py
+```
+
+## Known Audit Note (Control A/B Entity-Prefix Confound)
+An independent audit identified that `v3_control_a_*` and `v3_control_b_*` contain literal `CtrlAT_`, `CtrlAE_`, and `CtrlB_` entity prefixes in the prompt text (`scripts/build_v3_datasets.py`), which confounds `Contrastive B4` Control A false-positive claims (pending unprefixed GPU prefill re-extraction). All `Raw B4` evaluations, `Raw LORO` architectural depth asymmetry, causal interventions (`<think>` and steering), prompt-language selection asymmetry, and conformal shrinkage theory (Proposition 1 / Theorem 1) are unaffected.

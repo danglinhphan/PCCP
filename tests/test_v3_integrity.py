@@ -33,7 +33,7 @@ def test_v3_zero_entity_and_background_overlap() -> None:
     }
 
     for tok_key in ("qwen3", "gemma3", "llama3", "ministral"):
-        id_rows = _read_gz(Path(f"data/processed/pccp_v2_{tok_key}.jsonl.gz"))
+        id_path = Path(f"data/processed/pccp_v2_{tok_key}.jsonl.gz")
         ood1 = _read_gz(v3_dir / f"v3_ood1_{tok_key}.jsonl.gz")
         ood2 = _read_gz(v3_dir / f"v3_ood2_clean_{tok_key}.jsonl.gz")
         ctrl_ae = _read_gz(v3_dir / f"v3_control_a_eval_{tok_key}.jsonl.gz")
@@ -47,24 +47,27 @@ def test_v3_zero_entity_and_background_overlap() -> None:
         assert len(ctrl_b) == 300
 
         # 1. Entity disjointness across all splits
-        id_val_ents = {r["entity_id"] for r in id_rows if r["split"] == "val" and r.get("part_tag") == "core"}
-        id_cal_ents = {r["entity_id"] for r in id_rows if r["split"] == "cal" and r.get("part_tag") == "core"}
-        id_test_ents = {r["entity_id"] for r in id_rows if r["split"] == "test" and r.get("part_tag") == "core"}
-        id_fac_ents = {r["entity_id"] for r in id_rows if r.get("part_tag") == "fac"}
-        id_subtest_ents = {r["entity_id"] for r in id_rows if r.get("part_tag") in ("long_ctx", "wrapper_ablation")}
-        assert id_subtest_ents <= id_test_ents, "long_ctx/wrapper_ablation must stay strictly inside test entities"
-
         split_ent_sets = {
-            "val": id_val_ents,
-            "cal": id_cal_ents,
-            "test": id_test_ents,
-            "fac": id_fac_ents,
             "ood1": {r["entity_id"] for r in ood1},
             "ood2_clean": {r["entity_id"] for r in ood2},
             "control_A_eval": {r["entity_id"] for r in ctrl_ae},
             "control_A_train": {r["entity_id"] for r in ctrl_at},
             "control_B": {r["entity_id"] for r in ctrl_b},
         }
+        if id_path.exists():
+            id_rows = _read_gz(id_path)
+            id_val_ents = {r["entity_id"] for r in id_rows if r["split"] == "val" and r.get("part_tag") == "core"}
+            id_cal_ents = {r["entity_id"] for r in id_rows if r["split"] == "cal" and r.get("part_tag") == "core"}
+            id_test_ents = {r["entity_id"] for r in id_rows if r["split"] == "test" and r.get("part_tag") == "core"}
+            id_fac_ents = {r["entity_id"] for r in id_rows if r.get("part_tag") == "fac"}
+            id_subtest_ents = {r["entity_id"] for r in id_rows if r.get("part_tag") in ("long_ctx", "wrapper_ablation")}
+            assert id_subtest_ents <= id_test_ents, "long_ctx/wrapper_ablation must stay strictly inside test entities"
+            split_ent_sets.update({
+                "val": id_val_ents,
+                "cal": id_cal_ents,
+                "test": id_test_ents,
+                "fac": id_fac_ents,
+            })
         names = list(split_ent_sets.keys())
         for i in range(len(names)):
             for j in range(i + 1, len(names)):

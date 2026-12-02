@@ -4,7 +4,7 @@ from __future__ import annotations
 import numpy as np
 from scipy.optimize import minimize
 
-from src.pccp.conformal import (
+from .conformal import (
     minimum_mondrian_sample_size,
     shrinkage_mondrian_threshold,
 )
