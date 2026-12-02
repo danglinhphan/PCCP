@@ -32,10 +32,10 @@ OKABE_ITO = ["#0072B2", "#D55E00", "#009E73", "#CC79A7", "#E69F00", "#56B4E9", "
 MODEL_ORDER = [
     ("qwen3_4b", "Qwen3-4B"),
     ("qwen3_8b", "Qwen3-8B"),
-    ("qwen3_14b", "Qwen3-14B"),
-    ("deepseek_r1_llama8b", "DS-R1-Llama8B"),
-    ("gemma3_4b", "Gemma3-4B"),
-    ("llama3_2_3b", "Llama3.2-3B"),
+    ("qwen3_14b", "Qwen3-14B (NF4)"),
+    ("deepseek_r1_llama8b", "DS-R1-Llama-8B"),
+    ("gemma3_4b", "Gemma-3-4B"),
+    ("llama3_2_3b", "Llama-3.2-3B"),
     ("ministral_8b", "Ministral-8B"),
 ]
 
@@ -228,7 +228,8 @@ def main() -> None:
     ax4.set_xticks(x)
     ax4.set_xticklabels(labels, rotation=22, ha="right")
     ax4.set_ylabel("Worst-Language CBR")
-    ax4.set_ylim(0, 0.98)
+    ax4.set_ylim(0, 1.05)
+    ax4.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax4.legend(frameon=False, ncol=2, loc="lower center", bbox_to_anchor=(0.5, 1.02), fontsize=6.5)
     ax4.set_title("(d) Clean OOD-2 (FLORES+ dev) 10-Entity Adaptation", pad=28)
 

@@ -153,7 +153,7 @@ def main() -> None:
         if ml and "multilayer_pos" in ml.get("test_summary", {}):
             ml_pos = ml["test_summary"]["multilayer_pos"]["c1_report_rate"] * 100.0
             ml_orth = ml["test_summary"].get("multilayer_rand_orth", {}).get("c1_report_rate")
-            ml_s = f"{ml_pos:.1f}\\% ({ml_orth*100:.1f}\\%)" if ml_orth is not None else f"{ml_pos:.1f}\\%"
+            ml_s = f"{ml_pos:.1f}\\% / {ml_orth*100:.1f}\\%" if ml_orth is not None else f"{ml_pos:.1f}\\%"
             macros.append(f"\\newcommand{{\\MlPos{tag}}}{{{ml_pos:.1f}}}")
             if ml_orth is not None:
                 ml_orth_fa = ml["test_summary"]["multilayer_rand_orth"].get("c0_false_alarm_rate", 0.0) * 100.0

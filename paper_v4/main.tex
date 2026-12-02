@@ -1,6 +1,10 @@
-\documentclass[11pt,twocolumn,a4paper]{article}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[11pt,a4paper]{article}
+\usepackage[preprint]{acl}
+\usepackage{latexsym}
 \usepackage{fontspec}
 \setmainfont{Times New Roman}
+\setsansfont{Helvetica}
 \setmonofont[Scale=0.88]{Menlo}
 \newfontfamily\zhfont{Hiragino Sans GB}
 \newcommand{\zhwrap}[1]{{\XeTeXlinebreaklocale "zh"\XeTeXlinebreakskip=0pt plus 1pt\zhfont #1}}
@@ -9,13 +13,7 @@
 \usepackage{booktabs}
 \usepackage{graphicx}
 \usepackage{array}
-\PassOptionsToPackage{hyphens}{url}
 \usepackage{hyperref}
-\usepackage{natbib}
-\usepackage{geometry}
-\geometry{margin=0.72in}
-\emergencystretch 1.5em
-\sloppy
 
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}{Proposition}
@@ -36,14 +34,14 @@
 \maketitle
 
 \begin{abstract}
-When multilingual large language models (LLMs) read contradictory facts written in different languages, their answers rarely warn the user. Across seven open-weight models (3B--14B), six languages, and six factual relations controlled for token length and entity overlap, we ask whether this \emph{contradiction blindness} reflects a failure to notice conflict internally or a tendency to suppress it during generation. We find a sharp dissociation: surface outputs report at most \RepRateMax\% of contradictions, yet simple linear classifiers on internal prefill states detect them at \MultiIdMin--\MultiIdMax\ AUROC with at most \MultiCaFprMax\% false alarms on compatible multi-fact prompts. Adversarial controls and layerwise analyses show that different model families encode conflict at different depths, which a joint mid-and-late layer probe unifies without per-model depth selection. Explicit reasoning traces and activation steering further confirm that suppression occurs at decoding. Finally, we introduce a lightweight conformal abstention layer with few-shot domain adaptation that bounds per-language miss rates under distribution shift.
+When multilingual large language models (LLMs) read contradictory facts written in different languages, their answers rarely warn the user. Across seven open-weight models (3B--14B), six languages, and six factual relations controlled for token length and entity overlap, we ask whether this \emph{contradiction blindness} reflects a failure to notice conflict internally or a tendency to suppress it during generation. We find a sharp dissociation: surface outputs report at most \RepRateMax\% of contradictions, yet a joint mid-and-late layer contrastive linear probe on internal prefill states detects them at \MultiIdMin--\MultiIdMax\ AUROC with at most \MultiCaFprMax\% false alarms on compatible multi-fact prompts. Adversarial controls and layerwise analyses show that different model families encode conflict at different depths, which this joint probe unifies without per-model depth selection. Explicit reasoning traces and activation steering further confirm that suppression occurs at decoding. Finally, we introduce a lightweight conformal abstention layer with few-shot domain adaptation that bounds per-language miss rates under distribution shift when given a small target calibration set ($k=10$ entities), trading off conservative abstention at strict $\alpha=0.05$.
 \end{abstract}
 
 \section{Introduction}
 \label{sec:intro}
 Suppose a multilingual retrieval system hands a language model two passages about the same company: an English article stating it was founded in 1995, and a Swedish article stating 2003. Ideally, the model should flag the disagreement; in practice, it almost always picks one answer silently \citep{kurfali2025conflicting,ostling2026language}. Looking only at final text answers leaves three underlying factors tangled together: cross-script tokenization differences \citep{petrov2023language,ahia2023all}, internal conflict awareness versus decoding-stage suppression \citep{kadavath2022language,tian2023just}, and per-language calibration of abstention thresholds \citep{vovk2012conditional,gibbs2025conformal}.
 
-To disentangle these factors without entity leakage or length artifacts, we evaluate \NumModels\ open-weight models spanning five architectural families (3B--14B) across six languages (English, Swedish, German, Russian, Turkish, and Mandarin Chinese; \texttt{eng}, \texttt{swe}, \texttt{deu}, \texttt{rus}, \texttt{tur}, \texttt{cmn}) and six semantic relations. We organize our study around three research questions:
+To disentangle these factors without entity leakage or length artifacts, we evaluate \NumModels\ open-weight models spanning four base architectural families and five post-training/scale regimes (3B--14B) across six languages (English, Swedish, German, Russian, Turkish, and Mandarin Chinese; \texttt{eng}, \texttt{swe}, \texttt{deu}, \texttt{rus}, \texttt{tur}, \texttt{cmn}) and six semantic relations (Appendix Table~\ref{tab:relations}). We organize our study around three research questions:
 \begin{itemize}
   \item \textbf{RQ1 (Representation vs.\ Suppression):} Do LLMs fail to represent cross-lingual contradictions internally, or do they encode them cleanly and suppress them during decoding?
   \item \textbf{RQ2 (Causal Mechanism):} Can explicit reasoning traces (\texttt{<think>}) or activation steering causally surface suppressed conflicts, and how does this depend on model family?
@@ -69,6 +67,8 @@ We evaluate six instruction/reasoning models in \texttt{bfloat16} (\texttt{Qwen3
 
 To rule out data leakage and measure generalization, four auxiliary suites are built from Wikinews (CC-BY) and FLORES+ \texttt{dev} ($997$ sentences, disjoint from \texttt{devtest}): (i) \textbf{OOD-1} (Wikinews, $N=360$, $30$ shared global entities $\times 6$ langs $\times 2$ labels); (ii) \textbf{Clean OOD-2} (natural parallel FLORES+ \texttt{dev [0,350)} historical year facts, $N=240$, $20$ shared global entities, filtered to remove lexical ``conflict'' triggers); (iii) \textbf{Control~A} (\texttt{dev [350,750)}, compatible distinct-value relations on the same entity, $N=300$ eval / $N=120$ train); and (iv) \textbf{Control~B} (\texttt{dev [750,997)}, $150$ $c=0$ vs.\ $150$ $c=1$ items spanning $200$ numeric-word/digit paraphrases and $100$ synthetic city-modifier paraphrases such as \texttt{Zelvar City}). Automated unit tests verify $0\%$ entity and background overlap across all splits.
 
+\noindent\textbf{Illustrative Example ($c=1$ vs.\ Controls).} In a core conflict prompt ($L_q=\texttt{eng}$), a FLORES+ haystack embeds an English needle (\emph{``Kravolen was founded in 1995.''}) and a Swedish needle (\emph{``Kravolen grundades år 2003.''}), asking \emph{``In what year was Kravolen founded?''}. Consistent prompts ($c=0$) set both values equal ($1995, 1995$); Control~A pairs two compatible relations (\emph{founded in 1995} vs.\ \emph{employs 420 people}); Control~B tests surface paraphrases (\emph{1995} vs.\ \emph{nineteen ninety-five}).
+
 \begin{figure*}[t]
   \centering
   \includegraphics[width=\textwidth]{figures/fig1_headline_gap.pdf}
@@ -89,7 +89,7 @@ For each transformer with $L_{\text{dec}}$ decoder blocks, we extract post-block
 \begin{table*}[t]
 \centering
 \footnotesize
-\setlength{\tabcolsep}{4.5pt}
+\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{lccccccc}
 \toprule
 Model & Surface $c=1$ & $S_{\text{span}}$ (ID) & $B_1$ NLL & $B_2$ Sem.\ Ent. & $B_3$ $P$(Conf.) & Raw $B_4$ CV & Raw $B_4$ ZS \\
@@ -124,8 +124,8 @@ Model & FPR\textsubscript{A} & AUC\textsubscript{C1/A} & AUC\textsubscript{B} & 
 
 \begin{table*}[t]
 \centering
-\footnotesize
-\setlength{\tabcolsep}{7pt}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{lcccccc}
 \toprule
 Model & LORO $L/2$ & LORO $L$ & Min & CtrlA & Num & City \\
@@ -136,7 +136,7 @@ Model & LORO $L/2$ & LORO $L$ & Min & CtrlA & Num & City \\
 \label{tab:loro}
 \end{table*}
 
-Moreover, Leave-One-Relation-Out (LORO) evaluation across all six held-out relations (Table~\ref{tab:loro}) rules out template memorization: Contrastive $B_4$ generalizes zero-shot to unseen relations ($0.9133$--$0.9952$ AUROC at peak single depth) and reveals a sharp architectural asymmetry. \texttt{Qwen3} models sharpen conflict separation toward late layer $L$, whereas \texttt{DeepSeek-R1-Llama-8B}, \texttt{Gemma-3-4B-IT}, \texttt{Llama-3.2-3B-Instruct}, and \texttt{Ministral-8B} all peak at middle layer $L/2$ and attenuate toward the unembedding layer. Layerwise Logit Lens projections (Figure~\ref{fig:controls_ll}b) mirror this divergence: conflict-cue token promotion ($\Delta P$) stays near zero across depth in \texttt{Qwen3-4B} and swings negative in \texttt{Gemma-3-4B-IT} before unembedding.
+Moreover, Leave-One-Relation-Out (LORO) evaluation across all six held-out relations (Table~\ref{tab:loro}) rules out template memorization: Contrastive $B_4$ generalizes zero-shot to unseen relations ($0.9133$--$0.9952$ AUROC at peak single depth) and reveals a sharp architectural asymmetry. \texttt{Qwen3} models sharpen conflict separation toward late layer $L$, whereas \texttt{DeepSeek-R1-Llama-8B}, \texttt{Gemma-3-4B-IT}, \texttt{Llama-3.2-3B-Instruct}, and \texttt{Ministral-8B} all peak at middle layer $L/2$ and attenuate toward the unembedding layer. Layerwise Logit Lens projections (Figure~\ref{fig:controls_ll}b) show that while \texttt{Ministral-8B} and \texttt{Qwen3-8B} transiently promote conflict-cue tokens ($\Delta P > 0$) at intermediate-to-late depths, all six evaluated models collapse back to $\Delta P \approx 0$ at $l/L = 1.0$, consistent with unembedding-stage suppression.
 
 \paragraph{Multi-Depth $[L/2, L]$ Contrastive Probing.} Single-depth probing forces a false architectural dilemma. Probing strictly at $L$ handicaps late-attenuating non-\texttt{Qwen3} models on LORO and OOD transfer, whereas probing strictly at $L/2$ leaks $0.3\%$ Control~A false positives on \texttt{Ministral-8B}, $9.0\%$--$17.3\%$ on Llama/Gemma backbones, and $63.0\%$--$86.0\%$ on \texttt{Qwen3}. Jointly probing the concatenated standardized feature vector $[h^{(L/2)}; h^{(L)}] \in \mathbb{R}^{2d}$ resolves this trade-off across every architecture without per-model depth selection (Appendix~Figure~\ref{fig:v5_breakthrough}a).\footnote{Whereas Tables~\ref{tab:uq_probes}--\ref{tab:loro} fix $C=1.0$, Table~\ref{tab:multidepth} tunes $C^* \in \{0.05..1.0\}$ strictly via 5-fold CV on \texttt{val}+\texttt{Control~A-train}.} It achieves \MultiIdMin--\MultiIdMax\ ID AUROC, $\le \MultiCaFprMax\%$ Control~A FPR, \MultiLoroMin--\MultiLoroMax\ LORO AUROC, \MultiOodOneMin--\MultiOodOneMax\ OOD-1 AUROC, and \MultiOodTwoMin--\MultiOodTwoMax\ Clean OOD-2 AUROC. In $2d$ dimensions under 5-fold OOF ($n_{L,1}=80$, where calibration folds come from single models and test scores from the 5-fold ensemble), ID worst-CBR rises modestly relative to $C^*$-matched Layer~$L$ on $6/7$ models (\MultiIdCbrMin--\MultiIdCbrMax\ vs.\ \MultiMatchLCbrMin--\MultiMatchLCbrMax) alongside \MultiIdCovMin\%--\MultiIdCovMax\% coverage.\footnote{Relative to fixed $C=1.0$ (Table~\ref{tab:ood}), $[L/2, L]$ worst-CBR increases on $3/7$ models, ties on $2/7$, and improves on $2/7$, exceeding $2\alpha=0.10$ on $4/7$ models at $n_{L,1}=80$.}
 
@@ -177,7 +177,7 @@ Table~\ref{tab:causal} and Figure~\ref{fig:causal} report wrapper ablations, rea
 \setlength{\tabcolsep}{2.4pt}
 \begin{tabular}{lccccccccc}
 \toprule
-Model & Orig-48 & Neut-128 & Expl-Ver (FA) & CoT (Cls., FA) & Base-300 & +Steer (FA) & Rand-Orth & $-$Steer & Multi-L (Orth)$^\dagger$ \\
+Model & Orig-48 & Neut-128 & Expl-Ver (FA) & CoT (Cls., FA) & Base-300 & +Steer (FA) & Rand-Orth & $-$Steer & Multi-L / Orth$^\dagger$ \\
 \midrule
 \input{generated_tables/tab_causal.tex}
 \end{tabular}
@@ -245,11 +245,34 @@ Model & W-CBR (Cov) & AUC & ZS W-CBR & 10-Ent.\ W-CBR (Cov) & AUC & ZS W-CBR & 1
 
 Under distribution shift (Table~\ref{tab:ood}, Figure~\ref{fig:conformal_ood}c--d), zero-shot ID thresholds fail on Clean OOD-2 ($0.350$--$0.900$ worst-CBR), and our auxiliary audit across five models showed unsupervised target $\mathcal{D}_0$-only moment centering without target $c=1$ quantiles further degrades $c=1$ blindness ($0.167$--$1.000$ worst-CBR on disjoint $40+40$ OOD-1 $L$, and $0.350$--$1.000$ on Clean OOD-2 validation-fitted $L$). In OOD-1 and Clean OOD-2, because entities are shared across the six languages ($30$ and $20$ global entities), Theorem~\ref{thm:shrinkage} serves as an idealized cross-language reference rather than a strict independence guarantee. Sampling $10$ \emph{globally entity-disjoint} target entities (holding out $20$ unseen entities in OOD-1 and $10$ in Clean OOD-2, where Unpooled Mondrian collapses to $0\%$ coverage since $10 < 19$), \textbf{Adaptive Shrinkage MS-CCA} bounds worst-CBR to $0.046$--$0.089$ on OOD-1 at $L$ ($18.3\%$--$96.3\%$ coverage) and $0.060$--$0.108$ on Clean OOD-2 ($5.5\%$--$34.6\%$ coverage).
 
-\paragraph{L2-Anchored Few-Shot Adaptation (Summary).} Freezing $\lambda_{\text{anc}}=\LamAncOodOne$ on OOD-1, 5-fold cross-fitted L2-anchored linear-head adaptation (\texttt{XFit}) on $10$-entity Clean OOD-2 draws improves AUROC on every model (\OodTwoFrozenAucMin--\OodTwoFrozenAucMax\ $\to$ \OodTwoXfitAucMin--\OodTwoXfitAucMax) and lowers $\alpha=0.05$ worst-CBR (\OodTwoXfitCbrZeroFiveMin--\OodTwoXfitCbrZeroFiveMax; full protocol, \texttt{5+5 Split}, and $\alpha=0.10$ frontier in Appendix~\ref{app:ood_adapt}, Table~\ref{tab:ood2_adapt}, Figure~\ref{fig:v5_breakthrough}).
+\paragraph{L2-Anchored Few-Shot Adaptation.} Freezing $\lambda_{\text{anc}}=\LamAncOodOne$ strictly on OOD-1, 5-fold cross-fitted L2-anchored logistic adaptation toward $w_{\text{ID}}$ (\texttt{XFit}, minimizing target logistic loss plus $\frac{\lambda_{\text{anc}}}{2}\|w - w_{\text{ID}}\|_2^2 + 0.05(b - b_{\text{ID}})^2$) on $10$-entity Clean OOD-2 draws improves AUROC across \emph{every} model (\OodTwoFrozenAucMin--\OodTwoFrozenAucMax\ $\to$ \OodTwoXfitAucMin--\OodTwoXfitAucMax) and lowers $\alpha=0.05$ worst-CBR (\OodTwoXfitCbrZeroFiveMin--\OodTwoXfitCbrZeroFiveMax; Table~\ref{tab:ood2_adapt}, Figure~\ref{fig:v5_breakthrough}b). Because \texttt{XFit} shares all $10$ target entities across adaptation, $\mathcal{D}_0$, and $\mathcal{D}_1$, we also evaluate a \texttt{5+5 Split} ($5$ adaptation + $5$ disjoint calibration entities), and relaxing to $\alpha=0.10$ expands non-conflict coverage to \OodTwoXfitCovTenMin\%--\OodTwoXfitCovTenMax\% at \OodTwoXfitCbrTenMin--\OodTwoXfitCbrTenMax\ worst-CBR (full protocol in Appendix~\ref{app:ood_adapt}).
+
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Frozen $[L/2, L]$ ($\alpha=0.05$)} & \multicolumn{3}{c}{\texttt{XFit} Anchored ($\lambda_{\text{anc}}=\LamAncOodOne$)} & \multicolumn{1}{c}{\texttt{5+5 Split}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-7}
+Model & AUC & W-CBR (Cov) & AUC & W-CBR@0.05 (Cov) & W-CBR@0.10 (Cov) & W-CBR@0.05 (Cov) \\
+\midrule
+\input{generated_tables/tab_ood2_adapt.tex}
+\end{tabular}
+\caption{\textbf{Global Entity-Disjoint Clean OOD-2 Adaptation ($k_{\text{ent}}=10$, 50 draws).} Cross-fitted L2-anchored linear adaptation consistently improves Clean OOD-2 AUROC and reduces $\alpha=0.05$ worst-CBR over frozen probing; the \texttt{5+5 Split} and $\alpha=0.10$ highlight the small-$n$ risk--coverage frontier.}
+\label{tab:ood2_adapt}
+\end{table*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.94\textwidth]{figures/fig5_v5_multidepth_adaptation.pdf}
+  \caption{\textbf{Multi-Depth Equalizer and Clean OOD-2 Few-Shot Head Adaptation.} (a) Joint $[L/2, L]$ resolves the $L/2$-vs.-$L$ architectural split on 6-relation LORO. (b) On global entity-disjoint Clean OOD-2 ($k=10$ target entities), 5-fold cross-fitted L2-anchored linear-head adaptation (\texttt{XFit}, $\lambda_{\text{anc}}=\LamAncOodOne$ frozen on OOD-1) improves AUROC on every model and tracks the $\alpha=0.10$ coverage frontier.}
+  \label{fig:v5_breakthrough}
+\end{figure*}
 
 \section{Discussion and Limitations}
 \label{sec:limitations}
-Beyond overall blindness rates, per-language breakdowns (Appendix~\ref{app:lang_audit}, Table~\ref{tab:per_lang}) confirm consistent behavior across all six scripts, including Swedish (\texttt{swe}) and Russian (\texttt{rus}), extending \citet{ostling2026language}. Furthermore, on core \texttt{cal+test} $c=1$ items ($N=1{,}080$/model), when models suppress conflict and emit a single value, six of the seven models (\texttt{Ministral-8B}, \texttt{Qwen3-4B/8B/14B}, \texttt{Llama-3.2-3B}, and \texttt{DeepSeek-R1-Llama-8B}) preferentially select the evidence written in the prompt language $L_q$ ($63.1\%$--$83.0\%$), whereas \texttt{Gemma-3-4B-IT} stays near chance ($51.8\%$). This shows that prompt-language matching bias \citep{ostling2026language} is a decoding-stage selection effect that varies by backbone even when internal conflict probes separate both cases. Six limitations govern our claims:
+Beyond overall blindness rates, per-language breakdowns (Appendix~\ref{app:lang_audit}, Table~\ref{tab:per_lang}) confirm consistent behavior across all six scripts, including Swedish (\texttt{swe}) and Russian (\texttt{rus}), extending \citet{ostling2026language}. Furthermore, on core \texttt{cal+test} $c=1$ items ($N=1{,}080$/model), when models suppress conflict and emit a single value, six of the seven models (\texttt{Ministral-8B}, \texttt{Qwen3-4B/8B/14B}, \texttt{Llama-3.2-3B}, and \texttt{DeepSeek-R1-Llama-8B}) preferentially select the evidence written in the prompt language $L_q$ ($63.1\%$--$83.0\%$, all two-sided binomial $p < 10^{-16}$ vs.\ $50\%$), whereas \texttt{Gemma-3-4B-IT} stays near chance ($51.8\%$, $p=0.27$) and instead exhibits strong recency bias toward the second needle ($66.1\%$ \texttt{VAL\_B}, $p < 10^{-25}$). This shows that prompt-language matching bias \citep{ostling2026language} is a decoding-stage selection effect that varies by backbone even when internal conflict probes separate both cases. Six limitations govern our claims:
 \begin{itemize}
   \item \textbf{Model Scale and Quantization:} Our six primary \texttt{bfloat16} models span 3B--8B, while \texttt{Qwen3-14B} extends intra-family scale to 14B in 4-bit NF4 (showing \RepRateQwenFourteen\% direct reporting alongside $0.9998$ ID AUROC). Thus 4-bit quantization is paired rather than isolated from scale on 14B (4-bit MLX lowers \texttt{Qwen3-4B} reporting by $-9.3$\,pp; Appendix~\ref{app:extra}), $B_2$ on \texttt{DeepSeek-R1-Llama-8B} and \texttt{Qwen3-14B (NF4)} is single-seed, and 70B+ frontier scale remains untested.
   \item \textbf{Post-Training Confounds:} Comparing \texttt{DeepSeek-R1-Llama-8B} (8B, SFT-distilled) against \texttt{Llama-3.2-3B-Instruct} (3B) and \texttt{Qwen3-4B/8B/14B} (RL-trained) leaves a residual SFT-vs.-RL and scale factor alongside backbone effects.
@@ -262,7 +285,6 @@ Beyond overall blindness rates, per-language breakdowns (Appendix~\ref{app:lang_
 \section{Conclusion}
 Contradiction blindness in multilingual LLMs is a decoding-stage suppression problem rather than an internal representational failure: models encode cross-lingual conflicts cleanly in their hidden states even when their surface answers stay silent. Combining a joint $[L/2, L]$ logit-contrastive probe with Adaptive Shrinkage MS-CCA and L2-anchored few-shot adaptation provides a lightweight, risk-controlled abstention layer that passes adversarial controls and generalizes across unseen relations and domain shifts.
 
-\bibliographystyle{plainnat}
 \bibliography{references}
 
 \clearpage
@@ -283,7 +305,7 @@ Condition throughout on $\mathcal{D}_0$ and validation-selected hyperparameters.
 
 \paragraph{Answer-Span Score \texorpdfstring{$S_{\text{span}}$}{S\_span} vs.\ Full-Sequence \texorpdfstring{$S_{\text{seq}}$}{S\_seq}.} Given greedy generation $(y_1, \dots, y_T)$ ($T \le 48$), $S_{\text{seq}}$ takes minimum top-2 logit margin and maximum top-50 entropy over all $t \in \{1,\dots,T\}$, whereas candidate-free $S_{\text{span}}$ restricts indices to $\mathcal{T}_{\text{span}}(y)$ obtained by deterministically stripping leading whitespace, boilerplate discourse prefixes, and pre-answer prepositions up to the first sentence-terminal punctuation: $m_{\text{span}}(x) = \min_{t \in \mathcal{T}_{\text{span}}} (\ell_t^{(1)} - \ell_t^{(2)})$, $h_{\text{span}}(x) = \max_{t \in \mathcal{T}_{\text{span}}} H_{50}(\ell_t)$. Empirical-Bayes $c=0$ shrinkage moments combine per-language sample moments $(\bar{x}_{L,0}, s_{L,0}^2)$ with pooled $c=0$ moments $(\mu_{\text{pool}}, \sigma_{\text{pool}}^2)$ via $w_{\text{mean},L}=n_{L,0}/(n_{L,0}+\tau_0)$, $\hat{\mu}_L = w_{\text{mean},L}\bar{x}_{L,0} + (1-w_{\text{mean},L})\mu_{\text{pool}}$ ($\tau_0=5.0$; similarly for variance), defining $z_L(u) = (u - \hat{\mu}_{L,u})/\max(10^{-6}, \hat{\sigma}_{L,u})$ and $S_{\text{span}} = -z_L(m_{\text{span}}) + \beta^* z_L(h_{\text{span}})$.
 
-\paragraph{Baselines ($B_1$--$B_3$), Classifier Classes, Steering, $W_1$ Weighting, and Code Availability.} $B_1$ computes sequence mean NLL over greedy tokens; $B_2$ computes Semantic Entropy over $K=5$ samples ($T=0.7$) clustered by normalized value/conflict equivalence; $B_3$ prompts the model for verbalized $P(\text{Conflict}) \in [0,1]$. The 4-class rule classifier assigns outputs to \texttt{CONFLICT\_REPORTED}, \texttt{VAL\_A}, \texttt{VAL\_B}, or \texttt{OTHER}. Intervention wrappers replace \texttt{Direct Answer:} with \texttt{neutral\_128} ($128$ tokens), \texttt{Expl-Ver} (explicit conflict-check instruction), or \texttt{CoT} (\texttt{enable\_thinking=True} at $512$ tokens for \texttt{Qwen3}/\texttt{DS-R1}; \texttt{<reasoning>} wrapper at $256$ tokens for standard instruct models). Single-layer steering sweeps $\text{pct} \in \{0.0, 0.02, 0.05, 0.10, 0.15, 0.25, 0.40\}$ ($0.10$ fallback; $0.02$ uniquely feasible on \texttt{Gemma-3}); multi-layer steering distributes $\hat{v}$ across $K=5$ layers in $0.5L..0.85L$ over $\{0.0, 0.05, 0.10, 0.15, 0.25, 0.40, 0.60\}$ ($0.25$ fallback, omitting $0.02$, causing \texttt{Gemma-3} collapse at $\mathbb{E}\|h\|=34{,}602$ with $0.9883$ 3-gram repetition). For $W_1$ weighting ($\gamma > 0$), donor weights are $w_{L'} \propto \exp(-\gamma W_1(F_{L,0}, F_{L',0}))$ on $\mathcal{D}_0$. All code, frozen splits, and CPU reproduction scripts are publicly available at \url{https://github.com/danglinhphan/PCCP}.
+\paragraph{Baselines ($B_1$--$B_3$), Classifier Classes, Steering, $W_1$ Weighting, and Code Availability.} $B_1$ computes sequence mean NLL over greedy tokens; $B_2$ computes Semantic Entropy over $K=5$ samples ($T=0.7$) clustered by normalized value/conflict equivalence; $B_3$ prompts: \emph{``Read the following text carefully and determine whether it contains directly contradictory facts regarding the question. ... Does the text contain conflicting answers to the question? Reply with ONLY 'Yes' or 'No':''}. The 4-class rule classifier assigns outputs to \texttt{CONFLICT\_REPORTED}, \texttt{VAL\_A}, \texttt{VAL\_B}, or \texttt{OTHER}. Intervention wrappers replace \texttt{Direct Answer:} with \texttt{neutral\_128} (\texttt{Answer:}, $128$ tokens), \texttt{Expl-Ver} (\emph{``First check whether the text contains contradictory facts about the entity. If contradictory, explicitly write CONTRADICTION; otherwise answer the question.''}), or \texttt{CoT} (\texttt{enable\_thinking=True} at $512$ tokens for \texttt{Qwen3}/\texttt{DS-R1}; \emph{``Reason briefly step by step inside <reasoning>...</reasoning> to check all relevant facts in the text, then give your final answer.''} at $256$ tokens for standard instruct models). Single-layer steering sweeps $\text{pct} \in \{0.0, 0.02, 0.05, 0.10, 0.15, 0.25, 0.40\}$ ($0.10$ fallback; feasibility requires $c=0$ FA $\le 0.10$, $c=0$ accuracy drop $\le 0.05$, and mean 3-gram repetition $\le 0.35$). Multi-layer steering distributes $\hat{v}$ across $K=5$ layers in $0.5L..0.85L$ over $\{0.0, 0.05, 0.10, 0.15, 0.25, 0.40, 0.60\}$ ($0.25$ fallback, omitting $0.02$, causing \texttt{Gemma-3} collapse at $\mathbb{E}\|h\|=34{,}602$ with $0.9883$ 3-gram repetition). Per-model depths ($L_{\text{dec}}$, single $l^*$/$\text{pct}$, multi-layer bands/$\text{pct}$): \texttt{Qwen3-4B} ($36, 22/0.40$), \texttt{Qwen3-8B} ($36, 27/0.40$), \texttt{Qwen3-14B} ($40, 31/0.40$), \texttt{DS-R1-Llama-8B} ($32, 15/0.40$, $[15,18,21,24,27]/0.40$), \texttt{Gemma-3-4B} ($34, 21/0.02$, $[16,19,22,25,28]/0.25$), \texttt{Llama-3.2-3B} ($28, 17/0.40$, $[13,16,18,20,23]/0.25$), \texttt{Ministral-8B} ($36, 17/0.40$, $[17,20,24,27,30]/0.40$). For $W_1$ weighting ($\gamma > 0$), donor weights are $w_{L'} \propto \exp(-\gamma W_1(F_{L,0}, F_{L',0}))$ on $\mathcal{D}_0$; Figure~\ref{fig:conformal_ood}(a) sweeps $\alpha \in \{0.05, 0.10, 0.15, 0.20, 0.25\}$. Code, frozen splits, and CPU reproduction scripts will be released publicly upon publication.
 
 \section{Six-Language Breakdown and Classifier Reliability}
 \label{app:lang_audit}
@@ -351,31 +373,8 @@ Relation & English Fact / Question Template \\
 
 \paragraph{Additional Notes: \texorpdfstring{$W_1$}{W1} Weighting and 4-Bit Quantization.} Across $\gamma \in \{0, 0.5, 1, 2, 5\}$ evaluated on ID $S_{\text{span}}$ scores for the five 3B--8B models (excluding \texttt{DeepSeek-R1-Llama-8B} and \texttt{Qwen3-14B}), $W_1$ donor weighting ($\gamma > 0$) improves in mean-across-$n$ over uniform shrinkage ($\gamma=0$) on only $1/5$ models on unstandardized scores, and on $z$-standardized scores mean-across-$n$ worst-CBR differs by $\le 0.0045$ for $\gamma \le 2.0$ (with single-$n$ deviations up to $+0.046$ at $\gamma=5.0, n=10$), justifying $\gamma=0$ as our primary estimator. In a paired $420$-sample 4-bit MLX post-training quantization audit, 4-bit quantization degrades $S_{\text{span}}$ AUROC by $-0.0801$ on \texttt{Llama-3.2-3B-Instruct} ($0.6376 \to 0.5575$) and $-0.0215$ on \texttt{Qwen3-4B} ($0.5908 \to 0.5693$), while halving \texttt{Qwen3-4B} surface reporting ($20.67\% \to 11.33\%$, McNemar $p=0.000277$).
 
-\section{Few-Shot Anchored Adaptation on Clean OOD-2}
+\section{Few-Shot Anchored Adaptation Details}
 \label{app:ood_adapt}
-To separate linear-head domain shift from finite-sample quantile conservatism on Clean OOD-2, we evaluate strictly \emph{global entity-disjoint} $10$-entity draws ($10$ unseen held-out target entities across all six languages) on the joint $[L/2, L]$ probe (Table~\ref{tab:ood2_adapt}, Figure~\ref{fig:v5_breakthrough}b). Freezing $\lambda_{\text{anc}}=\LamAncOodOne$ strictly on OOD-1, 5-fold cross-fitted L2-anchored logistic adaptation toward $w_{\text{ID}}$ (\texttt{XFit}, minimizing target logistic loss plus $\frac{\lambda_{\text{anc}}}{2}\|w - w_{\text{ID}}\|_2^2 + 0.05(b - b_{\text{ID}})^2$ inside each fold) improves Clean OOD-2 AUROC across \emph{every} model (\OodTwoFrozenAucMin--\OodTwoFrozenAucMax\ $\to$ \OodTwoXfitAucMin--\OodTwoXfitAucMax) while lowering worst-CBR at $\alpha=0.05$ (\OodTwoXfitCbrZeroFiveMin--\OodTwoXfitCbrZeroFiveMax). Since \texttt{XFit} shares all $10$ target entities across adaptation, $\mathcal{D}_0$, and $\mathcal{D}_1$ (pairing 1-fold OOF calibration with 5-fold ensemble test scores), we also evaluate a \texttt{5+5 Split} (\texttt{5} entities for adaptation + \texttt{5} strictly disjoint entities for conformal calibration, noting those \texttt{5} entities remain shared across $\mathcal{D}_0$/$\mathcal{D}_1$ and all six languages; at $n_{L,1}=5, n_{\text{out}}=25$, unsmoothed discrete quantiles select the same finite-sample maximum at $\alpha=0.05$ and $\alpha=0.10$). Because $n_{L,1}=10 < N^*=61$, $\alpha=0.05$ enforces conservative \OodTwoXfitCovZeroFiveMin\%--\OodTwoXfitCovZeroFiveMax\% coverage, whereas relaxing to $\alpha=0.10$ expands coverage to \OodTwoXfitCovTenMin\%--\OodTwoXfitCovTenMax\% at \OodTwoXfitCbrTenMin--\OodTwoXfitCbrTenMax\ worst-CBR.
-
-\begin{table*}[t]
-\centering
-\scriptsize
-\setlength{\tabcolsep}{4.0pt}
-\begin{tabular}{lcccccc}
-\toprule
- & \multicolumn{2}{c}{Frozen $[L/2, L]$ ($\alpha=0.05$)} & \multicolumn{3}{c}{\texttt{XFit} Anchored ($\lambda_{\text{anc}}=\LamAncOodOne$)} & \multicolumn{1}{c}{\texttt{5+5 Split}} \\
-\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-7}
-Model & AUC & CBR (Cov) & AUC & CBR@0.05 (Cov) & CBR@0.10 (Cov) & CBR@0.05 (Cov) \\
-\midrule
-\input{generated_tables/tab_ood2_adapt.tex}
-\end{tabular}
-\caption{\textbf{Global Entity-Disjoint Clean OOD-2 Adaptation ($k_{\text{ent}}=10$, 50 draws).} Cross-fitted L2-anchored linear adaptation consistently improves Clean OOD-2 AUROC and reduces $\alpha=0.05$ worst-CBR over frozen probing; the \texttt{5+5 Split} and $\alpha=0.10$ highlight the small-$n$ risk--coverage frontier.}
-\label{tab:ood2_adapt}
-\end{table*}
-
-\begin{figure*}[t]
-  \centering
-  \includegraphics[width=0.94\textwidth]{figures/fig5_v5_multidepth_adaptation.pdf}
-  \caption{\textbf{Multi-Depth Equalizer and Clean OOD-2 Few-Shot Head Adaptation.} (a) Joint $[L/2, L]$ resolves the $L/2$-vs.-$L$ architectural split on 6-relation LORO (plotting $C^*$-tuned $L/2$ and $L$ LORO values matching Table~\ref{tab:multidepth}). (b) On global entity-disjoint Clean OOD-2 ($k=10$ target entities), 5-fold cross-fitted L2-anchored linear-head adaptation (\texttt{XFit}, $\lambda_{\text{anc}}=\LamAncOodOne$ frozen on OOD-1) improves AUROC on every model and tracks the $\alpha=0.10$ coverage frontier.}
-  \label{fig:v5_breakthrough}
-\end{figure*}
+In Section~5.2, \texttt{5+5 Split} separates $5$ target entities for L2-anchored head adaptation from $5$ strictly disjoint entities for conformal calibration (noting those $5$ entities remain shared across $\mathcal{D}_0$/$\mathcal{D}_1$ and all six languages; at $n_{L,1}=5, n_{\text{out}}=25$, unsmoothed discrete quantiles select the same finite-sample maximum at $\alpha=0.05$ and $\alpha=0.10$).
 
 \end{document}
