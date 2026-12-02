@@ -133,10 +133,12 @@ def main() -> None:
     ax.text(11.06, 0.34, "$\\mathrm{CBR}_L \\leq \\alpha$ (Thm. 1)", ha="center", va="center", fontsize=7.4, color=TEXT_MUTED)
 
     out_pdf = Path("paper_v4/figures/fig0_overview.pdf")
+    out_png = Path("paper_v4/figures/fig0_overview.png")
     out_pdf.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_pdf, bbox_inches="tight", pad_inches=0.04)
+    fig.savefig(out_png, bbox_inches="tight", pad_inches=0.04, dpi=240)
     plt.close(fig)
-    print(f"Saved -> {out_pdf}")
+    print(f"Saved -> {out_pdf} and {out_png}")
 
 
 if __name__ == "__main__":

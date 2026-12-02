@@ -1,46 +1,77 @@
 # PCCP: Cross-Lingual Conflict Representations, Decoding-Stage Suppression, and Language-Conditional Conformal Abstention
 
-Official codebase, zero-leakage multilingual datasets, verified V2–V5 experimental artifacts, and compiled Q1 manuscript ([`paper_v4/main.pdf`](paper_v4/main.pdf)) for **Parity-Controlled Conformal Conflict Abstention (PCCP)**.
+Official codebase, zero-leakage multilingual datasets, verified experimental artifacts, and 8-page ACL-formatted working preprint ([`paper_v4/main.pdf`](paper_v4/main.pdf)) for **Parity-Controlled Conformal Conflict Abstention (PCCP)**.
 
-## Key Components (V5 Release)
+![PCCP Overview Pipeline](paper_v4/figures/fig0_overview.png)
 
-- **Models Evaluated (7 Open-Weight Models across 5 Architecture/Reasoning Regimes, 3B–14B):**
-  - **BF16 (3B–8B):** `Qwen/Qwen3-4B`, `Qwen/Qwen3-8B`, `deepseek-ai/DeepSeek-R1-Distill-Llama-8B`, `unsloth/gemma-3-4b-it`, `unsloth/Llama-3.2-3B-Instruct`, `mistralai/Ministral-8B-Instruct-2410`
-  - **4-bit NF4 Intra-Family Scale Check (compute BF16):** `Qwen/Qwen3-14B`
-- **Languages (6):** `eng_Latn`, `swe_Latn`, `deu_Latn`, `rus_Cyrl`, `tur_Latn`, `cmn_Hans`.
-- **Zero-Leakage Datasets (`data/processed/v3/`):**
-  - Core ID (`N=2,280` per tokenizer + factorial `fac` + `long_ctx` + `wrapper_ablation`) from FLORES+ `devtest`.
-  - `OOD-1` (`N=360`): Multilingual Wikinews (CC-BY 2.5/4.0).
-  - `Clean OOD-2` (`N=240`): Real-entity historical facts from FLORES+ `dev [0,350)` (0% `devtest` overlap).
-  - `Control A` (`non_conflict_distinct`, `N=300` eval + `N=120` contrastive train): Compatible distinct-value relations (`FLORES+ dev [350,750)`).
-  - `Control B` (`paraphrase_consistent` vs. `true_conflict`, `N=300`, `FLORES+ dev [750,997)`).
-- **V4/V5 Analysis, Adaptation & Verification (`scripts/` & `outputs/v4/`, `outputs/v5/`):**
-  - `scripts/run_v5_qwen14b_colab.py` & `scripts/run_v4_colab_suite.py`: $B_3$ `P(Conflict)` stress tests, single/multi-layer steering (`0.5L..0.85L`) with matched random orthogonal controls (`ML-Orth`), DeepSeek-R1-Llama-8B (BF16), and Qwen3-14B (NF4).
-  - `scripts/analyze_v4_all.py`: Matched logit-space Raw vs. Contrastive $B_4$ (`OOF-80` + strict `(A1)` `valfit 40+40`), 6-relation LORO, $B_3$ stress tests, Few-Shot Adaptive Shrinkage MS-CCA, 6-language breakdowns, and `<think>` closed-trace dual-value audits.
-  - `scripts/analyze_v5_breakthrough.py`: Joint Multi-Depth `[L/2, L]` Contrastive Probe (resolving the $L/2$-vs.-$L$ architectural asymmetry across all 7 models) and Global Entity-Disjoint Clean OOD-2 Few-Shot L2-Anchored Head Adaptation (`XFit` + `5+5 Split`, $\lambda_{\text{anc}}=100$ frozen on OOD-1).
-  - `src/pccp/toolkit.py`: Core NumPy/SciPy implementation of `MultiDepthContrastiveProbe` (joint `[L/2, L]` standardized logit-space L2 probe) and `AdaptiveShrinkageConformal` (finite-sample language-conditional abstention).
-  - `scripts/build_v4_paper_metrics.py`, `scripts/verify_v4_latex_numbers.py`, `scripts/plot_v4_figures.py`: Canonical JSON consolidation (`v4` & `v5` parity), 219 auto-generated LaTeX macros, 9 data tables, 5 STIX TrueType vector figures, and `tests/test_v4_v5_pipeline.py`.
+## Headline Results (Unconfounded, Zero `Ctrl*_` Data)
+
+Evaluated across **7 open-weight models (3B–14B)**, **6 languages** (`eng`, `swe`, `deu`, `rus`, `tur`, `cmn`), and **6 localized relations** under $\le 5$-token context parity and $0\%$ entity overlap:
+
+| Model | Surface $c=1$ | $L_q$ Match (`VAL_B`) | Raw $B_4$ ID CV | Raw `[L/2, L]` LORO | Raw `[L/2, L]` Clean OOD-2 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `Qwen3-4B` | 22.22% | 81.3% (64.2%) | 0.9930 | 0.9657 | 0.8163 |
+| `Qwen3-8B` | 1.85% | 79.2% (55.8%) | 0.9941 | 0.9774 | 0.8355 |
+| `Qwen3-14B (NF4)` | 26.94% | 66.3% (70.0%) | 0.9998 | 0.9977 | 0.9260 |
+| `DS-R1-Llama-8B` | 0.93% | 63.1% (70.3%) | 0.9340 | 0.9499 | 0.7862 |
+| `Gemma-3-4B-IT` | 2.22% | 51.8% (66.1%) | 0.9911 | 0.9615 | 0.7331 |
+| `Llama-3.2-3B-Inst.` | 5.37% | 78.2% (56.8%) | 0.9839 | 0.9137 | 0.7718 |
+| `Ministral-8B-Inst.` | 0.00% | 83.0% (53.0%) | 0.9867 | 0.9799 | 0.8369 |
+
+## Installation (Linux & macOS)
+
+```bash
+git clone https://github.com/danglinhphan/PCCP.git
+cd PCCP
+pip install -e .                 # Core toolkit (NumPy/SciPy, Linux & macOS)
+pip install -e ".[plot,dev]"     # Optional: matplotlib figure scripts + pytest
+pip install -e ".[macos]"        # Optional: Apple Silicon MLX backend
+```
+
+## Toolkit Quickstart (`src/pccp/toolkit.py`)
+
+```python
+from pccp.toolkit import MultiDepthContrastiveProbe, AdaptiveShrinkageConformal
+
+# 1. Fit joint [L/2, L] logit-space probe on prefill hidden states
+probe = MultiDepthContrastiveProbe(C=1.0).fit(h_mid_train, h_last_train, y_train)
+scores_cal = probe.decision_function(h_mid_cal, h_last_cal)
+
+# 2. Calibrate per-language finite-sample conformal abstention thresholds
+conformal = AdaptiveShrinkageConformal(alpha=0.05).fit(scores_by_lang)
+abstain = conformal.should_abstain(score=probe.decision_function(h_mid_q, h_last_q)[0], lang="swe_Latn")
+```
 
 ## Reproducibility & Verification
 
 ### Offline Verification on a Fresh Clone
 ```bash
 # Run offline unit, V3 zero-overlap integrity, and V4/V5 pipeline tests (37 passed)
-.venv/bin/pytest -q
+pytest -q
 
 # Recompute evidence-pair asymmetry, consolidate canonical metrics, verify macros/tables, and plot figures
-.venv/bin/python scripts/analyze_evidence_pairs.py
-.venv/bin/python scripts/build_v4_paper_metrics.py
-.venv/bin/python scripts/verify_v4_latex_numbers.py
+python scripts/analyze_evidence_pairs.py
+python scripts/build_v4_paper_metrics.py
+python scripts/verify_v4_latex_numbers.py
 uv run --with matplotlib python scripts/plot_v4_figures.py
+uv run --with matplotlib python scripts/plot_overview_figure.py
 ```
 
 ### Full Hidden-State Recomputation (Requires Gitignored Core Artifacts)
-`scripts/analyze_v4_all.py` and `scripts/analyze_v5_breakthrough.py` additionally require the gitignored core prompt files (`data/processed/pccp_v2_*.jsonl.gz`) and BF16 hidden-state archives (`outputs/v2_colab_*_bf16_hidden_core.npz`):
+`scripts/analyze_v4_all.py`, `scripts/analyze_v5_breakthrough.py`, and `scripts/analyze_raw_clean_cpu.py` additionally require the gitignored core prompt files (`data/processed/pccp_v2_*.jsonl.gz`) and BF16 hidden-state archives (`outputs/v2_colab_*_bf16_hidden_core.npz`):
 ```bash
-.venv/bin/python scripts/analyze_v4_all.py --out-dir outputs/v4
-.venv/bin/python scripts/analyze_v5_breakthrough.py
+python scripts/analyze_v4_all.py --out-dir outputs/v4
+python scripts/analyze_v5_breakthrough.py
+python scripts/analyze_raw_clean_cpu.py
 ```
 
+## Repository Layout
+
+- `src/pccp/` — `toolkit.py` (`MultiDepthContrastiveProbe`, `AdaptiveShrinkageConformal`), `conformal.py` (Proposition 1 / Theorem 1), `stats.py`, `parity_builder.py`, `prepare.py`
+- `data/processed/v3/` — Zero-overlap `OOD-1`, `Clean OOD-2`, `Control A/B`, and `steering` splits
+- `scripts/` — CPU analysis (`analyze_raw_clean_cpu.py`, `analyze_evidence_pairs.py`, `verify_v4_latex_numbers.py`), figure generation (`plot_overview_figure.py`, `plot_v4_figures.py`), and Colab GPU runners
+- `paper_v4/` — 8-page ACL Main working preprint (`main.tex`, `main.pdf`, `figures/`, `generated_tables/`)
+- `tests/` — 37 unit, zero-overlap integrity, and LaTeX consistency tests
+
 ## Known Audit Note (Control A/B Entity-Prefix Confound)
-An independent audit identified that `v3_control_a_*` and `v3_control_b_*` contain literal `CtrlAT_`, `CtrlAE_`, and `CtrlB_` entity prefixes in the prompt text (`scripts/build_v3_datasets.py`), which confounds `Contrastive B4` Control A false-positive claims (pending unprefixed GPU prefill re-extraction). All `Raw B4` evaluations, `Raw LORO` architectural depth asymmetry, causal interventions (`<think>` and steering), prompt-language selection asymmetry, and conformal shrinkage theory (Proposition 1 / Theorem 1) are unaffected.
+An independent audit identified that `v3_control_a_*` and `v3_control_b_*` contain literal `CtrlAT_`, `CtrlAE_`, and `CtrlB_` entity prefixes in the prompt text (`scripts/build_v3_datasets.py`), which confounds `Contrastive B4` Control A false-positive claims (causing `-1.76` to `-4.77σ` logit collapse on `CtrlB c=1`, pending unprefixed GPU prefill re-extraction). All `Raw B4` evaluations, `Raw [L/2, L]` LORO & Clean OOD-2 results, causal interventions (`<think>` and steering), prompt-language selection asymmetry, and conformal shrinkage theory (Proposition 1 / Theorem 1) are unaffected.
