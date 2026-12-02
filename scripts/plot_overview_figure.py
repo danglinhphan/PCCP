@@ -118,7 +118,8 @@ def main() -> None:
     ax.add_patch(diamond)
     ax.text(cx, cy + 0.03, "Adaptive\nShrinkage\nThreshold $\\hat{\\tau}_L$", ha="center", va="center", fontsize=8.0, fontweight="bold", color=TEXT_DARK, zorder=4)
 
-    _arrow(ax, 7.76, 1.16, cx - dx - 0.03, cy, color=BLUE, lw=1.9, rad=0.12)
+    _arrow(ax, 7.76, 2.68, cx - dx - 0.03, cy + 0.05, color=GRAY_BAR, lw=1.7, rad=-0.12)
+    _arrow(ax, 7.76, 1.16, cx - dx - 0.03, cy - 0.05, color=BLUE, lw=1.9, rad=0.12)
 
     _box(ax, 10.45, 2.28, 1.22, 0.80, fc=GRAY_BOX, ec=BORDER, lw=1.0, pad=0.05)
     ax.text(11.06, 2.68, "Emit Single\nAnswer", ha="center", va="center", fontsize=8.8, fontweight="bold", color=TEXT_DARK)
