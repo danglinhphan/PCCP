@@ -370,6 +370,23 @@ def main() -> None:
         ])
 
     Path("paper_v4/generated_macros.tex").write_text("\n".join(macros) + "\n", encoding="utf-8")
+
+    # Table (Clean CPU): Unconfounded Raw B4 LORO, [L/2, L] OOD-2, Decoding L_q Bias, & Ctrl*_ Diagnostic
+    raw_clean_p = Path("outputs/v5/raw_clean_cpu_summary.json")
+    if raw_clean_p.exists():
+        rc_models = json.loads(raw_clean_p.read_text(encoding="utf-8")).get("models", {})
+        t_rc = []
+        for s, lbl, _ in avail:
+            if s not in rc_models:
+                continue
+            rm = rc_models[s]
+            ca = rm["ctrl_audit"]
+            t_rc.append(
+                f"{lbl} & {rm['lq_match_pct']:.1f}\\% ({rm['val_b_pct']:.1f}\\%) & "
+                f"{rm['raw_loro_L2']:.4f} & {rm['raw_loro_L']:.4f} & {rm['raw_loro_multi']:.4f} & "
+                f"{rm['raw_multi_ood2_auc']:.4f} & {ca['ctrlb_c1_delta_z']:+.2f}$\\sigma$ ({ca['ctrlb_c1_cbr_raw_pct']:.1f}\\% $\\to$ {ca['ctrlb_c1_cbr_con_pct']:.1f}\\%) \\\\"
+            )
+        (tdir / "tab_raw_clean.tex").write_text("\n".join(t_rc) + "\n\\bottomrule\n", encoding="utf-8")
     for tf in sorted(tdir.glob("*.tex")):
         content = tf.read_text()
         assert "nan" not in content.lower() and "inf" not in content.lower(), f"Invalid value in {tf}"
