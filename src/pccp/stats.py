@@ -2,7 +2,7 @@
 import argparse
 import json
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 import numpy as np
 from scipy.optimize import minimize
 from scipy.stats import wilcoxon
@@ -49,18 +49,53 @@ def holm_bonferroni(p_values: List[float]) -> List[float]:
     return adjusted
 
 
+def _sigmoid_fp64(z: np.ndarray) -> np.ndarray:
+    """Overflow-safe elementwise logistic sigmoid in float64."""
+    out = np.empty_like(z, dtype=np.float64)
+    pos = z >= 0.0
+    out[pos] = 1.0 / (1.0 + np.exp(-z[pos]))
+    ez = np.exp(z[~pos])
+    out[~pos] = ez / (1.0 + ez)
+    return out
+
+
 def fit_ridge_logistic_probe(
-    X_train: np.ndarray, y_train: np.ndarray, c_reg: float = 1.0
-) -> Dict[str, object]:
+    X_train: np.ndarray,
+    y_train: np.ndarray,
+    c_reg: float = 1.0,
+    sample_weight: Optional[np.ndarray] = None,
+    max_iter: int = 250,
+) -> Dict[str, Any]:
     """Fit L2-regularized logistic regression on CPU float64 using train-only standardization."""
     X = np.asarray(X_train, dtype=np.float64)
-    y = np.asarray(y_train, dtype=np.int64)
+    if X.ndim != 2 or X.shape[0] == 0 or X.shape[1] == 0:
+        raise ValueError(f"X_train must be a non-empty 2D array, got shape {X.shape}.")
+    y_arr = np.asarray(y_train)
+    if y_arr.ndim != 1 or y_arr.shape[0] != X.shape[0]:
+        raise ValueError(
+            f"Expected 1D y_train of length {X.shape[0]}, got shape {y_arr.shape}."
+        )
+    y = np.asarray(y_arr, dtype=np.int64)
+
+    if sample_weight is not None:
+        sw = np.asarray(sample_weight, dtype=np.float64)
+        if sw.ndim != 1 or sw.shape[0] != len(y):
+            raise ValueError(
+                f"Expected 1D sample_weight of length {len(y)}, got shape {sw.shape}."
+            )
+        if not np.all(np.isfinite(sw)) or np.any(sw < 0.0):
+            raise ValueError("sample_weight must be finite and non-negative.")
+    else:
+        sw = np.ones(len(y), dtype=np.float64)
+
     mean = np.mean(X, axis=0)
     std = np.maximum(1e-6, np.std(X, axis=0))
     Xs = (X - mean) / std
     uniq = np.unique(y)
     if len(uniq) < 2:
-        return {"trivial": True, "prob": float(np.mean(y)), "mean": mean, "std": std}
+        sw_sum = float(np.sum(sw))
+        prob = float(np.sum(sw * y) / sw_sum) if sw_sum > 0.0 else float(np.mean(y))
+        return {"trivial": True, "prob": prob, "mean": mean, "std": std}
 
     y_pm = np.where(y == 1, 1.0, -1.0)
     d = Xs.shape[1]
@@ -71,10 +106,10 @@ def fit_ridge_logistic_probe(
         b = params[d]
         z = Xs @ w + b
         yz = y_pm * z
-        loss = float(np.sum(np.logaddexp(0.0, -yz)) + 0.5 * inv_c * np.dot(w, w))
+        loss = float(np.sum(sw * np.logaddexp(0.0, -yz)) + 0.5 * inv_c * np.dot(w, w))
         # sig(-yz) = 1 / (1 + exp(yz))
-        sig_neg = np.where(yz >= 0.0, np.exp(-yz) / (1.0 + np.exp(-yz)), 1.0 / (1.0 + np.exp(yz)))
-        coeff = -y_pm * sig_neg
+        sig_neg = _sigmoid_fp64(-yz)
+        coeff = -sw * y_pm * sig_neg
         grad_w = Xs.T @ coeff + inv_c * w
         grad_b = float(np.sum(coeff))
         grad = np.empty(d + 1, dtype=np.float64)
@@ -83,7 +118,13 @@ def fit_ridge_logistic_probe(
         return loss, grad
 
     x0 = np.zeros(d + 1, dtype=np.float64)
-    res = minimize(_loss_and_grad, x0, jac=True, method="L-BFGS-B", options={"maxiter": 250, "ftol": 1e-9})
+    res = minimize(
+        _loss_and_grad,
+        x0,
+        jac=True,
+        method="L-BFGS-B",
+        options={"maxiter": int(max_iter), "ftol": 1e-9},
+    )
     return {
         "trivial": False,
         "w": res.x[:d].copy(),
@@ -93,14 +134,28 @@ def fit_ridge_logistic_probe(
     }
 
 
-def predict_ridge_logistic_probe(probe: Dict[str, object], X_test: np.ndarray) -> np.ndarray:
+def predict_ridge_logits(probe: Dict[str, Any], X_test: np.ndarray) -> np.ndarray:
+    """Linear pre-sigmoid log-odds z = ((X - mu) / sigma) @ w + b."""
+    if not isinstance(probe, dict) and isinstance(X_test, dict):
+        probe, X_test = X_test, probe
+    X = np.asarray(X_test, dtype=np.float64)
+    if X.ndim != 2:
+        raise ValueError(f"X_test must be a 2D array, got shape {X.shape}.")
+    if probe.get("trivial"):
+        p = float(np.clip(float(probe["prob"]), 1e-6, 1.0 - 1e-6))
+        return np.full(len(X), float(np.log(p / (1.0 - p))), dtype=np.float64)
+    Xs = (X - probe["mean"]) / probe["std"]
+    return Xs @ probe["w"] + float(probe["b"])
+
+
+def predict_ridge_logistic_probe(probe: Dict[str, Any], X_test: np.ndarray) -> np.ndarray:
     """Predict conflict probabilities using train-fitted scaler & weights (zero test leakage)."""
     X = np.asarray(X_test, dtype=np.float64)
+    if X.ndim != 2:
+        raise ValueError(f"X_test must be a 2D array, got shape {X.shape}.")
     if probe.get("trivial"):
         return np.full(len(X), float(probe["prob"]), dtype=np.float64)
-    Xs = (X - probe["mean"]) / probe["std"]
-    z = Xs @ probe["w"] + float(probe["b"])
-    return np.where(z >= 0.0, 1.0 / (1.0 + np.exp(-z)), np.exp(z) / (1.0 + np.exp(z)))
+    return _sigmoid_fp64(predict_ridge_logits(probe, X))
 
 
 def evaluate_linear_probes_b4(

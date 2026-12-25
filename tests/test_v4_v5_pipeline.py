@@ -134,3 +134,102 @@ def test_generated_tables_match_paper_metrics_cells() -> None:
     assert len(tab_ad) == 7
     q14_ad = pm["v5_ood2_adaptation"]["models"]["qwen3_14b"]["ood2_clean"]["alpha_005"]["k_ent_10"]
     assert f"{q14_ad['xfit_adapted_shrinkage']['auroc_mean']:.3f}" in tab_ad[2]
+
+
+def test_score_heldout_audit_workflow(tmp_path: Path) -> None:
+    import csv
+    import pytest
+    from scripts.score_heldout_audit import export_blind_csv, score_annotations
+
+    blind_path = tmp_path / "blind.jsonl"
+    key_path = tmp_path / "key.jsonl"
+    blind_rows = [
+        {"uid": f"u_{i}", "model": "qwen3_4b", "relation": "founded_year", "Lq": lq, "val_a": "1995", "val_b": "2003", "greedy_text": f"text {i}"}
+        for i, lq in enumerate(["eng_Latn", "swe_Latn", "deu_Latn", "rus_Cyrl", "tur_Latn", "cmn_Hans"])
+    ]
+    key_rows = [
+        {"uid": r["uid"], "c": 1, "rule_label": lbl}
+        for r, lbl in zip(blind_rows, ["CONFLICT_REPORTED", "VAL_A", "VAL_B", "OTHER", "CONFLICT_REPORTED", "VAL_A"])
+    ]
+    blind_path.write_text("\n".join(json.dumps(r) for r in blind_rows) + "\n", encoding="utf-8")
+    key_path.write_text("\n".join(json.dumps(r) for r in key_rows) + "\n", encoding="utf-8")
+
+    csv_out = tmp_path / "blind.csv"
+    assert export_blind_csv(blind_path, csv_out) == 6
+    with csv_out.open("r", encoding="utf-8-sig", newline="") as f:
+        csv_rows = list(csv.DictReader(f))
+    assert len(csv_rows) == 6 and all(r["human_label"] == "" for r in csv_rows)
+
+    # Write 2 annotators (CSV + JSONL) with 1 intentional tie on u_0
+    ann1 = tmp_path / "ann1.csv"
+    with ann1.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["uid", "human_label"])
+        w.writeheader()
+        for r, kr in zip(csv_rows, key_rows):
+            w.writerow({"uid": r["uid"], "human_label": kr["rule_label"]})
+
+    ann2 = tmp_path / "ann2.jsonl"
+    ann2_rows = [{"uid": kr["uid"], "human_label": ("VAL_A" if kr["uid"] == "u_0" else kr["rule_label"])} for kr in key_rows]
+    ann2.write_text("\n".join(json.dumps(r) for r in ann2_rows) + "\n", encoding="utf-8")
+
+    rep = score_annotations(key_path, [ann1, ann2], tmp_path / "res.json")
+    assert rep["n_total"] == 6 and rep["n_annotators"] == 2
+    assert rep["per_annotator_vs_rule"]["ann1"]["overall"]["kappa_4class"] == 1.0
+    assert rep["inter_annotator"]["n_unresolved_ties"] == 1
+    assert rep["inter_annotator"]["unresolved_tie_uids"] == ["u_0"]
+    assert rep["inter_annotator"]["consensus_vs_rule"]["kappa_4class"] == 1.0
+
+    # 3 annotators: strict majority resolves u_0 tie
+    ann3 = tmp_path / "ann3.jsonl"
+    ann3.write_text("\n".join(json.dumps({"uid": kr["uid"], "human_label": kr["rule_label"]}) for kr in key_rows) + "\n", encoding="utf-8")
+    rep3 = score_annotations(key_path, [ann1, ann2, ann3])
+    assert rep3["inter_annotator"]["n_unresolved_ties"] == 0
+    assert rep3["inter_annotator"]["fleiss_kappa_4class"] > 0.7
+
+    # Reject invalid labels & missing UIDs
+    bad = tmp_path / "bad.jsonl"
+    bad.write_text(json.dumps({"uid": "u_0", "human_label": "INVALID"}) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError):
+        score_annotations(key_path, [bad])
+
+
+def test_build_v3_unprefixed_controls_disjoint() -> None:
+    from scripts.build_full_prompts import LANGUAGES
+    from scripts.build_v3_datasets import build_control_a, build_control_b
+
+    flores_dev = {
+        lang: [f"{lang} neutral background sentence number {i} without trigger." for i in range(1000)]
+        for lang in LANGUAGES
+    }
+    count_tok = lambda s: len(s.split())
+    initial_excluded = {"ExistingEnt_0", "ExistingEnt_1"}
+    tok_excluded = set(initial_excluded)
+
+    ctrl_ae = build_control_a(flores_dev, count_tok, 5, "control_A_eval", "", tok_excluded, target_len=120)
+    tok_excluded.update(r["entity_id"] for r in ctrl_ae)
+    ctrl_at = build_control_a(flores_dev, count_tok, 3, "control_A_train", "", tok_excluded, target_len=120)
+    tok_excluded.update(r["entity_id"] for r in ctrl_at)
+    ctrl_b = build_control_b(flores_dev, count_tok, tok_excluded, target_len=120, prefix="")
+
+    ae_ents = {r["entity_id"] for r in ctrl_ae}
+    at_ents = {r["entity_id"] for r in ctrl_at}
+    b_ents = {r["entity_id"] for r in ctrl_b}
+    for ent in ae_ents | at_ents | b_ents:
+        assert not ent.startswith(("CtrlAE_", "CtrlAT_", "CtrlB_"))
+    assert ae_ents.isdisjoint(at_ents)
+    assert ae_ents.isdisjoint(b_ents)
+    assert at_ents.isdisjoint(b_ents)
+    assert (ae_ents | at_ents | b_ents).isdisjoint(initial_excluded)
+
+
+def test_colab_gpu_scripts_track_b_upgrades() -> None:
+    import py_compile
+
+    for path_str in ("scripts/run_v4_colab_suite.py", "scripts/run_v5_qwen14b_colab.py"):
+        py_compile.compile(path_str, doraise=True)
+
+    v4_src = Path("scripts/run_v4_colab_suite.py").read_text(encoding="utf-8")
+    v5_src = Path("scripts/run_v5_qwen14b_colab.py").read_text(encoding="utf-8")
+    assert "[0.0, 0.02, 0.05, 0.10, 0.15, 0.25, 0.40, 0.60]" in v4_src
+    assert '"test_generations"' in v4_src
+    assert '"test_generations"' in v5_src
