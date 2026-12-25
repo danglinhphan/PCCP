@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or preprint, please cite it using the metadata below."
+title: "Cross-Lingual Conflict Representations, Decoding-Stage Suppression, and Language-Conditional Conformal Abstention in Multilingual LLMs"
+type: software
+version: "0.2.0"
+date-released: "2026-12-25"
+repository-code: "https://github.com/danglinhphan/PCCP"
+url: "https://github.com/danglinhphan/PCCP"
+authors:
+  - family-names: "Phan"
+    given-names: "Dang Linh"
+    affiliation: "Independent Researcher"
+keywords:
+  - multilingual-llm
+  - knowledge-conflicts
+  - mechanistic-interpretability
+  - conformal-prediction
+  - abstention

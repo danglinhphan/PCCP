@@ -699,10 +699,21 @@ def main() -> None:
 
     for tok_key, hf_id in TOKENIZER_MODELS.items():
         print(f"[Build V3] Tokenizer={tok_key} ({hf_id})")
-        try:
-            tok = AutoTokenizer.from_pretrained(hf_id, fix_mistral_regex=True, trust_remote_code=True, local_files_only=True)
-        except TypeError:
-            tok = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True, local_files_only=True)
+        tok = None
+        for local_only in (True, False):
+            try:
+                tok = AutoTokenizer.from_pretrained(hf_id, fix_mistral_regex=True, trust_remote_code=True, local_files_only=local_only)
+                break
+            except TypeError:
+                try:
+                    tok = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True, local_files_only=local_only)
+                    break
+                except (OSError, ValueError):
+                    if not local_only:
+                        raise
+            except (OSError, ValueError):
+                if not local_only:
+                    raise
         count_tok = lambda s, _t=tok: len(_t.encode(s, add_special_tokens=False))
 
         # Audit ID dataset

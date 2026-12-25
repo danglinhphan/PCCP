@@ -1,0 +1,94 @@
+{
+  "models": {
+    "qwen3_4b": {
+      "hf_id": "Qwen/Qwen3-4B",
+      "tok_key": "qwen3",
+      "layers": 36,
+      "hidden_size": 2560
+    },
+    "qwen3_8b": {
+      "hf_id": "Qwen/Qwen3-8B",
+      "tok_key": "qwen3",
+      "layers": 36,
+      "hidden_size": 4096
+    },
+    "gemma3_4b": {
+      "hf_id": "unsloth/gemma-3-4b-it",
+      "tok_key": "gemma3",
+      "layers": 34,
+      "hidden_size": 2560
+    },
+    "llama3_2_3b": {
+      "hf_id": "unsloth/Llama-3.2-3B-Instruct",
+      "tok_key": "llama3",
+      "layers": 28,
+      "hidden_size": 3072
+    },
+    "ministral_8b": {
+      "hf_id": "mistralai/Ministral-8B-Instruct-2410",
+      "tok_key": "ministral",
+      "layers": 36,
+      "hidden_size": 4096
+    }
+  },
+  "core_id_datasets": {
+    "qwen3": {
+      "n_total": 4000,
+      "n_core": 2280,
+      "splits": {
+        "val": 120,
+        "cal": 960,
+        "test": 1200
+      },
+      "monolingual_pairs": 0,
+      "cross_lingual_pairs": 2280,
+      "lq_matches_lang_a": 1140,
+      "lq_matches_lang_b": 1140,
+      "context_tokens_min_med_max": [
+        989,
+        1035,
+        1085
+      ],
+      "pos_a_ratio_mean": 0.5028,
+      "pos_b_ratio_mean": 0.5026
+    }
+  },
+  "v3_datasets": {
+    "qwen3": {
+      "v3_ood1_qwen3.jsonl.gz": 360,
+      "v3_ood2_clean_qwen3.jsonl.gz": 240,
+      "v3_control_a_eval_qwen3.jsonl.gz": 300,
+      "v3_control_a_train_qwen3.jsonl.gz": 120,
+      "v3_control_b_qwen3.jsonl.gz": 300,
+      "v3_steering_val_120_qwen3.jsonl.gz": 120,
+      "v3_steering_test_300_qwen3.jsonl.gz": 300
+    },
+    "gemma3": {
+      "v3_ood1_gemma3.jsonl.gz": 360,
+      "v3_ood2_clean_gemma3.jsonl.gz": 240,
+      "v3_control_a_eval_gemma3.jsonl.gz": 300,
+      "v3_control_a_train_gemma3.jsonl.gz": 120,
+      "v3_control_b_gemma3.jsonl.gz": 300,
+      "v3_steering_val_120_gemma3.jsonl.gz": 120,
+      "v3_steering_test_300_gemma3.jsonl.gz": 300
+    },
+    "llama3": {
+      "v3_ood1_llama3.jsonl.gz": 360,
+      "v3_ood2_clean_llama3.jsonl.gz": 240,
+      "v3_control_a_eval_llama3.jsonl.gz": 300,
+      "v3_control_a_train_llama3.jsonl.gz": 120,
+      "v3_control_b_llama3.jsonl.gz": 300,
+      "v3_steering_val_120_llama3.jsonl.gz": 120,
+      "v3_steering_test_300_llama3.jsonl.gz": 300
+    },
+    "ministral": {
+      "v3_ood1_ministral.jsonl.gz": 360,
+      "v3_ood2_clean_ministral.jsonl.gz": 240,
+      "v3_control_a_eval_ministral.jsonl.gz": 300,
+      "v3_control_a_train_ministral.jsonl.gz": 120,
+      "v3_control_b_ministral.jsonl.gz": 300,
+      "v3_steering_val_120_ministral.jsonl.gz": 120,
+      "v3_steering_test_300_ministral.jsonl.gz": 300
+    }
+  }
+}

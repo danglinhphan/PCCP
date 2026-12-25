@@ -1,0 +1,29 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Cross-Lingual Conflict Representations, Decoding-Stage Suppression, and Language-Conditional Conformal Abstention in Multilingual LLMs",
+  "creators": [
+    {
+      "name": "Phan, Dang Linh",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "version": "0.2.0",
+  "publication_date": "2026-12-25",
+  "language": "eng",
+  "keywords": [
+    "multilingual LLMs",
+    "knowledge conflicts",
+    "mechanistic interpretability",
+    "conformal prediction",
+    "selective abstention"
+  ],
+  "description": "Independent working preprint and reproducible CPU/GPU toolkit investigating cross-lingual contradiction blindness across 7 open-weight models (3B-14B), 6 languages, and 6 relations. Includes unconfounded Raw B4 and joint [L/2, L] probing, causal <think> and steering analyses, Adaptive Shrinkage MS-CCA (Proposition 1 & Theorem 1), and explicit disclosure of the Ctrl*_ entity-prefix confound in v3 contrastive controls (with unprefixed Track B datasets prepared for GPU re-extraction).",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/danglinhphan/PCCP",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

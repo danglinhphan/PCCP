@@ -82,9 +82,11 @@ python scripts/run_local_mlx_pilot.py
 
 - `src/pccp/` — `toolkit.py` (`MultiDepthContrastiveProbe`, `AdaptiveShrinkageConformal`), `conformal.py` (Proposition 1 / Theorem 1), `stats.py`, `parity_builder.py`, `prepare.py`
 - `data/processed/v3/` — Zero-overlap `OOD-1`, `Clean OOD-2`, `Control A/B`, and `steering` splits
-- `scripts/` — CPU analysis (`analyze_raw_clean_cpu.py`, `analyze_evidence_pairs.py`, `verify_v4_latex_numbers.py`), figure generation (`plot_overview_figure.py`, `plot_v4_figures.py`), and Colab GPU runners
+- `data/processed/v6_unprefixed/` — Unprefixed Control A/B splits (`--unprefixed-controls`) ready for Track B GPU re-extraction
+- `scripts/` — CPU analysis (`analyze_raw_clean_cpu.py`, `analyze_evidence_pairs.py`, `verify_v4_latex_numbers.py`), figure generation (`plot_overview_figure.py`, `plot_v4_figures.py`), and Colab GPU runners (`run_v6_trackb_colab.py`)
+- `docs/external_annotation_protocol.md` & `scripts/score_heldout_audit.py` — External blind annotation protocol & multi-annotator $\kappa$ scorer for `outputs/v5/heldout_audit_blind.jsonl` (`N=180`)
 - `paper_v4/` — 8-page ACL Main working preprint (`main.tex`, `main.pdf`, `figures/`, `generated_tables/`)
-- `tests/` — 43 unit, zero-overlap integrity, and LaTeX consistency tests
+- `tests/` — 46 unit, zero-overlap integrity, and LaTeX consistency tests
 
 ## Known Audit Note (Control A/B Entity-Prefix Confound)
 An independent audit identified that `v3_control_a_*` and `v3_control_b_*` contain literal `CtrlAT_`, `CtrlAE_`, and `CtrlB_` entity prefixes in the prompt text (`scripts/build_v3_datasets.py`), which confounds `Contrastive B4` Control A false-positive claims (causing `-1.76` to `-4.77σ` logit collapse on `CtrlB c=1`, pending unprefixed GPU prefill re-extraction). All `Raw B4` evaluations, `Raw [L/2, L]` LORO & Clean OOD-2 results, causal interventions (`<think>` and steering), prompt-language selection asymmetry, and conformal shrinkage theory (Proposition 1 / Theorem 1) are unaffected.
