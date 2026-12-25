@@ -415,6 +415,24 @@ def main() -> None:
         ]
         for needle, desc in checks:
             assert needle in tex_norm, f"Prose mismatch for {desc}: expected substring '{needle}' in paper_v4/main.tex"
+
+        assert raw_clean_p.exists(), f"Missing {raw_clean_p} for Ctrl*_ audit prose verification"
+        rc_avail = [rc_models[s] for s, _, _ in avail]
+        ood2_dzs = [m["ctrl_audit"]["ood2_c1_delta_z"] for m in rc_avail]
+        ctrlb_dzs = [m["ctrl_audit"]["ctrlb_c1_delta_z"] for m in rc_avail]
+        cb_cbr_raw = [m["ctrl_audit"]["ctrlb_c1_cbr_raw_pct"] for m in rc_avail]
+        cb_cbr_con = [m["ctrl_audit"]["ctrlb_c1_cbr_con_pct"] for m in rc_avail]
+        rc_checks = [
+            (f"{max(ood2_dzs):.2f} to {min(ood2_dzs):.2f}\\sigma", "Clean OOD-2 ood2_c1_delta_z range"),
+            (f"\\le {max(abs(x) for x in ood2_dzs):.2f}\\sigma", "Table tab:ood caption max |ood2_c1_delta_z|"),
+            (f"{max(ctrlb_dzs):.2f} to {min(ctrlb_dzs):.2f}\\sigma", "Control B ctrlb_c1_delta_z range"),
+            (
+                f"{min(cb_cbr_raw):.1f}\\%--{max(cb_cbr_raw):.1f}\\% to {min(cb_cbr_con):.1f}\\%--{max(cb_cbr_con):.1f}\\%",
+                "Control B calibrated miss-rate jump (raw -> contrastive)",
+            ),
+        ]
+        for needle, desc in rc_checks:
+            assert needle in tex_norm, f"Prose mismatch for {desc}: expected substring '{needle}' in paper_v4/main.tex"
         defined_macros = set(re.findall(r"\\newcommand\{\\([A-Za-z]+)\}", "\n".join(macros)))
         used_macros = set(re.findall(r"\\(NumModels|RepRate\w+|Silent\w+|SpanAuroc\w+|Bfour\w+|PreAgreeFour|PreKappaFour|Kappa\w+|Agree\w+|AOneValfit\w+|RawLogit\w+|RawProb\w+|ConProb\w+|StBase\w+|StPos\w+|StLift\w+|Wrap\w+|Cot\w+|Trace\w+|Ml\w+|NeutUnrep\w+|Multi\w+|LamAncOodOne|OodTwo\w+)\b", tex_raw))
         missing_macros = used_macros - defined_macros

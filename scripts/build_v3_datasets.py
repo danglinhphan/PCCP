@@ -593,11 +593,12 @@ def build_control_b(
     count_tok,
     excluded_ents: Set[str],
     target_len: int = 1000,
+    prefix: str = "CtrlB_",
 ) -> List[dict]:
     """Control B (N=300): 150 surface_paraphrase_consistent (c=0) vs 150 matched true_conflict (c=1)."""
     # 25 entities/lang x 6 langs = 150 entities; each entity yields c=0 and c=1 -> 300 prompts (or 25 c=0 + 25 c=1 per lang)
     n_ents = 150
-    entities = _gen_fresh_entities("CtrlB_", n_ents, excluded_ents)
+    entities = _gen_fresh_entities(prefix, n_ents, excluded_ents)
     cnt_keys = list(SURFACE_PARAPHRASE_COUNTS.keys())
     yr_keys = sorted(YEAR_WORDS_ENG_DECADES.keys())
     city_keys = list(CITY_SURFACE_VARIANTS.keys())
@@ -677,6 +678,11 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out-dir", type=str, default="data/processed/v3")
     parser.add_argument("--audit-out", type=str, default="outputs/v3/repo_audit.json")
+    parser.add_argument(
+        "--unprefixed-controls",
+        action="store_true",
+        help="Generate Control A/B entities without CtrlAE_/CtrlAT_/CtrlB_ prefixes.",
+    )
     args = parser.parse_args()
 
     out_dir = Path(args.out_dir)
@@ -734,10 +740,16 @@ def main() -> None:
             }
 
         # Export OOD-1 clean copy + Clean OOD-2 + Control A + Control B + Steering slices
+        tok_excluded = set(excluded_ents)
+        ctrl_prefix_ae = "" if args.unprefixed_controls else "CtrlAE_"
+        ctrl_prefix_at = "" if args.unprefixed_controls else "CtrlAT_"
+        ctrl_prefix_b = "" if args.unprefixed_controls else "CtrlB_"
         ood2_rows = build_clean_ood2(flores_dev, count_tok)
-        ctrl_a_eval = build_control_a(flores_dev, count_tok, 50, "control_A_eval", "CtrlAE_", excluded_ents)
-        ctrl_a_train = build_control_a(flores_dev, count_tok, 20, "control_A_train", "CtrlAT_", excluded_ents)
-        ctrl_b_rows = build_control_b(flores_dev, count_tok, excluded_ents)
+        ctrl_a_eval = build_control_a(flores_dev, count_tok, 50, "control_A_eval", ctrl_prefix_ae, tok_excluded)
+        tok_excluded.update(r["entity_id"] for r in ctrl_a_eval)
+        ctrl_a_train = build_control_a(flores_dev, count_tok, 20, "control_A_train", ctrl_prefix_at, tok_excluded)
+        tok_excluded.update(r["entity_id"] for r in ctrl_a_train)
+        ctrl_b_rows = build_control_b(flores_dev, count_tok, tok_excluded, prefix=ctrl_prefix_b)
 
         # Steering val (120) and test (300 = 25 c=0 + 25 c=1 per lang from stratified_600)
         s600_ids = set(json.loads(Path("data/processed/stratified_600_test_ids.json").read_text())["sample_ids"])

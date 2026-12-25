@@ -52,7 +52,12 @@ from src.pccp.conformal import (
     fit_shrinkage_baseline_stats,
     predict_abstention,
 )
-from src.pccp.stats import auroc_fp64, fit_ridge_logistic_probe, predict_ridge_logistic_probe
+from src.pccp.stats import (
+    auroc_fp64,
+    fit_ridge_logistic_probe,
+    predict_ridge_logistic_probe,
+    predict_ridge_logits,
+)
 
 ALL_MODELS = [
     ("qwen3_4b", "Qwen3-4B", "qwen3"),
@@ -63,16 +68,6 @@ ALL_MODELS = [
     ("llama3_2_3b", "Llama-3.2-3B-Instruct", "llama3"),
     ("ministral_8b", "Ministral-8B-Instruct-2410", "ministral"),
 ]
-
-
-def predict_ridge_logits(probe: Dict[str, object], X_test: np.ndarray) -> np.ndarray:
-    """Linear pre-sigmoid log-odds z = ((X - mu) / sigma) @ w + b."""
-    X = np.asarray(X_test, dtype=np.float64)
-    if probe.get("trivial"):
-        p = min(max(float(probe["prob"]), 1e-6), 1.0 - 1e-6)
-        return np.full(len(X), float(np.log(p / (1.0 - p))), dtype=np.float64)
-    Xs = (X - probe["mean"]) / probe["std"]
-    return Xs @ probe["w"] + float(probe["b"])
 
 
 def _parse_cot(raw: str, prompt_opened_think: bool) -> Tuple[str, str, str]:

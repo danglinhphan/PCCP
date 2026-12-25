@@ -34,10 +34,9 @@ from scripts.analyze_v3_all import (
 from scripts.analyze_v4_all import (
     _classify_control_b_subtype,
     _load_model_id_artifacts,
-    predict_ridge_logits,
 )
 from src.pccp.conformal import predict_abstention
-from src.pccp.stats import auroc_fp64, fit_ridge_logistic_probe
+from src.pccp.stats import auroc_fp64, fit_ridge_logistic_probe, predict_ridge_logits
 
 V5_MODELS: List[Tuple[str, str, str]] = [
     ("qwen3_4b", "Qwen3-4B", "qwen3"),
@@ -161,13 +160,13 @@ def _run_oof80_contrastive(
     cal_r: List[dict],
     val_r: List[dict],
     test_r: List[dict],
-    ctrl_at: List[dict],
     id_hs: Dict[str, np.ndarray],
-    ctrl_hs: Dict[str, np.ndarray],
     feat_kind: str,
-    c_reg: float,
+    c_reg: float = 1.0,
     seed: int = 42,
-) -> Tuple[np.ndarray, np.ndarray, List[Dict[str, object]], Callable[[np.ndarray], np.ndarray]]:
+    ctrl_at: Optional[List[dict]] = None,
+    ctrl_hs: Optional[Dict[str, np.ndarray]] = None,
+) -> Tuple[np.ndarray, np.ndarray, List[Dict[str, Any]], Callable[[np.ndarray], np.ndarray]]:
     """5-fold entity-grouped OOF probe on cal (n_{L,1}=80 > N*=61), returning fold probes & ensemble."""
     rng = np.random.default_rng(seed)
     folds_by_lang: Dict[str, List[Set[str]]] = {}
@@ -178,17 +177,23 @@ def _run_oof80_contrastive(
 
     cal_raw = np.zeros(len(cal_r), dtype=np.float64)
     cal_idx = {r["sample_id"]: i for i, r in enumerate(cal_r)}
-    X_ca_tr = _extract_feature_matrix(ctrl_hs, ctrl_at, feat_kind)
-    y_ca_tr = np.zeros(len(ctrl_at), dtype=np.int64)
-    fold_probes: List[Dict[str, object]] = []
+    use_ctrl = bool(ctrl_at) and ctrl_hs is not None
+    if use_ctrl:
+        assert ctrl_hs is not None and ctrl_at is not None
+        X_ca_tr = _extract_feature_matrix(ctrl_hs, ctrl_at, feat_kind)
+        y_ca_tr = np.zeros(len(ctrl_at), dtype=np.int64)
+    fold_probes: List[Dict[str, Any]] = []
 
     for f_idx in range(5):
         held = {e for l in LANGUAGES for e in folds_by_lang[l][f_idx]}
         tr_cal = [r for r in cal_r if r["entity_id"] not in held]
         ev_cal = [r for r in cal_r if r["entity_id"] in held]
         tr_all = val_r + tr_cal
-        X_tr = np.vstack([_extract_feature_matrix(id_hs, tr_all, feat_kind), X_ca_tr])
-        y_tr = np.concatenate([np.array([r["c"] for r in tr_all], dtype=np.int64), y_ca_tr])
+        X_tr = _extract_feature_matrix(id_hs, tr_all, feat_kind)
+        y_tr = np.array([r["c"] for r in tr_all], dtype=np.int64)
+        if use_ctrl:
+            X_tr = np.vstack([X_tr, X_ca_tr])
+            y_tr = np.concatenate([y_tr, y_ca_tr])
         pr = fit_ridge_logistic_probe(X_tr, y_tr, c_reg=c_reg)
         fold_probes.append(pr)
 
@@ -207,51 +212,62 @@ def _run_loro_6rel(
     val_r: List[dict],
     cal_r: List[dict],
     test_r: List[dict],
-    ctrl_at: List[dict],
-    ctrl_ae: List[dict],
-    ctrl_b: List[dict],
     id_hs: Dict[str, np.ndarray],
-    ctrl_hs: Dict[str, np.ndarray],
     feat_kind: str,
-    c_reg: float,
+    c_reg: float = 1.0,
+    ctrl_at: Optional[List[dict]] = None,
+    ctrl_ae: Optional[List[dict]] = None,
+    ctrl_b: Optional[List[dict]] = None,
+    ctrl_hs: Optional[Dict[str, np.ndarray]] = None,
 ) -> Dict[str, float]:
     """Leave-One-Relation-Out generalization across all 6 factual relations."""
     rels = sorted({r["relation"] for r in val_r})
     id_aucs, ca_aucs, cb_aucs = [], [], []
+    use_ctrl_train = bool(ctrl_at) and ctrl_hs is not None
     for held in rels:
         tr = [r for r in (val_r + cal_r) if r["relation"] != held]
         te = [r for r in test_r if r["relation"] == held]
-        cat = [r for r in ctrl_at if r["relation"] != held and r.get("relation_other") != held]
 
         X_tr = _extract_feature_matrix(id_hs, tr, feat_kind)
         y_tr = np.array([r["c"] for r in tr], dtype=np.int64)
-        if cat:
-            X_tr = np.vstack([X_tr, _extract_feature_matrix(ctrl_hs, cat, feat_kind)])
-            y_tr = np.concatenate([y_tr, np.zeros(len(cat), dtype=np.int64)])
+        if use_ctrl_train:
+            assert ctrl_at is not None and ctrl_hs is not None
+            cat = [r for r in ctrl_at if r["relation"] != held and r.get("relation_other") != held]
+            if cat:
+                X_tr = np.vstack([X_tr, _extract_feature_matrix(ctrl_hs, cat, feat_kind)])
+                y_tr = np.concatenate([y_tr, np.zeros(len(cat), dtype=np.int64)])
         pr = fit_ridge_logistic_probe(X_tr, y_tr, c_reg=c_reg)
 
         X_te = _extract_feature_matrix(id_hs, te, feat_kind)
         y_te = np.array([r["c"] for r in te], dtype=np.int64)
         id_aucs.append(auroc_fp64(y_te, predict_ridge_logits(pr, X_te)))
 
-        cae = [r for r in ctrl_ae if r["relation"] == held]
-        te1 = [r for r in te if r["c"] == 1]
-        if cae and te1:
-            Xm = np.vstack([_extract_feature_matrix(id_hs, te1, feat_kind), _extract_feature_matrix(ctrl_hs, cae, feat_kind)])
-            ym = np.array([1] * len(te1) + [0] * len(cae), dtype=np.int64)
-            ca_aucs.append(auroc_fp64(ym, predict_ridge_logits(pr, Xm)))
+        if ctrl_ae is not None and ctrl_hs is not None:
+            cae = [r for r in ctrl_ae if r["relation"] == held]
+            te1 = [r for r in te if r["c"] == 1]
+            if cae and te1:
+                Xm = np.vstack([_extract_feature_matrix(id_hs, te1, feat_kind), _extract_feature_matrix(ctrl_hs, cae, feat_kind)])
+                ym = np.array([1] * len(te1) + [0] * len(cae), dtype=np.int64)
+                ca_aucs.append(auroc_fp64(ym, predict_ridge_logits(pr, Xm)))
 
-        cbe = [r for r in ctrl_b if r["relation"] == held]
-        if cbe and len({r["c"] for r in cbe}) == 2:
-            Xcb = _extract_feature_matrix(ctrl_hs, cbe, feat_kind)
-            ycb = np.array([r["c"] for r in cbe], dtype=np.int64)
-            cb_aucs.append(auroc_fp64(ycb, predict_ridge_logits(pr, Xcb)))
+        if ctrl_b is not None and ctrl_hs is not None:
+            cbe = [r for r in ctrl_b if r["relation"] == held]
+            if cbe and len({r["c"] for r in cbe}) == 2:
+                Xcb = _extract_feature_matrix(ctrl_hs, cbe, feat_kind)
+                ycb = np.array([r["c"] for r in cbe], dtype=np.int64)
+                cb_aucs.append(auroc_fp64(ycb, predict_ridge_logits(pr, Xcb)))
+
+    if not use_ctrl_train and not ca_aucs and not cb_aucs:
+        return {
+            "raw_id_mean": round(float(np.mean(id_aucs)), 4),
+            "raw_id_min": round(float(np.min(id_aucs)), 4),
+        }
 
     return {
         "contrastive_id_mean": round(float(np.mean(id_aucs)), 4),
         "contrastive_id_min": round(float(np.min(id_aucs)), 4),
-        "contrastive_ctrlA_mean": round(float(np.mean(ca_aucs)), 4),
-        "contrastive_ctrlB_mean": round(float(np.mean(cb_aucs)), 4),
+        "contrastive_ctrlA_mean": round(float(np.mean(ca_aucs)), 4) if ca_aucs else 0.0,
+        "contrastive_ctrlB_mean": round(float(np.mean(cb_aucs)), 4) if cb_aucs else 0.0,
     }
 
 
@@ -449,7 +465,15 @@ def run_v5_analysis(out_dir: Path) -> None:
         for feat_kind in ("L_over_2", "L", "multi_L2_L"):
             c_star, val_curve = _tune_c_reg_on_val(val_r, ctrl_at, id_hs, ctrl_hs, feat_kind)
             cal_raw, test_raw, fold_probes, pred_fn = _run_oof80_contrastive(
-                cal_r, val_r, test_r, ctrl_at, id_hs, ctrl_hs, feat_kind, c_reg=c_star, seed=42
+                cal_r,
+                val_r,
+                test_r,
+                id_hs,
+                feat_kind,
+                c_reg=c_star,
+                seed=42,
+                ctrl_at=ctrl_at,
+                ctrl_hs=ctrl_hs,
             )
             st_c0 = _fit_probe_moment_stats(cal_r, cal_raw, tau0=5.0)
             sc_cal = _standardize_probe_scores(cal_r, cal_raw, st_c0)
@@ -471,7 +495,18 @@ def run_v5_analysis(out_dir: Path) -> None:
             sc_cb = _standardize_probe_scores(ctrl_b, cb_raw, st_c0)
             auc_cb_z = auroc_fp64(np.array([r["c"] for r in ctrl_b]), np.array([sc_cb[r["sample_id"]] for r in ctrl_b]))
 
-            loro_m = _run_loro_6rel(val_r, cal_r, test_r, ctrl_at, ctrl_ae, ctrl_b, id_hs, ctrl_hs, feat_kind, c_reg=c_star)
+            loro_m = _run_loro_6rel(
+                val_r,
+                cal_r,
+                test_r,
+                id_hs,
+                feat_kind,
+                c_reg=c_star,
+                ctrl_at=ctrl_at,
+                ctrl_ae=ctrl_ae,
+                ctrl_b=ctrl_b,
+                ctrl_hs=ctrl_hs,
+            )
 
             ood_zs = {}
             for dname, drecs in (("ood1", ood1_r), ("ood2_clean", ood2_r)):
@@ -529,7 +564,7 @@ def run_v5_analysis(out_dir: Path) -> None:
 
     # --- Select lam_anc* strictly on OOD-1 across available models ---
     lam_grid = (5.0, 20.0, 50.0, 100.0)
-    lam_scores: Dict[str, float] = {}
+    lam_scores: Dict[str, Dict[str, float]] = {}
     best_lam, best_cov_ood1 = 20.0, -1.0
     for lam in lam_grid:
         covs, cbrs = [], []

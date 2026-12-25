@@ -339,7 +339,7 @@ def fetch_wikinews_sentences(
         if all(len(cached.get("sentences", {}).get(l, [])) >= min_per_lang for l in WIKI_CODES):
             return cached["sentences"]
 
-    headers = {"User-Agent": "PCCP-Multilingual-Conflict-Bot/1.0 (Stockholm University Research)"}
+    headers = {"User-Agent": "PCCP-Multilingual-Conflict-Bot/1.0 (Independent Research)"}
     collected: Dict[str, List[str]] = {lang: [] for lang in WIKI_CODES}
     seen: Dict[str, Set[str]] = {lang: set() for lang in WIKI_CODES}
 

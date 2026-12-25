@@ -2,7 +2,7 @@
 import json
 import sys
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict
 
 import numpy as np
 
@@ -16,71 +16,15 @@ from scripts.analyze_v3_all import (
     _read_gz,
     _standardize_probe_scores,
 )
-from scripts.analyze_v4_all import predict_ridge_logits
 from scripts.analyze_v5_breakthrough import (
     V5_MODELS,
     _extract_feature_matrix,
     _load_v5_model_hidden_and_prompts,
+    _run_loro_6rel,
     _run_oof80_contrastive,
 )
 from src.pccp.conformal import predict_abstention
-from src.pccp.stats import auroc_fp64, fit_ridge_logistic_probe
-
-
-def _raw_loro_id_mean(
-    val_r: List[dict],
-    cal_r: List[dict],
-    test_r: List[dict],
-    id_hs: Dict[str, np.ndarray],
-    feat_kind: str,
-    c_reg: float = 1.0,
-) -> float:
-    """Clean 6-relation LORO AUROC trained strictly on ID data (zero CtrlAT_)."""
-    rels = sorted({r["relation"] for r in val_r})
-    aucs = []
-    for held in rels:
-        tr = [r for r in (val_r + cal_r) if r["relation"] != held]
-        te = [r for r in test_r if r["relation"] == held]
-        pr = fit_ridge_logistic_probe(
-            _extract_feature_matrix(id_hs, tr, feat_kind),
-            np.array([r["c"] for r in tr], dtype=np.int64),
-            c_reg=c_reg,
-        )
-        preds = predict_ridge_logits(pr, _extract_feature_matrix(id_hs, te, feat_kind))
-        aucs.append(auroc_fp64(np.array([r["c"] for r in te], dtype=np.int64), preds))
-    return round(float(np.mean(aucs)), 4)
-
-
-def _run_oof80_raw(cal_r, val_r, test_r, id_hs, feat_kind, c_reg=1.0, seed=42):
-    """5-fold entity-grouped OOF probe on cal trained strictly on ID data (zero CtrlAT_)."""
-    from scripts.analyze_v3_all import LANGUAGES
-    rng = np.random.default_rng(seed)
-    folds_by_lang = {}
-    for l in LANGUAGES:
-        ents = sorted({r["entity_id"] for r in cal_r if r["Lq"] == l})
-        sh = list(rng.permutation(ents))
-        folds_by_lang[l] = [set(sh[i::5]) for i in range(5)]
-    cal_raw = np.zeros(len(cal_r), dtype=np.float64)
-    cal_idx = {r["sample_id"]: i for i, r in enumerate(cal_r)}
-    fold_probes = []
-    for f_idx in range(5):
-        held = {e for l in LANGUAGES for e in folds_by_lang[l][f_idx]}
-        tr_all = val_r + [r for r in cal_r if r["entity_id"] not in held]
-        ev_cal = [r for r in cal_r if r["entity_id"] in held]
-        pr = fit_ridge_logistic_probe(
-            _extract_feature_matrix(id_hs, tr_all, feat_kind),
-            np.array([r["c"] for r in tr_all], dtype=np.int64),
-            c_reg=c_reg,
-        )
-        fold_probes.append(pr)
-        preds = predict_ridge_logits(pr, _extract_feature_matrix(id_hs, ev_cal, feat_kind))
-        for r, sc in zip(ev_cal, preds):
-            cal_raw[cal_idx[r["sample_id"]]] = float(sc)
-
-    def _pred(X):
-        return np.mean(np.stack([predict_ridge_logits(pr, X) for pr in fold_probes], axis=0), axis=0)
-
-    return cal_raw, _pred(_extract_feature_matrix(id_hs, test_r, feat_kind)), fold_probes, _pred
+from src.pccp.stats import auroc_fp64
 
 
 def main() -> None:
@@ -97,19 +41,28 @@ def main() -> None:
         cal_r = [r for r in core_prompts if r["split"] == "cal"]
         test_r = [r for r in core_prompts if r["split"] == "test"]
         ctrl_at = _read_gz(v3_data / f"v3_control_a_train_{tok_key}.jsonl.gz")
-        ctrl_ae = _read_gz(v3_data / f"v3_control_a_eval_{tok_key}.jsonl.gz")
         ctrl_b = _read_gz(v3_data / f"v3_control_b_{tok_key}.jsonl.gz")
         ood1_r = _read_gz(v3_data / f"v3_ood1_{tok_key}.jsonl.gz")
         ood2_r = _read_gz(v3_data / f"v3_ood2_clean_{tok_key}.jsonl.gz")
 
         # 1. Clean Raw B4 LORO (zero CtrlAT_ data)
-        loro_mid = _raw_loro_id_mean(val_r, cal_r, test_r, id_hs, "L_over_2", c_reg=1.0)
-        loro_last = _raw_loro_id_mean(val_r, cal_r, test_r, id_hs, "L", c_reg=1.0)
-        loro_multi = _raw_loro_id_mean(val_r, cal_r, test_r, id_hs, "multi_L2_L", c_reg=1.0)
+        loro_mid = _run_loro_6rel(
+            val_r, cal_r, test_r, id_hs, "L_over_2", c_reg=1.0,
+            ctrl_at=None, ctrl_ae=None, ctrl_b=None, ctrl_hs=None,
+        )["raw_id_mean"]
+        loro_last = _run_loro_6rel(
+            val_r, cal_r, test_r, id_hs, "L", c_reg=1.0,
+            ctrl_at=None, ctrl_ae=None, ctrl_b=None, ctrl_hs=None,
+        )["raw_id_mean"]
+        loro_multi = _run_loro_6rel(
+            val_r, cal_r, test_r, id_hs, "multi_L2_L", c_reg=1.0,
+            ctrl_at=None, ctrl_ae=None, ctrl_b=None, ctrl_hs=None,
+        )["raw_id_mean"]
 
         # 2. Clean Raw [L/2, L] ID, OOD-1, Clean OOD-2 (zero CtrlAT_ data)
-        cal_raw_m, test_raw_m, _, pred_m = _run_oof80_raw(
-            cal_r, val_r, test_r, id_hs, "multi_L2_L", c_reg=1.0, seed=42
+        cal_raw_m, test_raw_m, _, pred_m = _run_oof80_contrastive(
+            cal_r, val_r, test_r, id_hs, "multi_L2_L", c_reg=1.0, seed=42,
+            ctrl_at=None, ctrl_hs=None,
         )
         st_m = _fit_probe_moment_stats(cal_r, cal_raw_m, tau0=5.0)
         sc_test_m = _standardize_probe_scores(test_r, test_raw_m, st_m)
@@ -124,14 +77,16 @@ def main() -> None:
         )
 
         # 3. Causal Ctrl*_ Prefix-Shortcut Audit on Layer L (Raw vs Contrastive)
-        cal_raw_r, _, _, pred_raw_L = _run_oof80_raw(
-            cal_r, val_r, test_r, id_hs, "L", c_reg=1.0, seed=42
+        cal_raw_r, _, _, pred_raw_L = _run_oof80_contrastive(
+            cal_r, val_r, test_r, id_hs, "L", c_reg=1.0, seed=42,
+            ctrl_at=None, ctrl_hs=None,
         )
         st_raw_L = _fit_probe_moment_stats(cal_r, cal_raw_r, tau0=5.0)
         thrs_raw_L = _calibrate_probe_thresholds(cal_r, _standardize_probe_scores(cal_r, cal_raw_r, st_raw_L), alpha=0.05, gamma=0.0)
 
         cal_con_r, _, _, pred_con_L = _run_oof80_contrastive(
-            cal_r, val_r, test_r, ctrl_at, id_hs, ctrl_hs, "L", c_reg=1.0, seed=42
+            cal_r, val_r, test_r, id_hs, "L", c_reg=1.0, seed=42,
+            ctrl_at=ctrl_at, ctrl_hs=ctrl_hs,
         )
         st_con_L = _fit_probe_moment_stats(cal_r, cal_con_r, tau0=5.0)
         thrs_con_L = _calibrate_probe_thresholds(cal_r, _standardize_probe_scores(cal_r, cal_con_r, st_con_L), alpha=0.05, gamma=0.0)

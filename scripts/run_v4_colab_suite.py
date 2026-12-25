@@ -384,7 +384,7 @@ def run_multilayer_steering(model_slug: str, model, tok, data_dir: Path, out_dir
         mean_norms.append(float(np.mean(np.linalg.norm(X_fit, axis=1))))
 
     ref_norm = float(np.mean(mean_norms))
-    pct_grid = [0.0, 0.05, 0.10, 0.15, 0.25, 0.40, 0.60]
+    pct_grid = [0.0, 0.02, 0.05, 0.10, 0.15, 0.25, 0.40, 0.60]
     val_sweep = []
     base_c0_acc = None
     best_pct, best_c1 = 0.0, -1.0
@@ -450,6 +450,11 @@ def run_multilayer_steering(model_slug: str, model, tok, data_dir: Path, out_dir
             "per_layer_lambda": round(float(per_l_star), 4),
             "val_sweep": val_sweep,
             "test_summary": test_summary,
+            "test_generations": {
+                "baseline_0": base_gens,
+                "multilayer_pos": pos_gens,
+                "multilayer_rand_orth": orth_gens,
+            },
         },
     )
     print(f"[{model_slug}] Saved multi-layer steering -> {out_path}", flush=True)

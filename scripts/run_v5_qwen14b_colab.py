@@ -499,9 +499,11 @@ def run_qwen14b_suite(data_dir: Path, out_dir: Path, quant: str = "nf4", batch_s
             if base_m["c1_report_rate"] > 0.10:
                 conds["neg_steer"] = [(best_layer, -lam_star * v_hat_t)]
             test_summary = {"baseline_0": base_m}
+            test_generations = {"baseline_0": base_g}
             for cname, harg in conds.items():
                 gs = _generate_greedy_v4(model, tok, test_items, variant="neutral_128", max_new_tokens=96, batch_size=batch_size, multi_steering_hooks=harg, is_deepseek=False)
                 test_summary[cname] = _eval_generation_metrics(test_items, gs)
+                test_generations[cname] = gs
 
             _atomic_write_json(p_steer, {
                 "model_slug": slug,
@@ -515,6 +517,7 @@ def run_qwen14b_suite(data_dir: Path, out_dir: Path, quant: str = "nf4", batch_s
                 "lambda_star": round(lam_star, 4),
                 "val_sweep": val_sweep,
                 "test_summary": test_summary,
+                "test_generations": test_generations,
             })
 
     del model, tok
