@@ -44,25 +44,38 @@ abstain = conformal.should_abstain(score=probe.decision_function(h_mid_q, h_last
 
 ## Reproducibility & Verification
 
-### Offline Verification on a Fresh Clone
-```bash
-# Run offline unit, V3 zero-overlap integrity, and V4/V5 pipeline tests (37 passed)
-pytest -q
+Reproducibility is organized into three tiers depending on available artifacts and hardware:
 
-# Recompute evidence-pair asymmetry, consolidate canonical metrics, verify macros/tables, and plot figures
+### Tier 1: Fresh-Clone Offline Verification (Git-Tracked Files Only)
+Runs purely from git-tracked datasets, archived summaries, and source code without GPU or gitignored hidden-state archives:
+```bash
+# Run offline unit, V3 zero-overlap integrity, and V4/V5 pipeline tests
+.venv/bin/pytest -q
+
+# Recompute evidence-pair asymmetry, classifier kappa audit, canonical paper metrics, LaTeX checks, and figures
 python scripts/analyze_evidence_pairs.py
+python scripts/score_classifier_kappa.py
 python scripts/build_v4_paper_metrics.py
 python scripts/verify_v4_latex_numbers.py
 uv run --with matplotlib python scripts/plot_v4_figures.py
 uv run --with matplotlib python scripts/plot_overview_figure.py
 ```
 
-### Full Hidden-State Recomputation (Requires Gitignored Core Artifacts)
-`scripts/analyze_v4_all.py`, `scripts/analyze_v5_breakthrough.py`, and `scripts/analyze_raw_clean_cpu.py` additionally require the gitignored core prompt files (`data/processed/pccp_v2_*.jsonl.gz`) and BF16 hidden-state archives (`outputs/v2_colab_*_bf16_hidden_core.npz`):
+### Tier 2: Full Local CPU Core (Requires Gitignored Core Artifacts)
+Requires the gitignored core prompt files (`data/processed/pccp_v2_*.jsonl.gz`) and BF16 hidden-state archives (`outputs/v2_colab_*_bf16_hidden_core.npz`) on disk:
 ```bash
+python scripts/analyze_raw_clean_cpu.py
 python scripts/analyze_v4_all.py --out-dir outputs/v4
 python scripts/analyze_v5_breakthrough.py
-python scripts/analyze_raw_clean_cpu.py
+```
+
+### Tier 3: CUDA GPU & Apple Silicon MLX Runners
+Full model inference, prefill hidden-state extraction, activation steering, and 4-bit quantization audits:
+```bash
+python scripts/run_v3_colab_suite.py
+python scripts/run_v4_colab_suite.py
+python scripts/run_v5_qwen14b_colab.py
+python scripts/run_local_mlx_pilot.py
 ```
 
 ## Repository Layout
@@ -71,7 +84,7 @@ python scripts/analyze_raw_clean_cpu.py
 - `data/processed/v3/` — Zero-overlap `OOD-1`, `Clean OOD-2`, `Control A/B`, and `steering` splits
 - `scripts/` — CPU analysis (`analyze_raw_clean_cpu.py`, `analyze_evidence_pairs.py`, `verify_v4_latex_numbers.py`), figure generation (`plot_overview_figure.py`, `plot_v4_figures.py`), and Colab GPU runners
 - `paper_v4/` — 8-page ACL Main working preprint (`main.tex`, `main.pdf`, `figures/`, `generated_tables/`)
-- `tests/` — 37 unit, zero-overlap integrity, and LaTeX consistency tests
+- `tests/` — 43 unit, zero-overlap integrity, and LaTeX consistency tests
 
 ## Known Audit Note (Control A/B Entity-Prefix Confound)
 An independent audit identified that `v3_control_a_*` and `v3_control_b_*` contain literal `CtrlAT_`, `CtrlAE_`, and `CtrlB_` entity prefixes in the prompt text (`scripts/build_v3_datasets.py`), which confounds `Contrastive B4` Control A false-positive claims (causing `-1.76` to `-4.77σ` logit collapse on `CtrlB c=1`, pending unprefixed GPU prefill re-extraction). All `Raw B4` evaluations, `Raw [L/2, L]` LORO & Clean OOD-2 results, causal interventions (`<think>` and steering), prompt-language selection asymmetry, and conformal shrinkage theory (Proposition 1 / Theorem 1) are unaffected.
